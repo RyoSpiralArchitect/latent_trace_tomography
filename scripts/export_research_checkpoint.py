@@ -5,6 +5,7 @@ captures. export additionally checks pinned original evidence before redaction.
 """
 
 import argparse
+import ast
 from collections import Counter
 from datetime import datetime
 import hashlib
@@ -53,7 +54,13 @@ CONTROL_COUNTS = {
     "verified_patches": 24,
     "verified_positions": 288,
 }
-SCHEMA = "ltt-paired-projection-checkpoint-v1"
+SCHEMA = "ltt-paired-projection-checkpoint-v2"
+PASS_FIRST = "gpt2-two-docket-answer-map-swap-20261202"
+FAIL_FIRST = "gpt2-two-docket-fail-first-20261202"
+ROLES = ("recipient", "cue", "matched")
+# Release commitment, obtained from the pinned private bundles. Covers the schema
+# and every public field, independently of whitespace or object key order.
+PROJECTION_SHA256 = "ef97000a9c6a2f120e1172d071a69f577631ebae15f01de024491af2f6cf997a"
 
 
 def require(test, message):
@@ -67,6 +74,114 @@ def digest(path):
 
 def read(path):
     return json.loads(path.read_bytes())
+
+
+def canonical_sha(obj):
+    data = json.dumps(
+        obj, sort_keys=True, ensure_ascii=True, separators=(",", ":"), allow_nan=False
+    )
+    return hashlib.sha256(data.encode("ascii")).hexdigest()
+
+
+def forecast_projection(root, name, fc):
+    # Read but never execute the original frozen scoring code.
+    nodes = [
+        n.value
+        for n in ast.parse((root / "score.py").read_bytes()).body
+        if isinstance(n, ast.Assign)
+        and any(isinstance(t, ast.Name) and t.id == "TOL" for t in n.targets)
+    ]
+    require(len(nodes) == 1 and ast.literal_eval(nodes[0]) == TOL, "frozen scoring thresholds")
+    last = name == FAIL_FIRST
+    require(
+        fc["predict_for_each"] == dict.fromkeys(TOL, "positive")
+        and fc.get("first_row_foil_for_each") == (dict.fromkeys(TOL, "negative") if last else None)
+        and fc.get("sign_thresholds") == (TOL if last else None),
+        "frozen competing forecasts",
+    )
+    return {
+        "permit_prediction": fc["predict_for_each"],
+        "first_row_foil": fc.get("first_row_foil_for_each"),
+        "thresholds": ast.literal_eval(nodes[0]),
+        "thresholds_source": "score.py + forecast.json" if last else "score.py",
+    }
+
+
+def row_pair(before, after, old_bind, new_bind):
+    lines = before.splitlines(keepends=True)
+    legend = ["- PASS maps to FINAL: B\n", "- FAIL maps to FINAL: A\n"]
+    reordered = after.splitlines(keepends=True)
+    require(
+        lines[3:5] == legend and reordered[3:5] == legend[::-1], "not the two frozen legend orders"
+    )
+    reordered[3:5] = reordered[3:5][::-1]
+    normalized = "".join(reordered)
+    require(normalized == before, "changed text outside legend permutation")
+    start = sum(map(len, lines[:3]))
+    end = start + sum(map(len, legend))
+
+    def token_blocks(binding, order):
+        outside = []
+        blocks = [[], []]
+        middle = start + len(order[0])
+        for i, (token, (lo, hi)) in enumerate(zip(binding["ids"], binding["offsets"], strict=True)):
+            if hi <= start or lo >= end:
+                outside.append([i, token, lo, hi])
+            elif start <= lo < hi <= middle:
+                blocks[0].append([token, lo - start, hi - start])
+            else:
+                require(middle <= lo < hi <= end, "token crosses legend row")
+                blocks[1].append([token, lo - middle, hi - middle])
+        return outside, blocks
+
+    outside, blocks = token_blocks(old_bind, legend)
+    outside2, blocks2 = token_blocks(new_bind, legend[::-1])
+    require(
+        outside == outside2 and blocks == blocks2[::-1] and [len(b) for b in blocks] == [8, 9],
+        "token/offset change beyond whole-row permutation",
+    )
+
+    def sha(t):
+        return hashlib.sha256(t.encode()).hexdigest()
+
+    return {
+        "pass_first_sha256": sha(before),
+        "fail_first_sha256": sha(after),
+        "fail_first_reordered_to_pass_first_sha256": sha(normalized),
+        "outside_legend_ids_offsets_sha256": canonical_sha(outside),
+    }
+
+
+def paired_prompts(work):
+    panels = []
+    for name in (PASS_FIRST, FAIL_FIRST):
+        root = work / name
+        path = root / "panel.json"
+        freeze = root / "freeze.json"
+        require(
+            digest(freeze) == RUNS[name][2]
+            and digest(path) == read(freeze)["manifest"]["files"]["panel.json"],
+            "panel source",
+        )
+        panels.append(read(path))
+    evidence = {}
+    for unit in IDS:
+        evidence[unit] = {}
+        for role in ROLES:
+            texts = []
+            bindings = []
+            for panel in panels:
+                cell = panel["groups"][unit][role]
+                q = panel["packet"][cell]
+                require(
+                    q["doc"] == IDS[unit]
+                    and hashlib.sha256(q["text"].encode()).hexdigest() == q["sha256"],
+                    "pair binding",
+                )
+                texts.append(q["text"])
+                bindings.append(panel["bindings"][cell])
+            evidence[unit][role] = row_pair(*texts, *bindings)
+    return evidence
 
 
 def derive(arms, permit):
@@ -91,7 +206,7 @@ def derive(arms, permit):
 
 
 def verify(public):
-    require(set(public) == {"schema", "runs"}, "unexpected public fields")
+    require(set(public) == {"schema", "runs", "order_only_pairs"}, "unexpected public fields")
     require(public["schema"] == SCHEMA and set(public["runs"]) == set(RUNS), "run inventory")
     for name, (permit, first, freeze, score) in RUNS.items():
         run = public["runs"][name]
@@ -109,10 +224,22 @@ def verify(public):
                 "controls",
                 "targets",
                 "grade_counts",
+                "forecast",
             },
             "unexpected run fields",
         )
         hashes = run["sha256"]
+        last = name == FAIL_FIRST
+        require(
+            run["forecast"]
+            == {
+                "permit_prediction": dict.fromkeys(TOL, "positive"),
+                "first_row_foil": dict.fromkeys(TOL, "negative") if last else None,
+                "thresholds": TOL,
+                "thresholds_source": "score.py + forecast.json" if last else "score.py",
+            },
+            "forecast contract",
+        )
         require(
             set(hashes) == set(SOURCES)
             and hashes["freeze.json"] == freeze
@@ -146,6 +273,22 @@ def verify(public):
             run["grade_counts"] == {k: grades[k] for k in ("hit", "miss", "unresolved")},
             "grade totals",
         )
+    pairs = public["order_only_pairs"]
+    require(
+        set(pairs) == set(IDS) and all(set(roles) == set(ROLES) for roles in pairs.values()),
+        "six row pairs",
+    )
+    for roles in pairs.values():
+        for item in roles.values():
+            require(
+                item["pass_first_sha256"] == item["fail_first_reordered_to_pass_first_sha256"]
+                and item["pass_first_sha256"] != item["fail_first_sha256"],
+                "order-only commitment",
+            )
+    require(
+        canonical_sha(public) == PROJECTION_SHA256,
+        "public projection does not match release commitment",
+    )
 
 
 def export_run(root, name):
@@ -287,6 +430,7 @@ def export_run(root, name):
         out[unit] = {"arms": arms, "result": result}
     return {
         "sha256": hashes,
+        "forecast": forecast_projection(root, name, fc),
         "pass_letter": permit,
         "first_row": first,
         "docket_ids": IDS,
@@ -309,7 +453,11 @@ def main():
     ex.add_argument("public", type=Path)
     a = p.parse_args()
     if a.action == "export":
-        public = {"schema": SCHEMA, "runs": {n: export_run(a.work / n, n) for n in RUNS}}
+        public = {
+            "schema": SCHEMA,
+            "runs": {n: export_run(a.work / n, n) for n in RUNS},
+            "order_only_pairs": paired_prompts(a.work),
+        }
         verify(public)
         with a.public.open("x") as f:
             json.dump(public, f, sort_keys=True, indent=2, allow_nan=False)

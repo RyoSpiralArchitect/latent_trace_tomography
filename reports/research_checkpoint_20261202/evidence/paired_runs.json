@@ -1,4 +1,46 @@
 {
+  "order_only_pairs": {
+    "U1": {
+      "cue": {
+        "fail_first_reordered_to_pass_first_sha256": "5b4cda4a96ac75fe1626cb347f372ded92780c61e6ce1c1c2ef1975bf93e3dc2",
+        "fail_first_sha256": "589e4191421bad9b26a4a5f9ba60193406dcb5abdd93c398d3728f46df67af92",
+        "outside_legend_ids_offsets_sha256": "0bb98404e78abfd1dffac8a640b492db8f6487c3235017840882887b6d6389b5",
+        "pass_first_sha256": "5b4cda4a96ac75fe1626cb347f372ded92780c61e6ce1c1c2ef1975bf93e3dc2"
+      },
+      "matched": {
+        "fail_first_reordered_to_pass_first_sha256": "52adcad3b1054157c558d5c9ef1b0238ee8c82081ef5eb4250cfd064ecfad310",
+        "fail_first_sha256": "6f07a54a3bd687c394d567c3085581f17df4556ab3ca8f87e0eb823d02a054aa",
+        "outside_legend_ids_offsets_sha256": "d48b7ff04f3ccfacbbff7b628e02e855e4689b3d56cab2d31f51dcc96a1a2372",
+        "pass_first_sha256": "52adcad3b1054157c558d5c9ef1b0238ee8c82081ef5eb4250cfd064ecfad310"
+      },
+      "recipient": {
+        "fail_first_reordered_to_pass_first_sha256": "a68996d194fafaa45fe3e0c9309439a4d539c05982d2acb5ce3d81764d1ed70c",
+        "fail_first_sha256": "7549fa159e8a847f45e0393c156cc4ce889f88c98f120cc1a62950d5d8c741b0",
+        "outside_legend_ids_offsets_sha256": "fe082e3ee250ea5c783b35bc02c2f3cbaef196c0eadbb23dcd0e9c84c6ab4ee9",
+        "pass_first_sha256": "a68996d194fafaa45fe3e0c9309439a4d539c05982d2acb5ce3d81764d1ed70c"
+      }
+    },
+    "U2": {
+      "cue": {
+        "fail_first_reordered_to_pass_first_sha256": "b006fb5e2fe29d25d56fc9608c3d898c2a2b473822d3578e7be22555cdb67184",
+        "fail_first_sha256": "f81ae42a898ad4ba68c042bd436839e2d7fc59d2defaea6b8bbf559d37a8a538",
+        "outside_legend_ids_offsets_sha256": "e5412da38111f1a12f758fd0f241bd534164bfff12bca2c15287a0950c2e2a6e",
+        "pass_first_sha256": "b006fb5e2fe29d25d56fc9608c3d898c2a2b473822d3578e7be22555cdb67184"
+      },
+      "matched": {
+        "fail_first_reordered_to_pass_first_sha256": "a7fe16aef7e42379a168c782cafc836c25822636e6e4eb1c703fa9e3cff3e106",
+        "fail_first_sha256": "4c8d991c64f5fa01082f42e63791fe0fcc9c8e565f12e873456e7309ce277d46",
+        "outside_legend_ids_offsets_sha256": "521a81d7aab265e426f871b92a94e17d755e7a57d3cabf625a181f36cc566f60",
+        "pass_first_sha256": "a7fe16aef7e42379a168c782cafc836c25822636e6e4eb1c703fa9e3cff3e106"
+      },
+      "recipient": {
+        "fail_first_reordered_to_pass_first_sha256": "127818ff028f63ee8075a9d87ee2f1678122036226558a8f83ab5e46c513f340",
+        "fail_first_sha256": "8fdb8a0117dd96fefd94c96c92cf744d83e7586e005d9be06bf5ea3a3ee23029",
+        "outside_legend_ids_offsets_sha256": "e26a1654993ced682b7a905b393dcda4cba200d95037aed2293d6342288b4a44",
+        "pass_first_sha256": "127818ff028f63ee8075a9d87ee2f1678122036226558a8f83ab5e46c513f340"
+      }
+    }
+  },
   "runs": {
     "gpt2-two-docket-answer-map-swap-20261202": {
       "api_calls": 0,
@@ -13,6 +55,20 @@
         "U2": "DOC-FF04EB6E6738"
       },
       "first_row": "PASS",
+      "forecast": {
+        "first_row_foil": null,
+        "permit_prediction": {
+          "front_shift": "positive",
+          "interaction": "positive",
+          "rear_shift": "positive"
+        },
+        "thresholds": {
+          "front_shift": 0.0002,
+          "interaction": 0.0004,
+          "rear_shift": 0.0002
+        },
+        "thresholds_source": "score.py"
+      },
       "grade_counts": {
         "hit": 6,
         "miss": 0,
@@ -132,6 +188,24 @@
         "U2": "DOC-FF04EB6E6738"
       },
       "first_row": "FAIL",
+      "forecast": {
+        "first_row_foil": {
+          "front_shift": "negative",
+          "interaction": "negative",
+          "rear_shift": "negative"
+        },
+        "permit_prediction": {
+          "front_shift": "positive",
+          "interaction": "positive",
+          "rear_shift": "positive"
+        },
+        "thresholds": {
+          "front_shift": 0.0002,
+          "interaction": 0.0004,
+          "rear_shift": 0.0002
+        },
+        "thresholds_source": "score.py + forecast.json"
+      },
       "grade_counts": {
         "hit": 0,
         "miss": 6,
@@ -251,6 +325,20 @@
         "U2": "DOC-FF04EB6E6738"
       },
       "first_row": "PASS",
+      "forecast": {
+        "first_row_foil": null,
+        "permit_prediction": {
+          "front_shift": "positive",
+          "interaction": "positive",
+          "rear_shift": "positive"
+        },
+        "thresholds": {
+          "front_shift": 0.0002,
+          "interaction": 0.0004,
+          "rear_shift": 0.0002
+        },
+        "thresholds_source": "score.py"
+      },
       "grade_counts": {
         "hit": 6,
         "miss": 0,
@@ -358,5 +446,5 @@
       "training": 0
     }
   },
-  "schema": "ltt-paired-projection-checkpoint-v1"
+  "schema": "ltt-paired-projection-checkpoint-v2"
 }

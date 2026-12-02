@@ -27,7 +27,9 @@ The first switch changes which letter means permit: a fixed-A account fails. The
 
 Each of the three acquisitions recorded 36 logical trials and 216 forwards: six known captures, eight anchor arms, six target captures, eight primary arms and eight technical repeats. The last run reproduced the eight original-order anchor arms with max raw-logit error zero; CPU audit reconstructed 24 patches at 288 positions. Independent scoring agreed. No API calls or training were used for these three runs. The last two runs use the **same dockets**, not new samples.
 
-[Public paired-run evidence](evidence/paired_runs.json). From the repository root:
+In the [public paired-run evidence](evidence/paired_runs.json), each `forecast` records the locked direction; only the final run names the first-row alternative. The six `order_only_pairs` entries cover the recipient and both donors for each docket. At export, restoring PASS-first line order had to reproduce the earlier prompt exactly, with identical tokens and offsets outside the legend. The public verifier checks the pinned digest of the entire sanitized extract as well as its arithmetic. The digests identify the retained material; they do not turn it into independent hardware evidence.
+
+From the repository root:
 
 ```sh
 python3 -B -S scripts/export_research_checkpoint.py verify reports/research_checkpoint_20261202/evidence/paired_runs.json

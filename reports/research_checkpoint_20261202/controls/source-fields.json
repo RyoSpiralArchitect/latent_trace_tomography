@@ -1,0 +1,159 @@
+{
+  "format": "ltt-intermediate-score-excerpts-v1",
+  "sources": [
+    {
+      "source": "gpt2-candidate-span-20261123/strict_boundary.json",
+      "sha256": "8d789e890660ee768be0cd79c32a354672fa8820a60678ede1baaafdba4a5d26",
+      "fields": {
+        "/status": "INELIGIBLE_BEFORE_INFERENCE",
+        "/exact_native_boundaries": {
+          "all": [
+            0,
+            96
+          ],
+          "primary": [
+            0,
+            12
+          ]
+        },
+        "/new_model_forwards": 0
+      }
+    },
+    {
+      "source": "gpt2-candidate-span-20261123/score.json",
+      "sha256": "0c8c756ffa239364b555b97aab915a9797bdbb24781bec4c8811719eb329ee38",
+      "fields": {
+        "/primary_variable_payload/approvals": {
+          "cue_only": 0,
+          "cue_plus_last": 0,
+          "cue_plus_span": 7,
+          "cue_plus_span_null": 0
+        },
+        "/primary_variable_payload/status": "ADVANCE_INCREMENT"
+      }
+    },
+    {
+      "source": "gpt2-relation-donor-20261123/score.json",
+      "sha256": "a3bfb0f1e55e6715cfcab949188c670b95f3e77be7c7a431e0ee10b9ad2bb2af",
+      "fields": {
+        "/gate/approvals": {
+          "cue_only": 0,
+          "match": 34,
+          "match_alone": 0,
+          "match_equal": 0,
+          "match_null": 0,
+          "other": 0,
+          "other_alone": 0,
+          "other_equal": 0,
+          "other_null": 0,
+          "sham": 0
+        },
+        "/gate/n": 72,
+        "/gate/status": "NATIVE_ONLY"
+      }
+    },
+    {
+      "source": "gpt2-donor-direction-dose-20261123/score.json",
+      "sha256": "2a3d3093bb8839095e94d75d432b3d26f3bc8d4b3f07992891659eb1eaf74eae",
+      "fields": {
+        "/gate/approvals": {
+          "MM": 14,
+          "MO": 0,
+          "OM": 1,
+          "OO": 0,
+          "alone_MM": 0,
+          "alone_MO": 0,
+          "alone_OM": 0,
+          "alone_OO": 0,
+          "cue_only": 0,
+          "rot_MM": 0,
+          "rot_MO": 0,
+          "rot_OM": 0,
+          "rot_OO": 0,
+          "sham": 0
+        },
+        "/gate/n": 72,
+        "/gate/status": "DIRECTION_AT_M_PROFILE"
+      }
+    },
+    {
+      "source": "gpt2-docket-id-code-cross-20261123/score.json",
+      "sha256": "c86ad4869c4db384ef536bf091824e145d9744e756e5b2d64a32cd6aef4f3549",
+      "fields": {
+        "/decision/status": "EXACT_CODE",
+        "/decision/match_denom": 24,
+        "/decision/informative_text_denom": 20,
+        "/decision/crossed_text_predictions/code/hits": 24,
+        "/decision/crossed_text_predictions/code/informative_hits": 20
+      }
+    },
+    {
+      "source": "gpt2-eight-token-halves-20261123/score.json",
+      "sha256": "8925bccfa48eacf8555a4fe4e91e63cc77e8841ff864091a7ffd3750d978cea0",
+      "fields": {
+        "/decision/primary/classification": "MIXED",
+        "/decision/secondary/classification": "MIXED",
+        "/decision/same_joint_labels_out_of_10": 5
+      }
+    },
+    {
+      "source": "gpt2-four-role-self-control-20261123/score.json",
+      "sha256": "8e3ae90a5db0c91496d569ff21fd22b66acf6f9741e9cf307de3fa0bafd84732",
+      "fields": {
+        "/decision/status": "NO_SELF_RESCUE",
+        "/decision/focal_counts": {
+          "ST_of_8": 0,
+          "TS_of_8": 0,
+          "any_of_8": 0,
+          "paired_patterns": {
+            "NEITHER": 4
+          },
+          "roles_rescued_in_both_IDs_of_4": 0,
+          "roles_rescued_in_one_ID_of_4": 0,
+          "roles_with_no_rescue_of_4": 4
+        }
+      }
+    },
+    {
+      "source": "gpt2-four-role-answer-margin-20261125/score.json",
+      "sha256": "ff7c370eae9782fb270190b2690c618cdf01cdaa69b880e032ad1921d0140054",
+      "fields": {
+        "/focal/n_cells": 8,
+        "/focal/n_roles": 4,
+        "/focal/additive_prediction_signs": {
+          "negative": 1,
+          "positive": 7
+        },
+        "/focal/interaction_signs": {
+          "positive": 8
+        },
+        "/focal/both_singles_shift_toward_permit": 8,
+        "/tolerances": {
+          "additive_prediction": 0.00030000000000000003,
+          "interaction": 0.0004,
+          "margin": 0.0001,
+          "raw_logit": 0.00005,
+          "shift": 0.0002
+        }
+      }
+    },
+    {
+      "source": "gpt2-two-unseen-docket-margins-20261201/panel.json",
+      "sha256": "f368fd0b215de8782c8b098bf69f03c4bb61a06bd27a49f1cab2d4587f86b912",
+      "fields": {
+        "/selection": {
+          "U1": {
+            "counter": 1483,
+            "docket": "DOC-C5643E180C90",
+            "stratum": 4
+          },
+          "U2": {
+            "counter": 242,
+            "docket": "DOC-FF04EB6E6738",
+            "stratum": 5
+          }
+        }
+      }
+    }
+  ]
+}

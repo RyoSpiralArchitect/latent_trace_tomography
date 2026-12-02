@@ -21,6 +21,7 @@ REQUIRED_FILES = (
     "pyproject.toml",
     "MANIFEST.in",
     "Makefile",
+    "scripts/export_research_checkpoint.py",
 )
 REQUIRED_TREES = (
     "docs",

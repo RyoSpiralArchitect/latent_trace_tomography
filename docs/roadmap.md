@@ -1,5 +1,7 @@
 # Roadmap
 
+For the current experiment sequence and stop rules, see the [December 2026 decision roadmap](research_roadmap_20261202.md) ([日本語](research_roadmap_20261202.ja.md)). The phases below describe the original instrument and formal contract, not a ledger of later successor runs.
+
 ## Phase 0: instrument calibration
 
 Status: implemented.
@@ -21,8 +23,9 @@ label-permutation, non-identifiability, and heldout-challenge gates.
 ## Phase 1: one OSS causal axis
 
 Status: design frozen; discovery authorization, final execution lock, and
-private post-output sealed-evaluation authorization unassigned. Zero model and
-API calls have occurred.
+private post-output sealed-evaluation authorization templates unassigned in this repository.
+The templates do not attest or authorize a live run. Separately authorized discovery
+and bounded successor measurements are distinguished in the [evidence history](../reports/research_checkpoint_20261202/trajectory.md).
 
 The exact generator produces a complete 2 × 2 × 2 design over semantic
 solution, surface cue, and answer codebook for every content seed. Interchange

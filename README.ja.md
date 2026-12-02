@@ -36,6 +36,8 @@ promptの変更は既知の線形Radon operatorではなく、計算そのもの
 
 ## 現在あるもの
 
+- [12月2日の研究総括](reports/research_checkpoint_20261202/README.ja.md)と[今後の判断・停止条件](docs/research_roadmap_20261202.ja.md)：公開重みのGPT-2で回答表の行順だけを変えると6方向すべてが反転し、許可側という予測は0/6でした。これは内部介入の結果で、APIの文章からの帰属ではありません。
+
 - [助言で判断が変わるとき、変わらないとき](reports/advisory_interventions_20261104/README.ja.md)。
   第6層で不許可の助言を移すと、GPT-2 mixedは24/24条件で不許可に変わり、GPT-2 semanticは0/24でした。
   新しい6案件では、申請コードの末尾も一緒に移してなお、コード不一致の案件は許可に変わりませんでした。

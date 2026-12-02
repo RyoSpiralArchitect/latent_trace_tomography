@@ -42,6 +42,8 @@ a controlled input orbit.
 
 ## What exists now
 
+- [December 2 research synthesis](reports/research_checkpoint_20261202/README.md) and [decision roadmap](docs/research_roadmap_20261202.md): reversing only the answer-map rows reversed all six signed effects in one open GPT-2 checkpoint. The permit forecast had zero hits out of six; this is an intervention result, not output-only attribution.
+
 - [Where an advisory changes the answer, and where it does not](reports/advisory_interventions_20261104/README.md):
   a fixed layer-6 cue patch changed GPT-2 mixed to rejection in 24/24 conditions, versus 0/24
   for GPT-2 semantic. On six fresh dockets, patching the candidate-code endpoint as well did

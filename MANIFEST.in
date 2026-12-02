@@ -8,6 +8,7 @@ include RESPONSIBLE_USE.md
 include RESPONSIBLE_USE.ja.md
 include pyproject.toml
 include Makefile
+include scripts/export_research_checkpoint.py
 
 graft docs
 graft schemas

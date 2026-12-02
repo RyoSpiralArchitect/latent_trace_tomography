@@ -6,6 +6,8 @@
 [弱観測の実験記録](../reports/weak_projection_checkpoint_20261102/README.ja.md)をお読みください。
 未観測の回答を予測することと、内部の介入値を推定することを分けて報告しています。以前の棄権も事後診断とは別に残しています。
 
+最新の総括は[回答表3条件の比較](../reports/research_checkpoint_20261202/README.ja.md)と[次の判断・停止条件](research_roadmap_20261202.ja.md)をご覧ください。
+
 ## 目的別の入口
 
 | 目的 | English | 日本語 |

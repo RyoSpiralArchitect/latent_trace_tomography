@@ -1,0 +1,47 @@
+{
+  "scope": "October 20 discovery only; retrospective summary, not new acquisition or qualified profiles",
+  "summary_sha256": "ae54d6625d558ba72344ba7318a9ccf7e9a7158d1b36183b9dec2b0a290dcbef",
+  "source_sha256": {
+    "attempt_receipt": "628ec56d4ca175116d290085d36b7137f42e668dcad873ca77668d2f4bbfaa54",
+    "results_manifest": "41caf0a0e04bda18ab9198d1e443232dedc67b4e710dd002745789ce22e8cd7d",
+    "runner_method": "73eb8824c94e0ccf6cbf89e3ec8f3922ef12ea57b118d7de14baf9ccbc149bea",
+    "site_discovery_report": "db62ec55c030e0b33202927bd778033b1e6318291e3458b7e8698d360bda9f36"
+  },
+  "counts": {
+    "logical_trials_completed": 55872,
+    "logical_trials_started": 55872,
+    "physical_forwards_completed": 168941,
+    "physical_forwards_started": 168941,
+    "physical_started_by_kind": {
+      "capture_prefill": 576,
+      "decode": 113069,
+      "prefill": 55296
+    },
+    "wall_clock_seconds": 2843.8278117198497
+  },
+  "units": {
+    "discovery_content_seeds": 8,
+    "model_descendants": 9,
+    "named_clusters": 3,
+    "population_independence_established": false,
+    "primary_unit": "dependency_cluster_id",
+    "warning": "Logical trials, candidates, and nine descendants are not independent n."
+  },
+  "unstable_selected_sites": [
+    {
+      "model_unit_id": "unit-gpt2-mixed",
+      "causal_variable": "answer_codebook",
+      "selection_frequency": 0.625
+    },
+    {
+      "model_unit_id": "unit-gpt2-surface",
+      "causal_variable": "answer_codebook",
+      "selection_frequency": 0.625
+    },
+    {
+      "model_unit_id": "unit-smollm2-surface",
+      "causal_variable": "answer_codebook",
+      "selection_frequency": 0.5
+    }
+  ]
+}

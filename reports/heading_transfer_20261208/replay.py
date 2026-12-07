@@ -138,12 +138,18 @@ def four():
             if stage == "primary":
                 hits += len(contrasts)
     need(hits == s["hits"] == 6 and s["unresolved"] == s["misses"] == 0, "fourth grading")
-    audit = obj("fourth/independent.json")
+    audit = obj(
+        "fourth/independent.json",
+        "000e440e9cf014cff66e28134a3e5c0ba17ee345181ffe2034af73390fd70b8c",
+    )
     need(
         audit["status"] == "AGREES"
         and audit["score_sha"] == STAGES["fourth"]
         and audit["receipt_sha"] == s["receipt_sha"]
-        and audit["n_sign_calls"] == hits,
+        and audit["n_sign_calls"] == hits
+        and audit["counts"] == {"hit": hits}
+        and audit["verified_factorials"] == len(forecast["frozen_IDs"])
+        and audit["api_calls"] == audit["new_forwards"] == 0,
         "fourth audit",
     )
     return {"new_signs": hits, "trials": len(rr), "physical_forwards": 216}
@@ -361,11 +367,40 @@ def folds():
     }
 
 
+def check_fresh(forecast):
+    """Disjoint docket and code suffixes against the three public predecessor panels."""
+    previous = set()
+    for label in ("fourth", "weak", "screen"):
+        frozen = obj(label + "/freeze.json", score(label)["pin"])
+        pins = (frozen["manifest"] if label == "fourth" else frozen)["files"]
+        if label == "screen":
+            need(forecast["parent_panel_sha256"] == pins["panel.json"], "confirmation parent")
+        p = obj(label + "/panel.json.gz", pins["panel.json"])
+        prompts = (
+            [x["text"] for x in p["packet"].values()]
+            if label == "fourth"
+            else [x["prompt"] for x in p]
+        )
+        for prompt in prompts:
+            previous.update(re.findall(r"\b(?:DOC|REQ)-([0-9A-F]{12})\b", prompt))
+    new = []
+    for c in forecast["cases"]:
+        for k, prefix in (("docket", "DOC"), ("required", "REQ"), ("candidate", "REQ")):
+            m = re.fullmatch(prefix + r"-([0-9A-F]{12})", c[k])
+            need(m is not None, "invalid identifier")
+            new.append(m[1])
+    need(
+        len(new) == len(set(new)) == 48 and not previous.intersection(new),
+        "not fresh public identifiers",
+    )
+
+
 def pair():
     s = score("pair")
     frozen = obj("pair/freeze.json", s["pin"])["files"]
     data("pair/protocol.md", frozen["protocol.md"])
     f = obj("pair/forecast.json", frozen["forecast.json"])
+    check_fresh(f)
     jobs = obj("pair/dispatch.json", frozen["dispatch.json"])
     opening = obj("pair/opening.json", s["opening_sha256"])
     rc = obj("pair/receipt.json", s["receipt_sha256"])
@@ -452,11 +487,19 @@ def pair():
         and patterns == {("B", "A", "B", "B"): 16},
         "observed joint hits",
     )
-    i = obj("pair/independent.json")
+    i = obj(
+        "pair/independent.json", "a5c9204d14d57ced43be32abf3a8824eb6bcff007d69b733ef7e2a54ec935494"
+    )
     need(
         i["score_sha256"] == STAGES["pair"]
         and i["status"] == "agrees"
-        and i["counts"] == s["counts"],
+        and i["counts"] == s["counts"]
+        and i["forecast_sha256"] == frozen["forecast.json"]
+        and i["dockets_verified"] == len(f["cases"])
+        and i["logical"] == len(rr)
+        and i["physical"] == rc["physical_forwards"]
+        and i["new_model_forwards"] == 0
+        and i["transitions"] == s["transitions"],
         "independent audit",
     )
     return {

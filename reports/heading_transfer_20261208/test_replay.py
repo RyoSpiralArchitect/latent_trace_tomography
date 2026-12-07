@@ -2,6 +2,9 @@
 
 import copy
 import hashlib
+import json
+from pathlib import Path
+import re
 import unittest
 from unittest.mock import patch
 
@@ -9,6 +12,35 @@ import replay as r
 
 
 class ReplayTests(unittest.TestCase):
+    def test_contradictory_independent_files_fail_digest(self):
+        read = Path.read_bytes
+        for label, fn in [("fourth", r.four), ("pair", r.pair)]:
+
+            def changed(path):
+                b = read(path)
+                if path == r.E / label / "independent.json":
+                    v = json.loads(b)
+                    v["counts"] = {"miss": 6}
+                    return json.dumps(v).encode()
+                return b
+
+            with (
+                patch.object(Path, "read_bytes", changed),
+                self.assertRaisesRegex(ValueError, "digest mismatch"),
+            ):
+                fn()
+
+    def test_reject_duplicate_prior_code_and_wrong_parent(self):
+        f = r.obj("pair/forecast.json")
+        old = re.search(r"REQ-[A-F0-9]{12}", r.obj("screen/panel.json.gz")[0]["prompt"])[0]
+        for replacement in (old, f["cases"][1]["candidate"]):
+            forged = copy.deepcopy(f)
+            forged["cases"][0]["required"] = replacement
+            with self.assertRaisesRegex(ValueError, "not fresh"):
+                r.check_fresh(forged)
+        with self.assertRaisesRegex(ValueError, "confirmation parent"):
+            r.check_fresh({**f, "parent_panel_sha256": "0" * 64})
+
     def test_verified_terminal_outcomes(self):
         s = r.replay()
         self.assertEqual(s["confirmation"]["joint_hits"], 16)

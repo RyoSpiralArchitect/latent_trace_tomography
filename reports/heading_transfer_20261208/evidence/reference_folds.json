@@ -1,0 +1,320 @@
+{
+  "execution": {
+    "diagnostics_or_reveal": 0,
+    "fits": 0,
+    "heldout_label_reads": 0,
+    "model_calls": 0,
+    "prediction_commitments": 0,
+    "training_runs": 0
+  },
+  "measured": {
+    "P_global_challenge_log_loss": "not_measured",
+    "T_continuous_MAE": "not_measured",
+    "descriptive_scoring_if_later_authorized": "not_precluded_by_stability_failure",
+    "do_not_filter_unresolved_development_units": true,
+    "folds_with_measured_development_stability_block": 3,
+    "formal_blind_fold_authorizations_and_commitments": "not_supplied",
+    "post_discovery_lock_and_source_bound_ledgers": "not_supplied",
+    "route_specific_iia_self_sham_control_codebook": "not_measured_on_required_disjoint_evaluation_panel"
+  },
+  "minimum_frequency": 0.75,
+  "original_audit_sha256": "102202b99db75ffcf6c93db34c9da1e2fede36877ecd5e22d778c9ea9d0dd40d",
+  "outer_folds": [
+    {
+      "continuous_transfer_MAE": null,
+      "development_clusters": [
+        "dependency-78d6ce6c3ffb3a26",
+        "dependency-c7b044f5d90ee6f6"
+      ],
+      "development_units": [
+        "unit-gpt2-mixed",
+        "unit-gpt2-semantic",
+        "unit-gpt2-surface",
+        "unit-pythia-mixed",
+        "unit-pythia-semantic",
+        "unit-pythia-surface"
+      ],
+      "heldout_dependency_cluster_id": "dependency-535f58f7b3486496",
+      "heldout_profile_labels_read": false,
+      "heldout_units": [
+        "unit-smollm2-mixed",
+        "unit-smollm2-semantic",
+        "unit-smollm2-surface"
+      ],
+      "interpretable_profile_transfer": "blocked_by_unresolved_development_reference",
+      "prospective_challenge_log_loss": null,
+      "secondary_anchor_AUROC": null,
+      "unresolved_development_units_due_to_measured_stability": [
+        "unit-gpt2-mixed",
+        "unit-gpt2-surface"
+      ]
+    },
+    {
+      "continuous_transfer_MAE": null,
+      "development_clusters": [
+        "dependency-535f58f7b3486496",
+        "dependency-c7b044f5d90ee6f6"
+      ],
+      "development_units": [
+        "unit-gpt2-mixed",
+        "unit-gpt2-semantic",
+        "unit-gpt2-surface",
+        "unit-smollm2-mixed",
+        "unit-smollm2-semantic",
+        "unit-smollm2-surface"
+      ],
+      "heldout_dependency_cluster_id": "dependency-78d6ce6c3ffb3a26",
+      "heldout_profile_labels_read": false,
+      "heldout_units": [
+        "unit-pythia-mixed",
+        "unit-pythia-semantic",
+        "unit-pythia-surface"
+      ],
+      "interpretable_profile_transfer": "blocked_by_unresolved_development_reference",
+      "prospective_challenge_log_loss": null,
+      "secondary_anchor_AUROC": null,
+      "unresolved_development_units_due_to_measured_stability": [
+        "unit-gpt2-mixed",
+        "unit-gpt2-surface",
+        "unit-smollm2-surface"
+      ]
+    },
+    {
+      "continuous_transfer_MAE": null,
+      "development_clusters": [
+        "dependency-535f58f7b3486496",
+        "dependency-78d6ce6c3ffb3a26"
+      ],
+      "development_units": [
+        "unit-pythia-mixed",
+        "unit-pythia-semantic",
+        "unit-pythia-surface",
+        "unit-smollm2-mixed",
+        "unit-smollm2-semantic",
+        "unit-smollm2-surface"
+      ],
+      "heldout_dependency_cluster_id": "dependency-c7b044f5d90ee6f6",
+      "heldout_profile_labels_read": false,
+      "heldout_units": [
+        "unit-gpt2-mixed",
+        "unit-gpt2-semantic",
+        "unit-gpt2-surface"
+      ],
+      "interpretable_profile_transfer": "blocked_by_unresolved_development_reference",
+      "prospective_challenge_log_loss": null,
+      "secondary_anchor_AUROC": null,
+      "unresolved_development_units_due_to_measured_stability": [
+        "unit-smollm2-surface"
+      ]
+    }
+  ],
+  "units": {
+    "unit-gpt2-mixed": {
+      "dependency_cluster_id": "dependency-c7b044f5d90ee6f6",
+      "discovery_stability": {
+        "answer_codebook": {
+          "discovery_seeds": 8,
+          "minimum_met": false,
+          "same_site_seeds": 5,
+          "selected_site": "residual_stream_post.layer_1.carrier"
+        },
+        "semantic_solution": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 6,
+          "selected_site": "residual_stream_post.layer_3.carrier"
+        },
+        "surface_cue": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        }
+      }
+    },
+    "unit-gpt2-semantic": {
+      "dependency_cluster_id": "dependency-c7b044f5d90ee6f6",
+      "discovery_stability": {
+        "answer_codebook": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_3.carrier"
+        },
+        "semantic_solution": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        },
+        "surface_cue": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 7,
+          "selected_site": "residual_stream_post.layer_4.carrier"
+        }
+      }
+    },
+    "unit-gpt2-surface": {
+      "dependency_cluster_id": "dependency-c7b044f5d90ee6f6",
+      "discovery_stability": {
+        "answer_codebook": {
+          "discovery_seeds": 8,
+          "minimum_met": false,
+          "same_site_seeds": 5,
+          "selected_site": "residual_stream_post.layer_1.carrier"
+        },
+        "semantic_solution": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 6,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        },
+        "surface_cue": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 7,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        }
+      }
+    },
+    "unit-pythia-mixed": {
+      "dependency_cluster_id": "dependency-78d6ce6c3ffb3a26",
+      "discovery_stability": {
+        "answer_codebook": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        },
+        "semantic_solution": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        },
+        "surface_cue": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        }
+      }
+    },
+    "unit-pythia-semantic": {
+      "dependency_cluster_id": "dependency-78d6ce6c3ffb3a26",
+      "discovery_stability": {
+        "answer_codebook": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 6,
+          "selected_site": "residual_stream_post.layer_2.carrier"
+        },
+        "semantic_solution": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        },
+        "surface_cue": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 7,
+          "selected_site": "residual_stream_post.layer_1.carrier"
+        }
+      }
+    },
+    "unit-pythia-surface": {
+      "dependency_cluster_id": "dependency-78d6ce6c3ffb3a26",
+      "discovery_stability": {
+        "answer_codebook": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        },
+        "semantic_solution": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        },
+        "surface_cue": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        }
+      }
+    },
+    "unit-smollm2-mixed": {
+      "dependency_cluster_id": "dependency-535f58f7b3486496",
+      "discovery_stability": {
+        "answer_codebook": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        },
+        "semantic_solution": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        },
+        "surface_cue": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        }
+      }
+    },
+    "unit-smollm2-semantic": {
+      "dependency_cluster_id": "dependency-535f58f7b3486496",
+      "discovery_stability": {
+        "answer_codebook": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        },
+        "semantic_solution": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        },
+        "surface_cue": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        }
+      }
+    },
+    "unit-smollm2-surface": {
+      "dependency_cluster_id": "dependency-535f58f7b3486496",
+      "discovery_stability": {
+        "answer_codebook": {
+          "discovery_seeds": 8,
+          "minimum_met": false,
+          "same_site_seeds": 4,
+          "selected_site": "residual_stream_post.layer_15.carrier"
+        },
+        "semantic_solution": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        },
+        "surface_cue": {
+          "discovery_seeds": 8,
+          "minimum_met": true,
+          "same_site_seeds": 8,
+          "selected_site": "residual_stream_post.layer_0.carrier"
+        }
+      }
+    }
+  }
+}

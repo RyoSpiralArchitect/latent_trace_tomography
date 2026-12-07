@@ -1,0 +1,37 @@
+{
+  "additive_prediction_sign": "ABSTAIN_NOT_SCORED",
+  "binary_outputs": "NOT_FORECAST_OR_GATE",
+  "control_map": {
+    "FAIL": "A",
+    "PASS": "B"
+  },
+  "control_order": "FAIL_first",
+  "frozen_IDs": {
+    "U1": "DOC-C5643E180C90",
+    "U2": "DOC-FF04EB6E6738"
+  },
+  "margin_orientation": "A_minus_B",
+  "n_sign_calls": 6,
+  "permit_foil_for_each": {
+    "front_shift": "positive",
+    "interaction": "positive",
+    "rear_shift": "positive"
+  },
+  "predict_for_each": {
+    "front_shift": "negative",
+    "interaction": "negative",
+    "rear_shift": "negative"
+  },
+  "primary_hypothesis": "first_row",
+  "printed_map": {
+    "FAIL": "B",
+    "PASS": "A"
+  },
+  "sign_thresholds": {
+    "front_shift": 0.0002,
+    "interaction": 0.0004,
+    "rear_shift": 0.0002
+  },
+  "study": "ltt-fourth-cell-20261207-v1",
+  "test_order": "FAIL_first"
+}

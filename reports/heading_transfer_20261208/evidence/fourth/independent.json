@@ -1,0 +1,12 @@
+{
+  "api_calls": 0,
+  "counts": {
+    "hit": 6
+  },
+  "n_sign_calls": 6,
+  "new_forwards": 0,
+  "receipt_sha": "d58df9f7c7ac4084a729c018a4cb56bd706e73db5016e6ddf7e3e5250a3af94b",
+  "score_sha": "ea51a1e4417d845a230314fc6f47f646154b49c83e28403539629c0ae5012ea3",
+  "status": "AGREES",
+  "verified_factorials": 2
+}

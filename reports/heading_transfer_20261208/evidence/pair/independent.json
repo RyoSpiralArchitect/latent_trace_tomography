@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "assessment": {
+      "hit": 16,
+      "miss": 0,
+      "unresolved": 0
+    },
+    "exercise": {
+      "hit": 16,
+      "miss": 0,
+      "unresolved": 0
+    },
+    "joint": {
+      "hit": 16,
+      "miss": 0,
+      "unresolved": 0
+    }
+  },
+  "dockets_verified": 16,
+  "forecast_sha256": "b744575e2aa16a078383e32c7bd3d9a98dfcc0baafd6813f4e7c6b402022694a",
+  "logical": 128,
+  "new_model_forwards": 0,
+  "physical": 768,
+  "score_sha256": "304bdd126d517ce9f4e7eb27fa88c06675c5728302777328916100d6724225c9",
+  "source": "native decoded observations + physical event counts; parse original prompt text",
+  "status": "agrees",
+  "transitions": {
+    "assessment": {
+      "B->B": 16
+    },
+    "exercise": {
+      "B->A": 16
+    }
+  }
+}

@@ -29,7 +29,7 @@ From the repository root, run:
 python3 -B -S reports/heading_transfer_20261208/replay.py
 ```
 
-Only Python's standard library is needed. The four gzip tables contain the original JSON-lines records, compressed losslessly; the verifier checks their **decompressed** SHA-256 digests against the receipts. It reconstructs the fourth-cell margins from recorded branch logits, counts other-family matches and heading transitions from decoded text, checks the three reference folds, and regrades the 16 paired predictions from the actual dispatched prompts and replies. Raw device journals, weights, activation tensors and host-specific acquisition programs are not distributed. Replay validates the archived observations and their bindings; it does not independently reproduce model inference.
+Only Python's standard library is needed. The four gzip-compressed natural-answer tables contain the original JSON-lines records, compressed losslessly; the verifier checks their **decompressed** SHA-256 digests against the receipts. It reconstructs the fourth-cell margins from recorded branch logits, counts other-family matches and heading transitions from decoded text, checks the three reference folds, and regrades the 16 paired predictions from the actual dispatched prompts and replies. Raw device journals, weights, activation tensors and host-specific acquisition programs are not distributed. Replay validates the archived observations and their bindings; it does not independently reproduce model inference.
 
 Replay also verifies that the forecast names the frozen parent panel, all 48 new docket/code suffixes are distinct and none appears in the three published predecessor panels. That is a public-panel check, not an independent audit of training data.
 

@@ -36,6 +36,8 @@ promptの変更は既知の線形Radon operatorではなく、計算そのもの
 
 ## 現在あるもの
 
+- [12月8日：見出しで答えが変わる条件の事前予測](reports/heading_transfer_20261208/README.ja.md)。SmolLM2 mixed の1個体で、未使用コード16/16組について反転と不変の両方を予測できました。GPT-2の4配置、先の96件の棄権、予測前に止めた別の評価も再検算できます。系統を越えた因果的な帰属ではありません。
+
 - [12月2日の研究総括](reports/research_checkpoint_20261202/README.ja.md)と[今後の判断・停止条件](docs/research_roadmap_20261202.ja.md)：公開重みのGPT-2で回答表の行順だけを変えると6方向すべてが反転し、許可側という予測は0/6でした。これは内部介入の結果で、APIの文章からの帰属ではありません。
 
 - [助言で判断が変わるとき、変わらないとき](reports/advisory_interventions_20261104/README.ja.md)。

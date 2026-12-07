@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-07T15:01:16.889674+00:00",
+  "manifest": {
+    "api_calls": 0,
+    "files": {
+      "anchors.json": "14be2f90d972f81835d734e0702e83c8041192a31261f6990f8adb892162223d",
+      "cpu.py": "832eaa3babd44005b2108086ab43301e090a86459819d122dfbdc551f6c3a406",
+      "design.py": "55fdd2c22404b2e549412b17c4b53237ce562334b447996dd05fd3c3028e2a4d",
+      "forecast.json": "00c0bb73626718f90c4954f9eeb028dcc5d5e5c40321fe2f8a63d46b84184601",
+      "independent.py": "68d1314f9f7268b67debd1cb1d8cd3c6ba15ca866659001abe1e7e79e261d3bf",
+      "measure.py": "4638c5f53f1e746c0296fd5c62c1a2a5f64fb1e89d84db2f6b685a511107d919",
+      "panel.json": "2fdf970b4ebb70c5de9513925ff0a83e9082e1ae5cdafd35d6880ae11e82c247",
+      "prior_reference.json": "e449fdf73a660a1d781a7b07626201cec83077753d4a0f9eb4080a9a8196522d",
+      "protocol.json": "2c26fcf5fa3ae858ce7e55560b1266f4676bcfc27a5d23874a5f241155336fe3",
+      "run_once.sh": "14987209d534e3948e86e235bb184e05a850cf7b575404d7d64b409f335dcde0",
+      "score.py": "69e1cf274d5484dadd2502e96d70ac99da982d83682463bde1166b2f8b4cf998",
+      "support/acquire.py": "474bdecfb3e0627b3b2e5eb40462f2c67be98af9c0cfb76147d84ecdee56e695",
+      "support/bindings.json": "d20a9bb1e106a0663490181bf9a2943a38ee1009172be157f002434685869095",
+      "support/engine.py": "5f80a8009faa8cec5f1964c511235ae73280828d36a7db45ebd0a87300150e90",
+      "support/gate_ref.py": "38ee4ed248f9b5eaec59486567ae7aa2a278d2aa6e850019757542cfae9186c1",
+      "support/legacy_span.py": "cac24ad42cb7ae8f19f74cda963380f3954b9aac0a3308e697af70c82659a5f0",
+      "support/lineage.json": "55acc6aeeb4beca00ecbc7a3dd5ed334772647ff3862b372b8c276d4dd909397",
+      "support/packet.json": "235acced7929307511d647843367b584a63c27b7e3b98f06d184ae6bda7d50f9",
+      "support/renderer_ref.py": "2f736cb7819508b2db2116025f6badbde3e77301cfaaf6879f0063fcbdb7360f",
+      "support/span.py": "7a62b6825e6999e6649a2c8c95b36fc068fc25d7166618ef3679fdba24075745",
+      "test_design.py": "056860b48e5d69fbce9a266485e1116c21b8a6fd7de1c72d5452fddac58ea676"
+    },
+    "logical": 36,
+    "model": "f6530287c23bb054fcbdbaaa1c53c5f91e4143546a02aabdac0a47b38a88d5bf",
+    "order_sha": "af4bb17a122acf5d211848a3bd4f9fb89bad08f02aa371d4b1b3a79be4605959",
+    "physical_cap": 576,
+    "primary_readouts": 8,
+    "study": "ltt-fourth-cell-20261207-v1",
+    "wall_seconds": 180
+  }
+}

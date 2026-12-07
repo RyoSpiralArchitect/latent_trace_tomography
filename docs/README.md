@@ -7,7 +7,7 @@ Start with the [project README](../README.md), then read the
 It distinguishes prospective behavioral prediction from intervention attribution.
 Earlier primary abstentions remain separate from post-hoc diagnoses.
 
-For the current synthesis, see [what the three layouts distinguish](../reports/research_checkpoint_20261202/README.md) and [the updated roadmap](research_roadmap_20261202.md).
+For the current synthesis, see the [fourth layout, stopped screens and fresh-code forecast](../reports/heading_transfer_20261208/README.md). The [December 2 roadmap](research_roadmap_20261202.md) records the earlier decision gates.
 
 ## Reading paths
 

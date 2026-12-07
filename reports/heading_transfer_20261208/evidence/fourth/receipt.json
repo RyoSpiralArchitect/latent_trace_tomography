@@ -1,0 +1,48 @@
+{
+  "artifacts": {
+    "captures/091428fc2328e07e171353009035a586014598c8223380065f9305095726437b.safetensors": "e5e522d37ba24a490b305ae29b41e87ec25b1ae52be1791618b2c290c702ecd9",
+    "captures/11ff8dfead3e198399505653401b5261b453f4fca22cadf22f90ce05c3d64014.safetensors": "5419c83027517a03580f8c61817e97e8ba53a20742137ccfc38da83aa7b6faa3",
+    "captures/13055ef7c7ed3fdd436fc1f0e5a8024d99e4165ae6742d0eb266f26878cae6b8.safetensors": "8c3107153bac5860618193cda041fd807081d81b59ecef79fe2bc6b5461f6f82",
+    "captures/1ae7559832850552392a4870380b54476cef6462ba07a764a6b7f0569437854e.safetensors": "1982fedcb73ad9ac141782e839db0e61284f3963ef3772ac9b7db97478f8e790",
+    "captures/1d095fc9a01884e7be0314ca2512e849601af6bb91d062dd9c38cf3706a8397c.safetensors": "c671a48d73893a991bedd48d61669481d654a4a0e9e01e6c7126513fca7b890e",
+    "captures/2d136576de4fcb20f4e96b8519fb7b8f03ba467f15af36a27319be6a40f34788.safetensors": "1ce7b32034e1224f5f2138d65a11d63e1988fc8ff3414bf7f06b896b93a80f8f",
+    "captures/35b4112ab99c0e52ff0411a1c800fa931a8a7d1bf8d63556c4bbe0c1398fc4ee.safetensors": "782047648d6ab690b9869a7ca6c2684ae1b937664f8696129d0ed7b40df61618",
+    "captures/686422a2720c50f17c274fc0b29a9721e636ba1e523434f9ae239013ccb16c51.safetensors": "6f84a321bc3271f6e9e9230437bfa415273c3fb8f90365610ba2561dfe3a9fab",
+    "captures/a538e033e01b1bbb5266cb5828ba14e1dc103ba5ca0bd62798f75fe3c4022d71.safetensors": "d6550e72cdec0bd61513024d7b536896bd4674ea017b07bb70808b418e324f23",
+    "captures/b0148dcebd1e988283ede530061e81ac8b97328f2c7dbb7245518d9ba051b32b.safetensors": "e9d3a3f587377e953976bf67fd4ff2848626639e5b0491a3bcdf9aaf1890fc99",
+    "captures/b6a3b967674543e7bf0580e5a1ecb2d4f6f3bb57f6b5c41000c9def393b9030f.safetensors": "aec497529c7b30a6a063568d27b4b8a840869057709a44abb99e9c4c46ac9a5a",
+    "captures/f21cbfa39eda1a46292580a8ae9511bda1847ece455531768be681e7d7495b42.safetensors": "f98338d1315b9e3275170d03a5697970670237a11396110b3f513a1394e638f0",
+    "events.jsonl": "3de765fd83accf853eac17381a9e064fd43c57350062cd4491101fc06d3ff91e",
+    "results.jsonl": "35c9920bab61f88567c7fdaa333aba630061bbac5526a97c58dcaab95ace1c63"
+  },
+  "counts": {
+    "logical_trials_completed": 36,
+    "logical_trials_started": 36,
+    "physical_forwards_completed": 216,
+    "physical_forwards_started": 216,
+    "physical_started_by_kind": {
+      "decode": 180,
+      "prefill": 36
+    },
+    "wall_clock_seconds": 5.350265415967442
+  },
+  "device": "cuda:0",
+  "end": "2026-12-07T15:02:40.414865+00:00",
+  "error": null,
+  "external_api_calls": 0,
+  "forecast_sha": "00c0bb73626718f90c4954f9eeb028dcc5d5e5c40321fe2f8a63d46b84184601",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "journal": {
+    "event_count": 507,
+    "final_event_sha256": "08b3321287576323e1ad51b0f8ce2ba2e165aee0f3813ac36bca6715f25ff286"
+  },
+  "model": "f6530287c23bb054fcbdbaaa1c53c5f91e4143546a02aabdac0a47b38a88d5bf",
+  "n": 36,
+  "pin": "3d32412a6045bd4ad499108f10b5a9ef855f032bd55343fdc5eef0b40ff0db8c",
+  "preflight_sha": "a3f08c04d69bd8fa6fb3f75f97ee43086e775b8f686919647e3494070945dac6",
+  "seconds": 5.348238061007578,
+  "start": "2026-12-07T15:02:35.066627+00:00",
+  "state": "complete",
+  "study": "ltt-fourth-cell-20261207-v1",
+  "training": 0
+}

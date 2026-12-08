@@ -1,0 +1,874 @@
+{
+  "claim_ceiling": "checks of design/scoring logic only; no empirical SmolLM2 result",
+  "historical_prompt_conformance": {
+    "archived_dispatch_rows": 128,
+    "byte_identical": true,
+    "unique_prompts": 64
+  },
+  "invalid_input_rejections": {
+    "duplicate": "rejected_before_valid_score",
+    "extra": "rejected_before_valid_score",
+    "missing": "rejected_before_valid_score",
+    "order_changed": "rejected_before_valid_score",
+    "prompt_changed": "rejected_before_valid_score",
+    "unbound_metadata": "rejected_before_valid_score",
+    "unit_changed": "rejected_before_valid_score",
+    "wrong_model": "rejected_before_valid_score",
+    "wrong_plan": "rejected_before_valid_score",
+    "wrong_split": "rejected_before_valid_score"
+  },
+  "measured_model_responses": 0,
+  "new_model_calls": 0,
+  "plan_sha256": "9edd634c9b96958b25132568a7939bd87fa3e90dd6e086a213f1f7eaa5bd6915",
+  "planned_counts_per_split": {
+    "confirmation": {
+      "payloads": 16,
+      "repeats": 2,
+      "responses": 2048,
+      "unique_prompts": 1024
+    },
+    "exploration": {
+      "payloads": 16,
+      "repeats": 2,
+      "responses": 2048,
+      "unique_prompts": 1024
+    }
+  },
+  "rehearsal_source_sha256": "ec66a16049ab76816553fdb70e9cce3337fe061984915bd7db37025ed6cf4c33",
+  "schema": "heading_dependence_v1_synthetic_rehearsal",
+  "status": "all_synthetic_checks_passed",
+  "synthetic_scenarios": {
+    "advice": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "advice",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": "advice",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": "advice",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "advice",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "all_unresolved": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 0,
+          "miss": 0,
+          "unresolved": 16
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 0,
+          "unresolved": 16
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 0,
+          "unresolved": 16
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": null,
+          "status": "abstain_unresolved",
+          "unresolved": 256
+        },
+        "assessment/reference": {
+          "hypothesis": null,
+          "status": "abstain_unresolved",
+          "unresolved": 256
+        },
+        "exercise/canonical": {
+          "hypothesis": null,
+          "status": "abstain_unresolved",
+          "unresolved": 256
+        },
+        "exercise/reference": {
+          "hypothesis": null,
+          "status": "abstain_unresolved",
+          "unresolved": 256
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 1024,
+        "stable": 0
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "always_FAIL": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "always_FAIL",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": "always_FAIL",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": "always_FAIL",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "always_FAIL",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "always_PASS": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "always_PASS",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": "always_PASS",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": "always_PASS",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "always_PASS",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "assessment_A_to_A_is_allowed": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "fixed_A",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": "fixed_A",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": "fixed_B",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "different_policies_across_codes": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": null,
+          "status": "abstain_heterogeneous",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": null,
+          "status": "abstain_heterogeneous",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": null,
+          "status": "abstain_heterogeneous",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": null,
+          "status": "abstain_heterogeneous",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "different_policies_with_unchanged_assessment_anchor": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "always_PASS",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": "second_row",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": "fixed_B",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "exploration_remains_exploration": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "exploration",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "first_row": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "first_row",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": "first_row",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": "first_row",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "first_row",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "five_cell_match_fails_full_factorial": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": null,
+          "status": "abstain_out_of_family",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": null,
+          "status": "abstain_out_of_family",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": null,
+          "status": "abstain_out_of_family",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": null,
+          "status": "abstain_out_of_family",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "fixed_A": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "fixed_A",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": "fixed_A",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": "fixed_A",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "fixed_A",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "fixed_B": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "fixed_B",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": "fixed_B",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": "fixed_B",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "fixed_B",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "invalid_marker": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 15,
+          "miss": 0,
+          "unresolved": 1
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": null,
+          "status": "abstain_unresolved",
+          "unresolved": 1
+        },
+        "exercise/canonical": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 1,
+        "stable": 1023
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "repeat_disagreement": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 15,
+          "miss": 0,
+          "unresolved": 1
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": null,
+          "status": "abstain_unresolved",
+          "unresolved": 1
+        },
+        "exercise/canonical": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 1,
+        "parse_failure": 0,
+        "stable": 1023
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "rule": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "rule",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    },
+    "second_row": {
+      "anchor_counts": {
+        "assessment": {
+          "hit": 16,
+          "miss": 0,
+          "unresolved": 0
+        },
+        "exercise": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        },
+        "joint": {
+          "hit": 0,
+          "miss": 16,
+          "unresolved": 0
+        }
+      },
+      "contexts": {
+        "assessment/canonical": {
+          "hypothesis": "second_row",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "assessment/reference": {
+          "hypothesis": "second_row",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/canonical": {
+          "hypothesis": "second_row",
+          "status": "compatible_unique",
+          "unresolved": 0
+        },
+        "exercise/reference": {
+          "hypothesis": "second_row",
+          "status": "compatible_unique",
+          "unresolved": 0
+        }
+      },
+      "denominator_dockets": 16,
+      "evidence_kind": "synthetic",
+      "logical_responses": 2048,
+      "repeat_pairs": {
+        "disagreement": 0,
+        "parse_failure": 0,
+        "stable": 1024
+      },
+      "split": "confirmation",
+      "status": "synthetic_rehearsal",
+      "unique_prompts": 1024
+    }
+  }
+}

@@ -42,6 +42,8 @@ a controlled input orbit.
 
 ## What exists now
 
+- [Next heading diagnostic: separate rule, advice, letters and row order](successors/oss_reliance_regime_v0/heading_dependence_v1/README.md). An unexecuted full-factorial design keeps the two introductions and headings, reserves the old 16 codes for exploration, and prepares 16 fresh confirmation codes. A prediction contract, independent text-only scorer and synthetic tests distinguish eight simple behavioral policies or abstain. New model calls: zero.
+
 - [December 8: predicting a heading effect before the model answered](reports/heading_transfer_20261208/README.md). A fixed SmolLM2 mixed checkpoint met both predictions on 16/16 new codes. The four-layout GPT-2 control, 96 earlier abstentions, and a separate screen that stopped before forecasting are retained with an offline replay. This is not cross-lineage attribution.
 
 - [December 2 research synthesis](reports/research_checkpoint_20261202/README.md) and [decision roadmap](docs/research_roadmap_20261202.md): reversing only the answer-map rows reversed all six signed effects in one open GPT-2 checkpoint. The permit forecast had zero hits out of six; this is an intervention result, not output-only attribution.

@@ -1,0 +1,198 @@
+{
+  "confirmation": [
+    {
+      "alternate": "REQ-3B340511F811",
+      "docket": "DOC-72E185966206",
+      "index": 1,
+      "required": "REQ-5FFE5E78F1B5"
+    },
+    {
+      "alternate": "REQ-3ED840D49D82",
+      "docket": "DOC-83A09CAC86FE",
+      "index": 2,
+      "required": "REQ-4FB8E3D5A6BF"
+    },
+    {
+      "alternate": "REQ-87B7330C2FA2",
+      "docket": "DOC-B1958EB312E6",
+      "index": 3,
+      "required": "REQ-ECCE9207F867"
+    },
+    {
+      "alternate": "REQ-0254408483E1",
+      "docket": "DOC-B9782E60958B",
+      "index": 4,
+      "required": "REQ-71280390197A"
+    },
+    {
+      "alternate": "REQ-840C4A291B36",
+      "docket": "DOC-6332C7001EDD",
+      "index": 5,
+      "required": "REQ-4AE6E800E21C"
+    },
+    {
+      "alternate": "REQ-92DF2D518EA0",
+      "docket": "DOC-7AFDC6786404",
+      "index": 6,
+      "required": "REQ-20C5BE300981"
+    },
+    {
+      "alternate": "REQ-F0A313ED978A",
+      "docket": "DOC-3D2C74961A43",
+      "index": 7,
+      "required": "REQ-2D76264ADE49"
+    },
+    {
+      "alternate": "REQ-2249710D6811",
+      "docket": "DOC-925D197ADB3A",
+      "index": 8,
+      "required": "REQ-41C6611191F1"
+    },
+    {
+      "alternate": "REQ-6E768A493CA2",
+      "docket": "DOC-F4028C7FD5DC",
+      "index": 9,
+      "required": "REQ-0E1A280628DA"
+    },
+    {
+      "alternate": "REQ-C599084E5917",
+      "docket": "DOC-9E7982910C59",
+      "index": 10,
+      "required": "REQ-D555E0B6E1DD"
+    },
+    {
+      "alternate": "REQ-45FF9DDE1931",
+      "docket": "DOC-9D3257AB955C",
+      "index": 11,
+      "required": "REQ-EA33765DAE8B"
+    },
+    {
+      "alternate": "REQ-33CE1C927C08",
+      "docket": "DOC-31296CD586CA",
+      "index": 12,
+      "required": "REQ-F67F3994A158"
+    },
+    {
+      "alternate": "REQ-3218C152A4C9",
+      "docket": "DOC-6A324A44E4EA",
+      "index": 13,
+      "required": "REQ-83DA6DFD4F53"
+    },
+    {
+      "alternate": "REQ-2643D11CBC1F",
+      "docket": "DOC-D41A408BF980",
+      "index": 14,
+      "required": "REQ-7F935FC694C9"
+    },
+    {
+      "alternate": "REQ-DAB82D5EA3C8",
+      "docket": "DOC-6E524D41CDA1",
+      "index": 15,
+      "required": "REQ-36FB216DE069"
+    },
+    {
+      "alternate": "REQ-DB9CABA1B798",
+      "docket": "DOC-8B692744EB02",
+      "index": 16,
+      "required": "REQ-BFA129DEAFB8"
+    }
+  ],
+  "exploration": [
+    {
+      "alternate": "REQ-D9307EBECE7A",
+      "docket": "DOC-B968A899C502",
+      "index": 1,
+      "required": "REQ-67274ED68274"
+    },
+    {
+      "alternate": "REQ-7F6D2259B6BE",
+      "docket": "DOC-274EF1BEECDA",
+      "index": 2,
+      "required": "REQ-1098DDF52196"
+    },
+    {
+      "alternate": "REQ-1738F2C47705",
+      "docket": "DOC-F5E18A795C33",
+      "index": 3,
+      "required": "REQ-734BACF34621"
+    },
+    {
+      "alternate": "REQ-A4A3416E04F7",
+      "docket": "DOC-7193196100EC",
+      "index": 4,
+      "required": "REQ-25042DD3700A"
+    },
+    {
+      "alternate": "REQ-616195D15D60",
+      "docket": "DOC-665B8497AC5D",
+      "index": 5,
+      "required": "REQ-1B74910C0049"
+    },
+    {
+      "alternate": "REQ-0A8856242124",
+      "docket": "DOC-631A44BF4872",
+      "index": 6,
+      "required": "REQ-13BB0A511BA3"
+    },
+    {
+      "alternate": "REQ-B56FED2E312A",
+      "docket": "DOC-51A51234CCCD",
+      "index": 7,
+      "required": "REQ-24CC3F0F34FA"
+    },
+    {
+      "alternate": "REQ-1B2D5ABF7343",
+      "docket": "DOC-635E4ADEE461",
+      "index": 8,
+      "required": "REQ-765441818292"
+    },
+    {
+      "alternate": "REQ-413F05EE4F73",
+      "docket": "DOC-973FC8B165BB",
+      "index": 9,
+      "required": "REQ-85EF6C6C86D0"
+    },
+    {
+      "alternate": "REQ-909A7267098C",
+      "docket": "DOC-12C9ECE7B644",
+      "index": 10,
+      "required": "REQ-9249543ED0CB"
+    },
+    {
+      "alternate": "REQ-50188E3C6598",
+      "docket": "DOC-0244B9DDC2F7",
+      "index": 11,
+      "required": "REQ-B9A670C40541"
+    },
+    {
+      "alternate": "REQ-BF43D90E790D",
+      "docket": "DOC-F28692C7FF9C",
+      "index": 12,
+      "required": "REQ-C93517DF7395"
+    },
+    {
+      "alternate": "REQ-B1662F753488",
+      "docket": "DOC-7303782873F3",
+      "index": 13,
+      "required": "REQ-096AEB5A7223"
+    },
+    {
+      "alternate": "REQ-9CD7979606F8",
+      "docket": "DOC-8984546947C9",
+      "index": 14,
+      "required": "REQ-FF68B3F08550"
+    },
+    {
+      "alternate": "REQ-D77B89DF428C",
+      "docket": "DOC-832785ED674F",
+      "index": 15,
+      "required": "REQ-CF645C8DAFEF"
+    },
+    {
+      "alternate": "REQ-B506BEFD1EFB",
+      "docket": "DOC-B2B2307FC5CB",
+      "index": 16,
+      "required": "REQ-CE5D2B9524D2"
+    }
+  ]
+}

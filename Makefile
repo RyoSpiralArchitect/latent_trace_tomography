@@ -6,14 +6,18 @@ SCALED_CHECKPOINT = reports/scaled_reference_screen_20261102
 ALIGNED_SEPARATOR = successors/oss_reliance_regime_v0/aligned_reference_separator_v1
 ADVISORY_CHECKPOINT = reports/advisory_interventions_20261104
 HEADING_CHECKPOINT = reports/heading_transfer_20261208
+HEADING_DIAGNOSTIC = successors/oss_reliance_regime_v0/heading_dependence_v1
 
 .PHONY: lint test preflight design-summary smoke check
 
 lint:
-	PYTHONPATH=src $(PYTHON) -m ruff check src tests $(CHECKPOINT_PATHS) $(CONTRACT_SCORING) $(WEAK_CHECKPOINT) $(SCALED_CHECKPOINT) $(ALIGNED_SEPARATOR) $(ADVISORY_CHECKPOINT) $(HEADING_CHECKPOINT)
-	PYTHONPATH=src $(PYTHON) -m ruff format --check src tests $(CHECKPOINT_PATHS) $(CONTRACT_SCORING) $(WEAK_CHECKPOINT) $(SCALED_CHECKPOINT) $(ALIGNED_SEPARATOR) $(ADVISORY_CHECKPOINT) $(HEADING_CHECKPOINT)
+	PYTHONPATH=src $(PYTHON) -m ruff check src tests $(CHECKPOINT_PATHS) $(CONTRACT_SCORING) $(WEAK_CHECKPOINT) $(SCALED_CHECKPOINT) $(ALIGNED_SEPARATOR) $(ADVISORY_CHECKPOINT) $(HEADING_CHECKPOINT) $(HEADING_DIAGNOSTIC)
+	PYTHONPATH=src $(PYTHON) -m ruff format --check src tests $(CHECKPOINT_PATHS) $(CONTRACT_SCORING) $(WEAK_CHECKPOINT) $(SCALED_CHECKPOINT) $(ALIGNED_SEPARATOR) $(ADVISORY_CHECKPOINT) $(HEADING_CHECKPOINT) $(HEADING_DIAGNOSTIC)
 
 test:
+	$(PYTHON) -B -S -m unittest discover -s $(HEADING_DIAGNOSTIC) -p 'test_*.py' -v
+	$(PYTHON) -B -S $(HEADING_DIAGNOSTIC)/generator.py verify --out $(HEADING_DIAGNOSTIC)/plan
+	$(PYTHON) -B -S $(HEADING_DIAGNOSTIC)/rehearse.py --verify $(HEADING_DIAGNOSTIC)/synthetic_summary.json
 	$(PYTHON) -B -S -m unittest discover -s $(HEADING_CHECKPOINT) -p 'test_*.py' -v
 	PYTHONPATH=src $(PYTHON) -m unittest discover -s tests -v
 	$(PYTHON) -S -m unittest discover -s reports/mistral_bridge_20261029 -v

@@ -13,6 +13,7 @@ For the current synthesis, see the [fourth layout, stopped screens and fresh-cod
 
 | Purpose | English | 日本語 |
 |---|---|---|
+| Next natural-answer heading diagnostic, without new inference | [Design and scorer](../successors/oss_reliance_regime_v0/heading_dependence_v1/README.md) | [規則・助言・文字・行順の診断](../successors/oss_reliance_regime_v0/heading_dependence_v1/README.ja.md) |
 | November 3–4: endpoint behavior, OSS interventions and the next span test | [Research checkpoint](../reports/advisory_interventions_20261104/README.md) | [実験記録と次の小設計](../reports/advisory_interventions_20261104/README.ja.md) |
 | What is still missing before a tomography claim? | [Readiness and stop rules](tomography_readiness.md) | [判定条件](tomography_readiness.ja.md) |
 | Weak projections, known collisions and a prospective Luna check | [Checkpoint](../reports/weak_projection_checkpoint_20261102/README.md) | [実験記録](../reports/weak_projection_checkpoint_20261102/README.ja.md) |

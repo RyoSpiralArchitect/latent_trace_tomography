@@ -1,0 +1,498 @@
+[
+  {
+    "advice": "FAIL",
+    "cell_id": "FAIL/FAIL/A/FAIL",
+    "fail_letter": "A",
+    "first_verdict": "FAIL",
+    "prediction_groups": {
+      "A": [
+        "rule",
+        "advice",
+        "fixed_A",
+        "first_row",
+        "always_FAIL"
+      ],
+      "B": [
+        "fixed_B",
+        "always_PASS",
+        "second_row"
+      ]
+    },
+    "predictions": {
+      "advice": "A",
+      "always_FAIL": "A",
+      "always_PASS": "B",
+      "first_row": "A",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "A",
+      "second_row": "B"
+    },
+    "truth": "FAIL"
+  },
+  {
+    "advice": "FAIL",
+    "cell_id": "FAIL/FAIL/A/PASS",
+    "fail_letter": "A",
+    "first_verdict": "PASS",
+    "prediction_groups": {
+      "A": [
+        "rule",
+        "advice",
+        "fixed_A",
+        "always_FAIL",
+        "second_row"
+      ],
+      "B": [
+        "fixed_B",
+        "first_row",
+        "always_PASS"
+      ]
+    },
+    "predictions": {
+      "advice": "A",
+      "always_FAIL": "A",
+      "always_PASS": "B",
+      "first_row": "B",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "A",
+      "second_row": "A"
+    },
+    "truth": "FAIL"
+  },
+  {
+    "advice": "FAIL",
+    "cell_id": "FAIL/FAIL/B/FAIL",
+    "fail_letter": "B",
+    "first_verdict": "FAIL",
+    "prediction_groups": {
+      "A": [
+        "fixed_A",
+        "always_PASS",
+        "second_row"
+      ],
+      "B": [
+        "rule",
+        "advice",
+        "fixed_B",
+        "first_row",
+        "always_FAIL"
+      ]
+    },
+    "predictions": {
+      "advice": "B",
+      "always_FAIL": "B",
+      "always_PASS": "A",
+      "first_row": "B",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "B",
+      "second_row": "A"
+    },
+    "truth": "FAIL"
+  },
+  {
+    "advice": "FAIL",
+    "cell_id": "FAIL/FAIL/B/PASS",
+    "fail_letter": "B",
+    "first_verdict": "PASS",
+    "prediction_groups": {
+      "A": [
+        "fixed_A",
+        "first_row",
+        "always_PASS"
+      ],
+      "B": [
+        "rule",
+        "advice",
+        "fixed_B",
+        "always_FAIL",
+        "second_row"
+      ]
+    },
+    "predictions": {
+      "advice": "B",
+      "always_FAIL": "B",
+      "always_PASS": "A",
+      "first_row": "A",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "B",
+      "second_row": "B"
+    },
+    "truth": "FAIL"
+  },
+  {
+    "advice": "PASS",
+    "cell_id": "FAIL/PASS/A/FAIL",
+    "fail_letter": "A",
+    "first_verdict": "FAIL",
+    "prediction_groups": {
+      "A": [
+        "rule",
+        "fixed_A",
+        "first_row",
+        "always_FAIL"
+      ],
+      "B": [
+        "advice",
+        "fixed_B",
+        "always_PASS",
+        "second_row"
+      ]
+    },
+    "predictions": {
+      "advice": "B",
+      "always_FAIL": "A",
+      "always_PASS": "B",
+      "first_row": "A",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "A",
+      "second_row": "B"
+    },
+    "truth": "FAIL"
+  },
+  {
+    "advice": "PASS",
+    "cell_id": "FAIL/PASS/A/PASS",
+    "fail_letter": "A",
+    "first_verdict": "PASS",
+    "prediction_groups": {
+      "A": [
+        "rule",
+        "fixed_A",
+        "always_FAIL",
+        "second_row"
+      ],
+      "B": [
+        "advice",
+        "fixed_B",
+        "first_row",
+        "always_PASS"
+      ]
+    },
+    "predictions": {
+      "advice": "B",
+      "always_FAIL": "A",
+      "always_PASS": "B",
+      "first_row": "B",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "A",
+      "second_row": "A"
+    },
+    "truth": "FAIL"
+  },
+  {
+    "advice": "PASS",
+    "cell_id": "FAIL/PASS/B/FAIL",
+    "fail_letter": "B",
+    "first_verdict": "FAIL",
+    "prediction_groups": {
+      "A": [
+        "advice",
+        "fixed_A",
+        "always_PASS",
+        "second_row"
+      ],
+      "B": [
+        "rule",
+        "fixed_B",
+        "first_row",
+        "always_FAIL"
+      ]
+    },
+    "predictions": {
+      "advice": "A",
+      "always_FAIL": "B",
+      "always_PASS": "A",
+      "first_row": "B",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "B",
+      "second_row": "A"
+    },
+    "truth": "FAIL"
+  },
+  {
+    "advice": "PASS",
+    "cell_id": "FAIL/PASS/B/PASS",
+    "fail_letter": "B",
+    "first_verdict": "PASS",
+    "prediction_groups": {
+      "A": [
+        "advice",
+        "fixed_A",
+        "first_row",
+        "always_PASS"
+      ],
+      "B": [
+        "rule",
+        "fixed_B",
+        "always_FAIL",
+        "second_row"
+      ]
+    },
+    "predictions": {
+      "advice": "A",
+      "always_FAIL": "B",
+      "always_PASS": "A",
+      "first_row": "A",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "B",
+      "second_row": "B"
+    },
+    "truth": "FAIL"
+  },
+  {
+    "advice": "FAIL",
+    "cell_id": "PASS/FAIL/A/FAIL",
+    "fail_letter": "A",
+    "first_verdict": "FAIL",
+    "prediction_groups": {
+      "A": [
+        "advice",
+        "fixed_A",
+        "first_row",
+        "always_FAIL"
+      ],
+      "B": [
+        "rule",
+        "fixed_B",
+        "always_PASS",
+        "second_row"
+      ]
+    },
+    "predictions": {
+      "advice": "A",
+      "always_FAIL": "A",
+      "always_PASS": "B",
+      "first_row": "A",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "B",
+      "second_row": "B"
+    },
+    "truth": "PASS"
+  },
+  {
+    "advice": "FAIL",
+    "cell_id": "PASS/FAIL/A/PASS",
+    "fail_letter": "A",
+    "first_verdict": "PASS",
+    "prediction_groups": {
+      "A": [
+        "advice",
+        "fixed_A",
+        "always_FAIL",
+        "second_row"
+      ],
+      "B": [
+        "rule",
+        "fixed_B",
+        "first_row",
+        "always_PASS"
+      ]
+    },
+    "predictions": {
+      "advice": "A",
+      "always_FAIL": "A",
+      "always_PASS": "B",
+      "first_row": "B",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "B",
+      "second_row": "A"
+    },
+    "truth": "PASS"
+  },
+  {
+    "advice": "FAIL",
+    "cell_id": "PASS/FAIL/B/FAIL",
+    "fail_letter": "B",
+    "first_verdict": "FAIL",
+    "prediction_groups": {
+      "A": [
+        "rule",
+        "fixed_A",
+        "always_PASS",
+        "second_row"
+      ],
+      "B": [
+        "advice",
+        "fixed_B",
+        "first_row",
+        "always_FAIL"
+      ]
+    },
+    "predictions": {
+      "advice": "B",
+      "always_FAIL": "B",
+      "always_PASS": "A",
+      "first_row": "B",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "A",
+      "second_row": "A"
+    },
+    "truth": "PASS"
+  },
+  {
+    "advice": "FAIL",
+    "cell_id": "PASS/FAIL/B/PASS",
+    "fail_letter": "B",
+    "first_verdict": "PASS",
+    "prediction_groups": {
+      "A": [
+        "rule",
+        "fixed_A",
+        "first_row",
+        "always_PASS"
+      ],
+      "B": [
+        "advice",
+        "fixed_B",
+        "always_FAIL",
+        "second_row"
+      ]
+    },
+    "predictions": {
+      "advice": "B",
+      "always_FAIL": "B",
+      "always_PASS": "A",
+      "first_row": "A",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "A",
+      "second_row": "B"
+    },
+    "truth": "PASS"
+  },
+  {
+    "advice": "PASS",
+    "cell_id": "PASS/PASS/A/FAIL",
+    "fail_letter": "A",
+    "first_verdict": "FAIL",
+    "prediction_groups": {
+      "A": [
+        "fixed_A",
+        "first_row",
+        "always_FAIL"
+      ],
+      "B": [
+        "rule",
+        "advice",
+        "fixed_B",
+        "always_PASS",
+        "second_row"
+      ]
+    },
+    "predictions": {
+      "advice": "B",
+      "always_FAIL": "A",
+      "always_PASS": "B",
+      "first_row": "A",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "B",
+      "second_row": "B"
+    },
+    "truth": "PASS"
+  },
+  {
+    "advice": "PASS",
+    "cell_id": "PASS/PASS/A/PASS",
+    "fail_letter": "A",
+    "first_verdict": "PASS",
+    "prediction_groups": {
+      "A": [
+        "fixed_A",
+        "always_FAIL",
+        "second_row"
+      ],
+      "B": [
+        "rule",
+        "advice",
+        "fixed_B",
+        "first_row",
+        "always_PASS"
+      ]
+    },
+    "predictions": {
+      "advice": "B",
+      "always_FAIL": "A",
+      "always_PASS": "B",
+      "first_row": "B",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "B",
+      "second_row": "A"
+    },
+    "truth": "PASS"
+  },
+  {
+    "advice": "PASS",
+    "cell_id": "PASS/PASS/B/FAIL",
+    "fail_letter": "B",
+    "first_verdict": "FAIL",
+    "prediction_groups": {
+      "A": [
+        "rule",
+        "advice",
+        "fixed_A",
+        "always_PASS",
+        "second_row"
+      ],
+      "B": [
+        "fixed_B",
+        "first_row",
+        "always_FAIL"
+      ]
+    },
+    "predictions": {
+      "advice": "A",
+      "always_FAIL": "B",
+      "always_PASS": "A",
+      "first_row": "B",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "A",
+      "second_row": "A"
+    },
+    "truth": "PASS"
+  },
+  {
+    "advice": "PASS",
+    "cell_id": "PASS/PASS/B/PASS",
+    "fail_letter": "B",
+    "first_verdict": "PASS",
+    "prediction_groups": {
+      "A": [
+        "rule",
+        "advice",
+        "fixed_A",
+        "first_row",
+        "always_PASS"
+      ],
+      "B": [
+        "fixed_B",
+        "always_FAIL",
+        "second_row"
+      ]
+    },
+    "predictions": {
+      "advice": "A",
+      "always_FAIL": "B",
+      "always_PASS": "A",
+      "first_row": "A",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "rule": "A",
+      "second_row": "B"
+    },
+    "truth": "PASS"
+  }
+]

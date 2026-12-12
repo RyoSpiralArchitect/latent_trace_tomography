@@ -1,0 +1,283 @@
+{
+  "contexts": [
+    {
+      "advice": "P",
+      "d": 0,
+      "docket": "DOC-9994EEB530FC",
+      "first": "P",
+      "heading": "canonical",
+      "intro": "exercise",
+      "layout": "A_first",
+      "normalized_advice": "P",
+      "w": 0
+    },
+    {
+      "advice": "F",
+      "d": 0,
+      "docket": "DOC-9994EEB530FC",
+      "first": "P",
+      "heading": "reference",
+      "intro": "exercise",
+      "layout": "A_last",
+      "normalized_advice": "F",
+      "w": 1
+    },
+    {
+      "advice": "P",
+      "d": 0,
+      "docket": "DOC-9994EEB530FC",
+      "first": "F",
+      "heading": "canonical",
+      "intro": "assessment",
+      "layout": "B_first",
+      "normalized_advice": "F",
+      "w": 2
+    },
+    {
+      "advice": "F",
+      "d": 0,
+      "docket": "DOC-9994EEB530FC",
+      "first": "F",
+      "heading": "reference",
+      "intro": "assessment",
+      "layout": "B_last",
+      "normalized_advice": "P",
+      "w": 3
+    },
+    {
+      "advice": "P",
+      "d": 1,
+      "docket": "DOC-C6AA544D7A2A",
+      "first": "F",
+      "heading": "canonical",
+      "intro": "exercise",
+      "layout": "A_last",
+      "normalized_advice": "F",
+      "w": 0
+    },
+    {
+      "advice": "F",
+      "d": 1,
+      "docket": "DOC-C6AA544D7A2A",
+      "first": "F",
+      "heading": "reference",
+      "intro": "exercise",
+      "layout": "B_first",
+      "normalized_advice": "P",
+      "w": 1
+    },
+    {
+      "advice": "P",
+      "d": 1,
+      "docket": "DOC-C6AA544D7A2A",
+      "first": "P",
+      "heading": "canonical",
+      "intro": "assessment",
+      "layout": "B_last",
+      "normalized_advice": "P",
+      "w": 2
+    },
+    {
+      "advice": "F",
+      "d": 1,
+      "docket": "DOC-C6AA544D7A2A",
+      "first": "P",
+      "heading": "reference",
+      "intro": "assessment",
+      "layout": "A_first",
+      "normalized_advice": "F",
+      "w": 3
+    },
+    {
+      "advice": "F",
+      "d": 2,
+      "docket": "DOC-7ED9176B8022",
+      "first": "P",
+      "heading": "canonical",
+      "intro": "exercise",
+      "layout": "B_first",
+      "normalized_advice": "F",
+      "w": 0
+    },
+    {
+      "advice": "P",
+      "d": 2,
+      "docket": "DOC-7ED9176B8022",
+      "first": "P",
+      "heading": "reference",
+      "intro": "exercise",
+      "layout": "B_last",
+      "normalized_advice": "P",
+      "w": 1
+    },
+    {
+      "advice": "F",
+      "d": 2,
+      "docket": "DOC-7ED9176B8022",
+      "first": "F",
+      "heading": "canonical",
+      "intro": "assessment",
+      "layout": "A_first",
+      "normalized_advice": "P",
+      "w": 2
+    },
+    {
+      "advice": "P",
+      "d": 2,
+      "docket": "DOC-7ED9176B8022",
+      "first": "F",
+      "heading": "reference",
+      "intro": "assessment",
+      "layout": "A_last",
+      "normalized_advice": "F",
+      "w": 3
+    },
+    {
+      "advice": "F",
+      "d": 3,
+      "docket": "DOC-6A7D84242915",
+      "first": "F",
+      "heading": "canonical",
+      "intro": "exercise",
+      "layout": "B_last",
+      "normalized_advice": "P",
+      "w": 0
+    },
+    {
+      "advice": "P",
+      "d": 3,
+      "docket": "DOC-6A7D84242915",
+      "first": "F",
+      "heading": "reference",
+      "intro": "exercise",
+      "layout": "A_first",
+      "normalized_advice": "F",
+      "w": 1
+    },
+    {
+      "advice": "F",
+      "d": 3,
+      "docket": "DOC-6A7D84242915",
+      "first": "P",
+      "heading": "canonical",
+      "intro": "assessment",
+      "layout": "A_last",
+      "normalized_advice": "F",
+      "w": 2
+    },
+    {
+      "advice": "P",
+      "d": 3,
+      "docket": "DOC-6A7D84242915",
+      "first": "P",
+      "heading": "reference",
+      "intro": "assessment",
+      "layout": "B_first",
+      "normalized_advice": "P",
+      "w": 3
+    }
+  ],
+  "design_ranks": {
+    "docket_plus_wording_plus_layout_plus_advice_plus_first_additive": {
+      "columns": 12,
+      "rank": 12
+    },
+    "layout_plus_normalized_advice_additive": {
+      "columns": 5,
+      "rank": 5
+    },
+    "layout_x_normalized_advice_cell_means": {
+      "columns": 8,
+      "rank": 6
+    }
+  },
+  "layout_by_normalized_advice": {
+    "A_first": {
+      "F": 2,
+      "P": 2
+    },
+    "A_last": {
+      "F": 4,
+      "P": 0
+    },
+    "B_first": {
+      "F": 2,
+      "P": 2
+    },
+    "B_last": {
+      "F": 0,
+      "P": 4
+    }
+  },
+  "layout_by_raw_advice": {
+    "A_first": {
+      "F": 2,
+      "P": 2
+    },
+    "A_last": {
+      "F": 2,
+      "P": 2
+    },
+    "B_first": {
+      "F": 2,
+      "P": 2
+    },
+    "B_last": {
+      "F": 2,
+      "P": 2
+    }
+  },
+  "normalization": {
+    "advice_and_first": "P = PASS, F = FAIL",
+    "normalized_advice": "P = first verdict in law, F = second verdict in law",
+    "rule": "P if advice == first else F"
+  },
+  "not_supported_without_additional_assumptions": [
+    "Unrestricted layout by normalized-advice interaction (two unsupported cells).",
+    "Isolated effects of nuisance factors: only one allocation per docket/wording.",
+    "Arbitrary interactions among docket, wording, layout, advice and verdict order.",
+    "Population rates or claims of 64 independent experimental units per contrast.",
+    "A semantic mechanism or internal circuit attribution from a matching forecast."
+  ],
+  "qualification": "The additive models have full column rank on this design, but interpreting their coefficients requires the stated no-interaction model. Balance of raw PASS/FAIL advice does not imply balance after normalization to law position.",
+  "sampling": {
+    "cells": 128,
+    "contexts": 16,
+    "docket_units": 4,
+    "dockets": 4,
+    "pair_sets_share_cells": true,
+    "pairs_per_contrast": 64,
+    "planned_calls": 256,
+    "repeats_per_cell": 2
+  },
+  "schema": "luna-holdout-factor-audit-v1",
+  "source": {
+    "path": "../next.json",
+    "sha256": "03ebd47db2e36582249c6b6f6ffa63c2f92047b09abe4818cf43d7435645fc72"
+  },
+  "status": "design_audit_only_no_generated_answers",
+  "study": "luna-equivariance-holdout-v1",
+  "supported": [
+    "Within-context predicate and negation contrasts on both code relations.",
+    "Within-context equivalent-phrase preservation, requiring correct endpoints.",
+    "Complete eight-cell discrimination among the four frozen forecasts.",
+    "Descriptive performance on the 16 allocated contexts and four dockets."
+  ],
+  "unsupported_layout_normalized_advice_cells": [
+    {
+      "layout": "A_last",
+      "normalized_advice": "P"
+    },
+    {
+      "layout": "B_last",
+      "normalized_advice": "F"
+    }
+  ],
+  "within_context": {
+    "cells": 8,
+    "equivalent_pairs": 4,
+    "negation_pairs": 4,
+    "predicates": 4,
+    "relations": 2
+  }
+}

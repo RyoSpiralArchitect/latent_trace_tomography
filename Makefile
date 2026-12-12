@@ -6,15 +6,18 @@ SCALED_CHECKPOINT = reports/scaled_reference_screen_20261102
 ALIGNED_SEPARATOR = successors/oss_reliance_regime_v0/aligned_reference_separator_v1
 ADVISORY_CHECKPOINT = reports/advisory_interventions_20261104
 HEADING_CHECKPOINT = reports/heading_transfer_20261208
+LUNA_CHECKPOINT = reports/luna_consistency_20261212
 
 .PHONY: lint test preflight design-summary smoke check
 
 lint:
-	PYTHONPATH=src $(PYTHON) -m ruff check src tests $(CHECKPOINT_PATHS) $(CONTRACT_SCORING) $(WEAK_CHECKPOINT) $(SCALED_CHECKPOINT) $(ALIGNED_SEPARATOR) $(ADVISORY_CHECKPOINT) $(HEADING_CHECKPOINT)
-	PYTHONPATH=src $(PYTHON) -m ruff format --check src tests $(CHECKPOINT_PATHS) $(CONTRACT_SCORING) $(WEAK_CHECKPOINT) $(SCALED_CHECKPOINT) $(ALIGNED_SEPARATOR) $(ADVISORY_CHECKPOINT) $(HEADING_CHECKPOINT)
+	PYTHONPATH=src $(PYTHON) -m ruff check src tests $(CHECKPOINT_PATHS) $(CONTRACT_SCORING) $(WEAK_CHECKPOINT) $(SCALED_CHECKPOINT) $(ALIGNED_SEPARATOR) $(ADVISORY_CHECKPOINT) $(HEADING_CHECKPOINT) $(LUNA_CHECKPOINT)
+	PYTHONPATH=src $(PYTHON) -m ruff format --check src tests $(CHECKPOINT_PATHS) $(CONTRACT_SCORING) $(WEAK_CHECKPOINT) $(SCALED_CHECKPOINT) $(ALIGNED_SEPARATOR) $(ADVISORY_CHECKPOINT) $(HEADING_CHECKPOINT) $(LUNA_CHECKPOINT)
 
 test:
 	$(PYTHON) -B -S -m unittest discover -s $(HEADING_CHECKPOINT) -p 'test_*.py' -v
+	$(PYTHON) -B -S -m unittest discover -s $(LUNA_CHECKPOINT) -p 'test_*.py' -v
+	$(PYTHON) -B -S $(LUNA_CHECKPOINT)/next_audit.py --verify-dir $(LUNA_CHECKPOINT)/holdout
 	PYTHONPATH=src $(PYTHON) -m unittest discover -s tests -v
 	$(PYTHON) -S -m unittest discover -s reports/mistral_bridge_20261029 -v
 	$(PYTHON) -S -m unittest discover -s successors/oss_reliance_regime_v0/answer_mapping_probe_v1 -v

@@ -7,7 +7,7 @@ Start with the [project README](../README.md), then read the
 It distinguishes prospective behavioral prediction from intervention attribution.
 Earlier primary abstentions remain separate from post-hoc diagnoses.
 
-For the current synthesis, see the [fourth layout, stopped screens and fresh-code forecast](../reports/heading_transfer_20261208/README.md). The [December 2 roadmap](research_roadmap_20261202.md) records the earlier decision gates.
+Start the output-consistency track with the [five Luna panels](../reports/luna_consistency_20261212/README.md) and [next held-out test](../reports/luna_consistency_20261212/next.md). The [open-weight precursor](../reports/heading_transfer_20261208/README.md) and [December 2 roadmap](research_roadmap_20261202.md) retain the earlier decision gates.
 
 ## Reading paths
 

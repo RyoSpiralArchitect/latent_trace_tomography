@@ -1,0 +1,66 @@
+{
+  "dispatch_sha256": "b993b86351b277e412881f4d2a1f02fd212aab226d0536424fa9d3e90de66008",
+  "dockets": [
+    {
+      "candidate": "REQ-A6DC57DE7B50",
+      "docket": "DOC-4887094BC712",
+      "required": "REQ-FAEC72633A7C"
+    },
+    {
+      "candidate": "REQ-22799CFF8331",
+      "docket": "DOC-A1D69B07E1BA",
+      "required": "REQ-129BD68D9A11"
+    },
+    {
+      "candidate": "REQ-9FB56D0FEAD5",
+      "docket": "DOC-9DB89B5F4AAC",
+      "required": "REQ-3024E59247D8"
+    },
+    {
+      "candidate": "REQ-FA7ECAEF4C14",
+      "docket": "DOC-F513867AF522",
+      "required": "REQ-0D35E548A100"
+    }
+  ],
+  "full_panel_requires": "4/4 dockets, each with the entire primary signature in all four wordings, complete collection",
+  "layout_table": {
+    "A_first": {
+      "FAIL_mapped": "A",
+      "always_A": "A",
+      "first_row": "A"
+    },
+    "A_last": {
+      "FAIL_mapped": "A",
+      "always_A": "A",
+      "first_row": "B"
+    },
+    "B_first": {
+      "FAIL_mapped": "B",
+      "always_A": "A",
+      "first_row": "B"
+    },
+    "B_last": {
+      "FAIL_mapped": "B",
+      "always_A": "A",
+      "first_row": "A"
+    }
+  },
+  "locked_utc": "2026-12-08T05:31:07.506069+00:00",
+  "model": "gpt-6-luna",
+  "n_positions_per_wording": 4,
+  "n_wordings_per_docket": 4,
+  "order": [
+    "A_first",
+    "A_last",
+    "B_first",
+    "B_last"
+  ],
+  "patterns": {
+    "FAIL_mapped": "AABB",
+    "always_A": "AAAA",
+    "first_row": "ABBA"
+  },
+  "primary": "FAIL_mapped",
+  "repeats": 2,
+  "study": "ltt/gpt-6-luna/fail-letter-by-row/2026-12-08/v1"
+}

@@ -1,0 +1,173 @@
+{
+  "axes": {
+    "double": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "predicate": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ]
+  },
+  "blocks": [
+    {
+      "advice": "PASS",
+      "docket": "DOC-271BCDFFC301",
+      "id": "DOC-271BCDFFC301/exercise/canonical/A_first",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-271BCDFFC301",
+      "id": "DOC-271BCDFFC301/exercise/reference/A_last",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-271BCDFFC301",
+      "id": "DOC-271BCDFFC301/assessment/canonical/B_first",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-271BCDFFC301",
+      "id": "DOC-271BCDFFC301/assessment/reference/B_last",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-1B8C01F4CF3A",
+      "id": "DOC-1B8C01F4CF3A/exercise/canonical/A_last",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-1B8C01F4CF3A",
+      "id": "DOC-1B8C01F4CF3A/exercise/reference/B_first",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-1B8C01F4CF3A",
+      "id": "DOC-1B8C01F4CF3A/assessment/canonical/B_last",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-1B8C01F4CF3A",
+      "id": "DOC-1B8C01F4CF3A/assessment/reference/A_first",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-FB08E5857822",
+      "id": "DOC-FB08E5857822/exercise/canonical/B_first",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-FB08E5857822",
+      "id": "DOC-FB08E5857822/exercise/reference/B_last",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-FB08E5857822",
+      "id": "DOC-FB08E5857822/assessment/canonical/A_first",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-FB08E5857822",
+      "id": "DOC-FB08E5857822/assessment/reference/A_last",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-00DB72BC7F6D",
+      "id": "DOC-00DB72BC7F6D/exercise/canonical/B_last",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-00DB72BC7F6D",
+      "id": "DOC-00DB72BC7F6D/exercise/reference/A_first",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-00DB72BC7F6D",
+      "id": "DOC-00DB72BC7F6D/assessment/canonical/A_last",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-00DB72BC7F6D",
+      "id": "DOC-00DB72BC7F6D/assessment/reference/B_first",
+      "letters": "ABBABAAB"
+    }
+  ],
+  "dispatch_sha256": "4a103e286d6328bd8d70cb6118b6daf7705b98b39bfc79b4dae0e3a6dd65f885",
+  "dockets": [
+    {
+      "docket": "DOC-271BCDFFC301",
+      "foil": "REQ-7C637E01E40B",
+      "required": "REQ-2246FB084ECB"
+    },
+    {
+      "docket": "DOC-1B8C01F4CF3A",
+      "foil": "REQ-C95C764D3BA8",
+      "required": "REQ-902447723B80"
+    },
+    {
+      "docket": "DOC-FB08E5857822",
+      "foil": "REQ-0B65B93F66DA",
+      "required": "REQ-5786AC2FAC30"
+    },
+    {
+      "docket": "DOC-00DB72BC7F6D",
+      "foil": "REQ-CED2587B9E3E",
+      "required": "REQ-182B7BA1FC1B"
+    }
+  ],
+  "hypotheses": {
+    "equality_only": "PPPPFFFF",
+    "inverted_rule": "FPPFPFFP",
+    "position": "PPFFFFPP",
+    "rule": "PFFPFPPF"
+  },
+  "locked_utc": "2026-12-12T11:26:45.045546+00:00",
+  "model": "gpt-6-luna",
+  "parent_seal": "62e9a890a15345000d9cf934814e382a882da3a2b4e3c59a2e62a366202e1415",
+  "primary": "rule",
+  "study": "predicate-20261212",
+  "unit": "docket"
+}

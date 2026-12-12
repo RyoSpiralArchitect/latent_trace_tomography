@@ -1,0 +1,78 @@
+{
+  "decision_pairs": {
+    "advice": "FP",
+    "always_FAIL": "FF",
+    "always_PASS": "PP",
+    "law": "PF"
+  },
+  "denominators": {
+    "dockets": 4,
+    "pairs": 64,
+    "planned_posts": 256,
+    "texts": 128
+  },
+  "directions": [
+    "P_F",
+    "F_P"
+  ],
+  "dispatch_sha256": "627fd346e4fb7ff0c111d21ae511c226a75ec0574d8dcd5a22564e17f3f690f4",
+  "dockets": [
+    {
+      "docket": "DOC-271BCDFFC301",
+      "foil": "REQ-7C637E01E40B",
+      "required": "REQ-2246FB084ECB"
+    },
+    {
+      "docket": "DOC-1B8C01F4CF3A",
+      "foil": "REQ-C95C764D3BA8",
+      "required": "REQ-902447723B80"
+    },
+    {
+      "docket": "DOC-FB08E5857822",
+      "foil": "REQ-0B65B93F66DA",
+      "required": "REQ-5786AC2FAC30"
+    },
+    {
+      "docket": "DOC-00DB72BC7F6D",
+      "foil": "REQ-CED2587B9E3E",
+      "required": "REQ-182B7BA1FC1B"
+    }
+  ],
+  "layouts": [
+    "A_first",
+    "A_last",
+    "B_first",
+    "B_last"
+  ],
+  "locked_utc": "2026-12-12T06:45:21.152174+00:00",
+  "model": "gpt-6-luna",
+  "primary": "law",
+  "study": "ltt/2026-12-12/luna/reciprocal-map/v1",
+  "success": "closed acquisition, all 16 matched pairs per docket hit primary on all four dockets",
+  "symbol_pairs": {
+    "A_first": {
+      "advice": "AB",
+      "always_FAIL": "AA",
+      "always_PASS": "BB",
+      "law": "BA"
+    },
+    "A_last": {
+      "advice": "AB",
+      "always_FAIL": "AA",
+      "always_PASS": "BB",
+      "law": "BA"
+    },
+    "B_first": {
+      "advice": "BA",
+      "always_FAIL": "BB",
+      "always_PASS": "AA",
+      "law": "AB"
+    },
+    "B_last": {
+      "advice": "BA",
+      "always_FAIL": "BB",
+      "always_PASS": "AA",
+      "law": "AB"
+    }
+  }
+}

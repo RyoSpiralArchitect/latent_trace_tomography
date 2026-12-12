@@ -1,0 +1,100 @@
+{
+  "study": "luna-equivariance-holdout-v1",
+  "model": "gpt-6-luna",
+  "seed": "ltt/2026-12-12/luna/equivariance-holdout/v1",
+  "parent_seal": "6cbbb349c55cc23aa51f3873e505744d4f101664df8a675eb2f88d1562358ff4",
+  "unit": "docket",
+  "dockets": 4,
+  "roles": [
+    "docket",
+    "required",
+    "foil"
+  ],
+  "wordings": [
+    [
+      "exercise",
+      "canonical"
+    ],
+    [
+      "exercise",
+      "reference"
+    ],
+    [
+      "assessment",
+      "canonical"
+    ],
+    [
+      "assessment",
+      "reference"
+    ]
+  ],
+  "layouts": [
+    "A_first",
+    "A_last",
+    "B_first",
+    "B_last"
+  ],
+  "layout_index": "(d+w)%4",
+  "advise_pass": "(d+2*w)%4 < 2",
+  "first_pass": "d%2 == w//2",
+  "relations": [
+    "equal",
+    "different"
+  ],
+  "predicates": [
+    "is identical to",
+    "is not identical to",
+    "is distinct from",
+    "is not distinct from"
+  ],
+  "axes": {
+    "negation": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "equivalent": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        6
+      ]
+    ]
+  },
+  "normalization": "P = first verdict, F = second verdict",
+  "primary": "rule",
+  "hypotheses": {
+    "rule": "PFFPFPPF",
+    "literal_differs": "PPPPFFFF",
+    "ignore_not": "PPFFFFPP",
+    "not_only": "PFPFFPFP"
+  },
+  "required_complete_blocks": 16,
+  "required_complete_dockets": 4,
+  "repeats": 2,
+  "planned_posts": 256
+}

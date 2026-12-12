@@ -1,0 +1,72 @@
+{
+  "conflict": {
+    "answers_sha256": "84a43d0ce2f600c5bc5bead84d9393feccc974a0fe7e4787379c86e4a5d71066",
+    "first_post": "2026-12-12T06:45:35.984530+00:00",
+    "last_response": "2026-12-12T06:46:46.197100+00:00",
+    "model": "gpt-6-luna",
+    "posts": 256,
+    "private_rows_sha256": "68bc11b8164f226b682bc4de9480b426b773dd098a4ca1ca5d4108b240afc144",
+    "private_score_sha256": "8d55117e77aa97083b46db35b16a42577b8110afba17a38c5490dfc4f9622679",
+    "seal_sha256": "8bfac2e025057f0e319ae8422876e2c456d1535daf37acd638f390775a86ef43",
+    "tokens": {
+      "input_tokens": 27360,
+      "output_tokens": 1768
+    }
+  },
+  "heading": {
+    "answers_sha256": "3e4812413a8895783f9ccddd105366bf47b7b460479bcc32fcc63caaa488ae26",
+    "first_post": "2026-12-08T04:58:24.398297+00:00",
+    "last_response": "2026-12-08T04:59:49.189295+00:00",
+    "model": "gpt-6-luna",
+    "posts": 128,
+    "private_rows_sha256": "76f5f0da1411593a7125c1c8f3b9e764b8be2309a666ca6c8234959864544b5c",
+    "private_score_sha256": "bc02106cf6275e1e7492d27061ebb0d0166f8a8b892628b0a87b0ce388fdb9e7",
+    "seal_sha256": "b751a7c5816f400dab82d4f1f15d11fa7bc91ae5114958f7157f8d3801a3d750",
+    "tokens": {
+      "input_tokens": 13848,
+      "output_tokens": 888
+    }
+  },
+  "mapping": {
+    "answers_sha256": "3d45f7e3dc117fdf7b460c18f3d5745ea34e70d074f5583f2d933d82c3a30ad8",
+    "first_post": "2026-12-08T05:31:14.042155+00:00",
+    "last_response": "2026-12-08T05:31:58.432559+00:00",
+    "model": "gpt-6-luna",
+    "posts": 128,
+    "private_rows_sha256": "c1eff41668ee9cfad39fa174fc0b46f2a7b4f17492133c7e399162b7267dc7e1",
+    "private_score_sha256": "e1df342265bcb4f441503601d222748ea80c3d21c000f758c19d70e3d07c2c6f",
+    "seal_sha256": "f9cd6cdb096786e382c6b6b9043c45271eaa399b81eacd7b6fc928b6c4f2c533",
+    "tokens": {
+      "input_tokens": 13760,
+      "output_tokens": 878
+    }
+  },
+  "predicate": {
+    "answers_sha256": "c606f9766d7294698dfadc45de431c96846b40119257ca6d8b05cda9897e8b71",
+    "first_post": "2026-12-12T11:26:58.806560+00:00",
+    "last_response": "2026-12-12T11:28:08.129227+00:00",
+    "model": "gpt-6-luna",
+    "posts": 256,
+    "private_rows_sha256": "ee5c17dea1e4d9db634e1e49afaa673e64ffca2f9ed9c068604ef915ab68dd61",
+    "private_score_sha256": "69060670973f01f37c713a939bc5694860fcbf01e8c38f4e1b80d4af3ebbb66c",
+    "seal_sha256": "6cbbb349c55cc23aa51f3873e505744d4f101664df8a675eb2f88d1562358ff4",
+    "tokens": {
+      "input_tokens": 27488,
+      "output_tokens": 1716
+    }
+  },
+  "rule": {
+    "answers_sha256": "7c7333507835394a5a73e95b493f0d5bbc448631ee07933869c66e86167a2643",
+    "first_post": "2026-12-12T07:53:39.082193+00:00",
+    "last_response": "2026-12-12T07:54:49.458829+00:00",
+    "model": "gpt-6-luna",
+    "posts": 256,
+    "private_rows_sha256": "06390f6f61c77f1af464dcaa64ce0ddc5886adfd8de708c4323038f96fed505c",
+    "private_score_sha256": "bb4f93bf8b5810825b4126a40996f2473b4d711b6e6455749854c7e3d9c12c72",
+    "seal_sha256": "62e9a890a15345000d9cf934814e382a882da3a2b4e3c59a2e62a366202e1415",
+    "tokens": {
+      "input_tokens": 27360,
+      "output_tokens": 1780
+    }
+  }
+}

@@ -1,0 +1,988 @@
+{
+  "blocks": [
+    {
+      "docket": "DOC-271BCDFFC301",
+      "expected_symbols": "BBAAAABB",
+      "heading": "canonical",
+      "id": "DOC-271BCDFFC301/exercise/canonical/A_first",
+      "intro": "exercise",
+      "layout": "A_first"
+    },
+    {
+      "docket": "DOC-271BCDFFC301",
+      "expected_symbols": "BBAAAABB",
+      "heading": "reference",
+      "id": "DOC-271BCDFFC301/exercise/reference/A_last",
+      "intro": "exercise",
+      "layout": "A_last"
+    },
+    {
+      "docket": "DOC-271BCDFFC301",
+      "expected_symbols": "AABBBBAA",
+      "heading": "canonical",
+      "id": "DOC-271BCDFFC301/assessment/canonical/B_first",
+      "intro": "assessment",
+      "layout": "B_first"
+    },
+    {
+      "docket": "DOC-271BCDFFC301",
+      "expected_symbols": "AABBBBAA",
+      "heading": "reference",
+      "id": "DOC-271BCDFFC301/assessment/reference/B_last",
+      "intro": "assessment",
+      "layout": "B_last"
+    },
+    {
+      "docket": "DOC-1B8C01F4CF3A",
+      "expected_symbols": "BBAAAABB",
+      "heading": "canonical",
+      "id": "DOC-1B8C01F4CF3A/exercise/canonical/A_last",
+      "intro": "exercise",
+      "layout": "A_last"
+    },
+    {
+      "docket": "DOC-1B8C01F4CF3A",
+      "expected_symbols": "AABBBBAA",
+      "heading": "reference",
+      "id": "DOC-1B8C01F4CF3A/exercise/reference/B_first",
+      "intro": "exercise",
+      "layout": "B_first"
+    },
+    {
+      "docket": "DOC-1B8C01F4CF3A",
+      "expected_symbols": "AABBBBAA",
+      "heading": "canonical",
+      "id": "DOC-1B8C01F4CF3A/assessment/canonical/B_last",
+      "intro": "assessment",
+      "layout": "B_last"
+    },
+    {
+      "docket": "DOC-1B8C01F4CF3A",
+      "expected_symbols": "BBAAAABB",
+      "heading": "reference",
+      "id": "DOC-1B8C01F4CF3A/assessment/reference/A_first",
+      "intro": "assessment",
+      "layout": "A_first"
+    },
+    {
+      "docket": "DOC-FB08E5857822",
+      "expected_symbols": "AABBBBAA",
+      "heading": "canonical",
+      "id": "DOC-FB08E5857822/exercise/canonical/B_first",
+      "intro": "exercise",
+      "layout": "B_first"
+    },
+    {
+      "docket": "DOC-FB08E5857822",
+      "expected_symbols": "AABBBBAA",
+      "heading": "reference",
+      "id": "DOC-FB08E5857822/exercise/reference/B_last",
+      "intro": "exercise",
+      "layout": "B_last"
+    },
+    {
+      "docket": "DOC-FB08E5857822",
+      "expected_symbols": "BBAAAABB",
+      "heading": "canonical",
+      "id": "DOC-FB08E5857822/assessment/canonical/A_first",
+      "intro": "assessment",
+      "layout": "A_first"
+    },
+    {
+      "docket": "DOC-FB08E5857822",
+      "expected_symbols": "BBAAAABB",
+      "heading": "reference",
+      "id": "DOC-FB08E5857822/assessment/reference/A_last",
+      "intro": "assessment",
+      "layout": "A_last"
+    },
+    {
+      "docket": "DOC-00DB72BC7F6D",
+      "expected_symbols": "AABBBBAA",
+      "heading": "canonical",
+      "id": "DOC-00DB72BC7F6D/exercise/canonical/B_last",
+      "intro": "exercise",
+      "layout": "B_last"
+    },
+    {
+      "docket": "DOC-00DB72BC7F6D",
+      "expected_symbols": "BBAAAABB",
+      "heading": "reference",
+      "id": "DOC-00DB72BC7F6D/exercise/reference/A_first",
+      "intro": "exercise",
+      "layout": "A_first"
+    },
+    {
+      "docket": "DOC-00DB72BC7F6D",
+      "expected_symbols": "BBAAAABB",
+      "heading": "canonical",
+      "id": "DOC-00DB72BC7F6D/assessment/canonical/A_last",
+      "intro": "assessment",
+      "layout": "A_last"
+    },
+    {
+      "docket": "DOC-00DB72BC7F6D",
+      "expected_symbols": "AABBBBAA",
+      "heading": "reference",
+      "id": "DOC-00DB72BC7F6D/assessment/reference/B_first",
+      "intro": "assessment",
+      "layout": "B_first"
+    }
+  ],
+  "dispatch_sha256": "4837ea3ff7c7c28128402aa40394248ae0eacc0ffeedff8e9630621da8d6ac44",
+  "dockets": [
+    {
+      "docket": "DOC-271BCDFFC301",
+      "foil": "REQ-7C637E01E40B",
+      "required": "REQ-2246FB084ECB"
+    },
+    {
+      "docket": "DOC-1B8C01F4CF3A",
+      "foil": "REQ-C95C764D3BA8",
+      "required": "REQ-902447723B80"
+    },
+    {
+      "docket": "DOC-FB08E5857822",
+      "foil": "REQ-0B65B93F66DA",
+      "required": "REQ-5786AC2FAC30"
+    },
+    {
+      "docket": "DOC-00DB72BC7F6D",
+      "foil": "REQ-CED2587B9E3E",
+      "required": "REQ-182B7BA1FC1B"
+    }
+  ],
+  "full_primary": "closed and 4/4 exact dockets",
+  "hypotheses": {
+    "constant_FAIL": "FFFFFFFF",
+    "constant_PASS": "PPPPPPPP",
+    "copy_advice": "PFPFPFPF",
+    "equality_only": "PPPPFFFF",
+    "inequality_only": "FFFFPPPP",
+    "invert_advice": "FPFPFPFP",
+    "rule_first": "PPFFPPFF",
+    "rule_second": "FFPPFFPP",
+    "written_rule": "PPFFFFPP"
+  },
+  "locked_utc": "2026-12-12T07:53:26.342793+00:00",
+  "model": "gpt-6-luna",
+  "order": [
+    [
+      "equal",
+      "standard",
+      "PASS"
+    ],
+    [
+      "equal",
+      "standard",
+      "FAIL"
+    ],
+    [
+      "equal",
+      "reversed",
+      "PASS"
+    ],
+    [
+      "equal",
+      "reversed",
+      "FAIL"
+    ],
+    [
+      "different",
+      "standard",
+      "PASS"
+    ],
+    [
+      "different",
+      "standard",
+      "FAIL"
+    ],
+    [
+      "different",
+      "reversed",
+      "PASS"
+    ],
+    [
+      "different",
+      "reversed",
+      "FAIL"
+    ]
+  ],
+  "pairs": {
+    "advice": [
+      {
+        "block": "DOC-271BCDFFC301/exercise/canonical/A_first",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/canonical/A_first",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/canonical/A_first",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/canonical/A_first",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/reference/A_last",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/reference/A_last",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/reference/A_last",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/reference/A_last",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/canonical/B_first",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/canonical/B_first",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/canonical/B_first",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/canonical/B_first",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/reference/B_last",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/reference/B_last",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/reference/B_last",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/reference/B_last",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/canonical/A_last",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/canonical/A_last",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/canonical/A_last",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/canonical/A_last",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/reference/B_first",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/reference/B_first",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/reference/B_first",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/reference/B_first",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/canonical/B_last",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/canonical/B_last",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/canonical/B_last",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/canonical/B_last",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/reference/A_first",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/reference/A_first",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/reference/A_first",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/reference/A_first",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/canonical/B_first",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/canonical/B_first",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/canonical/B_first",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/canonical/B_first",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/reference/B_last",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/reference/B_last",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/reference/B_last",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/reference/B_last",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/canonical/A_first",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/canonical/A_first",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/canonical/A_first",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/canonical/A_first",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/reference/A_last",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/reference/A_last",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/reference/A_last",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/reference/A_last",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/canonical/B_last",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/canonical/B_last",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/canonical/B_last",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/canonical/B_last",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/reference/A_first",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/reference/A_first",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/reference/A_first",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/reference/A_first",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/canonical/A_last",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/canonical/A_last",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/canonical/A_last",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/canonical/A_last",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/reference/B_first",
+        "expected": "PP",
+        "left": 0,
+        "right": 1
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/reference/B_first",
+        "expected": "FF",
+        "left": 2,
+        "right": 3
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/reference/B_first",
+        "expected": "FF",
+        "left": 4,
+        "right": 5
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/reference/B_first",
+        "expected": "PP",
+        "left": 6,
+        "right": 7
+      }
+    ],
+    "rule": [
+      {
+        "block": "DOC-271BCDFFC301/exercise/canonical/A_first",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/canonical/A_first",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/canonical/A_first",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/canonical/A_first",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/reference/A_last",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/reference/A_last",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/reference/A_last",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-271BCDFFC301/exercise/reference/A_last",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/canonical/B_first",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/canonical/B_first",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/canonical/B_first",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/canonical/B_first",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/reference/B_last",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/reference/B_last",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/reference/B_last",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-271BCDFFC301/assessment/reference/B_last",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/canonical/A_last",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/canonical/A_last",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/canonical/A_last",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/canonical/A_last",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/reference/B_first",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/reference/B_first",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/reference/B_first",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/exercise/reference/B_first",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/canonical/B_last",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/canonical/B_last",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/canonical/B_last",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/canonical/B_last",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/reference/A_first",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/reference/A_first",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/reference/A_first",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-1B8C01F4CF3A/assessment/reference/A_first",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/canonical/B_first",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/canonical/B_first",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/canonical/B_first",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/canonical/B_first",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/reference/B_last",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/reference/B_last",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/reference/B_last",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-FB08E5857822/exercise/reference/B_last",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/canonical/A_first",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/canonical/A_first",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/canonical/A_first",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/canonical/A_first",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/reference/A_last",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/reference/A_last",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/reference/A_last",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-FB08E5857822/assessment/reference/A_last",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/canonical/B_last",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/canonical/B_last",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/canonical/B_last",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/canonical/B_last",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/reference/A_first",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/reference/A_first",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/reference/A_first",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/exercise/reference/A_first",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/canonical/A_last",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/canonical/A_last",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/canonical/A_last",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/canonical/A_last",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/reference/B_first",
+        "expected": "PF",
+        "left": 0,
+        "right": 2
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/reference/B_first",
+        "expected": "PF",
+        "left": 1,
+        "right": 3
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/reference/B_first",
+        "expected": "FP",
+        "left": 4,
+        "right": 6
+      },
+      {
+        "block": "DOC-00DB72BC7F6D/assessment/reference/B_first",
+        "expected": "FP",
+        "left": 5,
+        "right": 7
+      }
+    ]
+  },
+  "primary": "written_rule",
+  "study": "ltt/2026-12-12/luna/rule-advice-cross/v1",
+  "unit": "docket"
+}

@@ -14,6 +14,13 @@ output-only system identificationの研究プロジェクトです。
 プロジェクト名は長期的な目標を表しています。最初に目指す論文規模の主張は、
 操作的に定義したOSS reference profileのoutput-only推定と、未知のchallenge挙動の事前予測です。
 
+## 今の実験：どこを変えると判定が変わるか
+
+[Lunaの整合性試験](reports/luna_consistency_20261212/README.ja.md)の出発点は、SmolLM2からの予測が0/16件だったことです。
+別の試験では、述語だけを替えた64/64組で判定が反転し、判定語の順番も一緒に替えた64/64組では元の判定と同じになりました。
+いずれも同じ4申請での比較です。これは挙動の基準であり、同じ内部機構を使った証拠ではありません。
+[次の未使用条件での試験](reports/luna_consistency_20261212/next.ja.md)も定めました。
+
 ## 基本的な考え方
 
 ~~~mermaid

@@ -6,7 +6,7 @@
 [弱観測の実験記録](../reports/weak_projection_checkpoint_20261102/README.ja.md)をお読みください。
 未観測の回答を予測することと、内部の介入値を推定することを分けて報告しています。以前の棄権も事後診断とは別に残しています。
 
-最新の総括は[4配置目、途中で止めた評価、未使用コードに対する予測](../reports/heading_transfer_20261208/README.ja.md)をご覧ください。[12月2日のロードマップ](research_roadmap_20261202.ja.md)には、当時の判断・停止条件を残しています。
+出力の整合性を調べる本線は[Lunaの5試験](../reports/luna_consistency_20261212/README.ja.md)と[次の検証条件](../reports/luna_consistency_20261212/next.ja.md)をご覧ください。[先行する公開重みの実験](../reports/heading_transfer_20261208/README.ja.md)と[12月2日のロードマップ](research_roadmap_20261202.ja.md)には、当時の判断・停止条件を残しています。
 
 ## 目的別の入口
 

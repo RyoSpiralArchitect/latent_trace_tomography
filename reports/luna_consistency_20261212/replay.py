@@ -243,6 +243,14 @@ def regrade(name, f, data):
             exact += int(all(matched))
         forecast = f["patterns"] if name == "mapping" else f["decision_pairs"]
         result["matches"] = {k: patterns[v] for k, v in forecast.items()}
+        if name == "mapping":
+            result["symbol_hits"] = {
+                key: sum(
+                    count * sum(a == b for a, b in zip(observed, predicted, strict=True))
+                    for observed, count in patterns.items()
+                )
+                for key, predicted in forecast.items()
+            }
     else:
         vectors = {}
         goal = f["hypotheses"][f["primary"]]

@@ -42,6 +42,9 @@ class TestReplay(unittest.TestCase):
         self.assertEqual(s["heading"]["assessment"], 16)
         self.assertEqual(s["heading"]["exercise"], 0)
         self.assertEqual(s["mapping"]["patterns"], {"AABB": 16})
+        self.assertEqual(
+            s["mapping"]["symbol_hits"], {"FAIL_mapped": 64, "always_A": 32, "first_row": 32}
+        )
         self.assertEqual(s["conflict"]["patterns"], {"PF": 64})
         self.assertEqual(s["rule"]["patterns"], {"PPFFFFPP": 16})
         self.assertEqual(s["predicate"]["patterns"], {"PFFPFPPF": 16})

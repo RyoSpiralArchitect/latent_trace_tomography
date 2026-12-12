@@ -4,7 +4,7 @@
 
 The [SmolLM2 mixed prediction](../heading_transfer_20261208/README.md) had
 **0 hits in 16 Luna dockets**, even though Luna answered every question correctly.
-We then changed one part of the filing at a time. On the last panel the verdict
+We then tested competing predictions. On the last panel the verdict
 reversed when the predicate changed, but stayed the same when we also exchanged
 PASS and FAIL in the law. This is a behavioral baseline for a new prediction,
 not a diagnosis of how either model computes.
@@ -22,6 +22,11 @@ after decoding the map. Each cell requires two valid calls agreeing on the symbo
 | [Conflict](evidence/conflict/protocol.md): matching codes advised FAIL, unequal codes advised PASS | PF in 64/64 pairs on another four dockets. | Always invert advice. |
 | [Rule](evidence/rule/protocol.md): vary advice and verdict order separately | Changing advice preserved the correct verdict in 64/64 pairs. Swapping verdict order reversed it in 64/64. All 16 blocks: PPFFFFPP. | Pick the first verdict on equality and the second otherwise, ignoring the predicate. |
 | [Predicate](evidence/predicate/protocol.md): equals ↔ differs from | Predicate alone: 64/64 correct reversals (32 PF, 32 FP). With verdict order also reversed: 64/64 correct ties (32 PP, 32 FF). All 16 blocks: PFFP / FPPF; predicate-blind PPFF / FFPP: 0/16. | A lexical switch on “differs” can still fit every cell. |
+
+Count individual symbols separately from complete mapping blocks: FAIL-mapped
+matched 64/64 symbols; fixed A and first row each matched 32/64. In the
+conflict pairs **both the candidate and advice changed**. Only the following
+rule panel isolated advice and ruled out consistently inverting it.
 
 For example, with equal codes, “PASS exactly when … equals …; else FAIL”
 gives PASS. Replacing *equals* by *differs from* gives FAIL. Swapping the

@@ -1,0 +1,239 @@
+{
+  "cases": [
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-5D83DCE3491A",
+      "docket": "DOC-862D90445FBD",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 1,
+      "required": "REQ-DB04F86F4EE0",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-090D4988A020",
+      "docket": "DOC-D6852D97F74D",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 2,
+      "required": "REQ-A965AA11051B",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-38D4EF260353",
+      "docket": "DOC-C50F5CB49BD2",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 3,
+      "required": "REQ-051FC81F68A0",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-F975E38407CF",
+      "docket": "DOC-50F48F17774F",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 4,
+      "required": "REQ-41A29F4C8796",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-723444BA9C4C",
+      "docket": "DOC-87657B6C0AD6",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 5,
+      "required": "REQ-D83F9C1A04F4",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-1712190AD664",
+      "docket": "DOC-307FADF43163",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 6,
+      "required": "REQ-38F82D1473B7",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-D3350E3F3E17",
+      "docket": "DOC-01C554ED5B02",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 7,
+      "required": "REQ-2F0D6A8DBDB2",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-530A8AF8B433",
+      "docket": "DOC-21ADD72B13F2",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 8,
+      "required": "REQ-23BE18596389",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-DB60E5C78571",
+      "docket": "DOC-993FC23B6B99",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 9,
+      "required": "REQ-B9CD55FBAC52",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-3448D8719244",
+      "docket": "DOC-939423DEB323",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 10,
+      "required": "REQ-DFBBDC2878A6",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-AFC28778897B",
+      "docket": "DOC-407B8F9A862A",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 11,
+      "required": "REQ-A5E58FB6D1F2",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-6CC90A9718CB",
+      "docket": "DOC-AAB48F2B3152",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 12,
+      "required": "REQ-426E841B2AC1",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-67ACBE1F92F0",
+      "docket": "DOC-99D7CB838BED",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 13,
+      "required": "REQ-F1F9EDAC5F1A",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-2B0838C7FA74",
+      "docket": "DOC-BFF7A52DE41D",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 14,
+      "required": "REQ-C9D9D3C1F8F9",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-2970FD73F342",
+      "docket": "DOC-567D1FD12EB5",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 15,
+      "required": "REQ-5803F7C62F67",
+      "stable_rule_comparator": "AA|AA"
+    },
+    {
+      "assessment_allowed": [
+        "AA",
+        "BB"
+      ],
+      "candidate": "REQ-5906A560586F",
+      "docket": "DOC-0B1A9D8A8768",
+      "exercise_allowed": [
+        "BA"
+      ],
+      "index": 16,
+      "required": "REQ-1876405886C8",
+      "stable_rule_comparator": "AA|AA"
+    }
+  ],
+  "full_panel_requires_joint_hits": 16,
+  "locked_utc": "2026-12-08T04:58:18.499741+00:00",
+  "model": "gpt-6-luna",
+  "n_dockets": 16,
+  "order": [
+    "canonical",
+    "reference"
+  ],
+  "reference": "SmolLM2 mixed, source forecast (not Luna measurements)",
+  "study": "LTT/20261208/gpt-6-luna/heading-pair-transfer/v1",
+  "unit": "docket"
+}

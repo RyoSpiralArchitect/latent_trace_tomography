@@ -16,6 +16,16 @@ The repository name is the long-horizon flag. The first paper-sized claim is
 smaller: output-only estimation of an operational OSS reference profile and
 prospective challenge behavior.
 
+## Current experiment: when should a verdict change?
+
+The [Luna consistency study](reports/luna_consistency_20261212/README.md)
+starts with a failed SmolLM2-to-Luna prediction (0/16 dockets). In a separate
+test, changing only the predicate reversed 64/64 verdict pairs; also swapping
+the two verdict words preserved 64/64. The same four dockets supply both
+comparisons. [Replay the text](reports/luna_consistency_20261212/README.md#offline-replay)
+or see the [next held-out test](reports/luna_consistency_20261212/next.md).
+This is a behavioral baseline, not evidence of a shared internal mechanism.
+
 ## Core idea
 
 ~~~mermaid

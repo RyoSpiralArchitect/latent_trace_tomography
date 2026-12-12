@@ -1,0 +1,16 @@
+{
+  "files_sha256": {
+    "acquire.py": "e704924ea348d213b694ec9d3bf16482b3eec47cc9c4bd76f5896631ed2a7e8a",
+    "check.py": "b4d9ec4c6aff7988bf47e533c11bd1137ea910bbccb6bc312519b64e7b9f5f0b",
+    "dispatch.json": "4837ea3ff7c7c28128402aa40394248ae0eacc0ffeedff8e9630621da8d6ac44",
+    "forecast.json": "c0d6b2b2de9c5ce9e453fcdad794d40bb963c0fb448683b386db7191a86b323a",
+    "metadata.json": "532e858a2aff4919c092697f11c5704aa8fe632203e8aa3b39c6fa5d7dc084df",
+    "panel.py": "ab771e7036aeaaf295999b0d2cf8a7964b1c183ed0abd4e8569c6c49a8057988",
+    "protocol.md": "b740e7e7a8aeff22ec725f45759a4f2b723286f4fba2e53923b75354a4a067a0",
+    "score.py": "114b7a223c1f2b4724734de8dbdddf70570d72a2e1f268aae59f0377c0bdf717",
+    "sources.json": "915dae9dd4579d66f26d855076213482ea836dcba0b61ecf9a63c678475142b6",
+    "test_score.py": "34a3483f89f035ecf60ec14279ded6ee7a69260c063d44968c6a76467424a929",
+    "wire.py": "2a56a06a0006aff058a8d78e2606ac2c4ddc108e4dd6b03078acfcd7dab78a74"
+  },
+  "sealed_utc": "2026-12-12T07:53:26.343538+00:00"
+}

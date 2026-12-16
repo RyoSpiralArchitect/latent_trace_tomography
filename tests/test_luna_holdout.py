@@ -4,10 +4,31 @@ from collections import Counter
 import unittest
 from unittest.mock import patch
 
+from reports import december
 from reports.luna_holdout_20261216 import replay as r
 
 
 class LunaHoldoutTests(unittest.TestCase):
+    def test_december_counting_units(self):
+        counts = december.summarize()
+        panels = counts.pop("panels")
+        self.assertEqual(panels["heading"]["primary_dockets"], "0/16")
+        self.assertEqual([p["reused_prompts"] for p in panels.values()], [0, 0, 0, 32, 64, 0, 0])
+        self.assertEqual(
+            counts,
+            dict(
+                distinct_dockets=32,
+                distinct_prompts=672,
+                posts=1536,
+                texts=768,
+                unresolved=0,
+                marked=1407,
+                law_correct=768,
+                exact_repeats=739,
+                prefix_only_differences=29,
+            ),
+        )
+
     def test_published_results(self):
         panels = r.replay()
         for name, primary, blocks, marked, exact in (

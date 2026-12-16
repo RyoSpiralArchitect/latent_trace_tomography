@@ -2,12 +2,14 @@
 
 English | [日本語](README.ja.md)
 
-Start with the [project README](../README.md), then read the
-[weak-projection checkpoint](../reports/weak_projection_checkpoint_20261102/README.md).
-It distinguishes prospective behavioral prediction from intervention attribution.
-Earlier primary abstentions remain separate from post-hoc diagnoses.
+Start with [the project](../README.md) or go straight to the
+[interim findings](../reports/README.md). The synthesis separates forecasts,
+internal interventions and cases where the evidence did not support a prediction.
 
-Start the output-consistency track with the [five Luna panels](../reports/luna_consistency_20261212/README.md) and [next held-out test](../reports/luna_consistency_20261212/next.md). The [open-weight precursor](../reports/heading_transfer_20261208/README.md) and [December 2 roadmap](research_roadmap_20261202.md) retain the earlier decision gates.
+For December, read the [open-weight test](../reports/heading_transfer_20261208/README.md),
+the [first five Luna panels](../reports/luna_consistency_20261212/README.md)
+and the [two follow-ups](../reports/luna_holdout_20261216/README.md).
+The [December 2 roadmap](research_roadmap_20261202.md) records the earlier gates.
 
 ## Reading paths
 

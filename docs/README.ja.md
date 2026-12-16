@@ -12,6 +12,7 @@
 
 | 目的 | English | 日本語 |
 |---|---|---|
+| 新規実測を行わずに、見出し効果の次の自然回答診断を準備する | [Design and scorer](../successors/oss_reliance_regime_v0/heading_dependence_v1/README.md) | [規則・助言・文字・行順の診断](../successors/oss_reliance_regime_v0/heading_dependence_v1/README.ja.md) |
 | 11月3–4日：APIの挙動、公開重みへの介入、次に比較する範囲 | [Research checkpoint](../reports/advisory_interventions_20261104/README.md) | [実験記録と次の小設計](../reports/advisory_interventions_20261104/README.ja.md) |
 | tomographyと呼ぶために何が不足しているか | [Readiness and stop rules](tomography_readiness.md) | [判定条件](tomography_readiness.ja.md) |
 | 弱観測・衝突例・Lunaへの事前予測 | [Checkpoint](../reports/weak_projection_checkpoint_20261102/README.md) | [実験記録](../reports/weak_projection_checkpoint_20261102/README.ja.md) |

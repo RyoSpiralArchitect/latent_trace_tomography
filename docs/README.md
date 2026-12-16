@@ -19,7 +19,8 @@ The [December 2 roadmap](research_roadmap_20261202.md) records the earlier gates
 | November 3–4: endpoint behavior, OSS interventions and the next span test | [Research checkpoint](../reports/advisory_interventions_20261104/README.md) | [実験記録と次の小設計](../reports/advisory_interventions_20261104/README.ja.md) |
 | What is still missing before a tomography claim? | [Readiness and stop rules](tomography_readiness.md) | [判定条件](tomography_readiness.ja.md) |
 | Weak projections, known collisions and a prospective Luna check | [Checkpoint](../reports/weak_projection_checkpoint_20261102/README.md) | [実験記録](../reports/weak_projection_checkpoint_20261102/README.ja.md) |
-| Project, setup, scientific boundaries | [README](../README.md) | [README](../README.ja.md) |
+| Project and first goal | [README](../README.md) | [README](../README.ja.md) |
+| Setup, synthetic checks and scientific boundaries | [Technical guide](technical_guide.md) | [技術ガイド](technical_guide.ja.md) |
 | GPT-6 Luna result and replay (October 31) | [Report](../reports/gpt6luna_answer_mapping_20261031/README.md) | [レポート](../reports/gpt6luna_answer_mapping_20261031/README.ja.md) |
 | Frozen output-contract design (not itself an authorization) | [Design](../successors/oss_reliance_regime_v0/output_contract_probe_v1/README.md) | [小設計](../successors/oss_reliance_regime_v0/output_contract_probe_v1/README.ja.md) |
 | Score saved text or rehearse without a model | [Guide](../successors/oss_reliance_regime_v0/output_contract_scoring_v1/README.md) | [採点と模擬実行](../successors/oss_reliance_regime_v0/output_contract_scoring_v1/README.ja.md) |
@@ -33,8 +34,8 @@ The [December 2 roadmap](research_roadmap_20261202.md) records the earlier gates
 
 ## Detailed research references
 
-The following historical specifications remain in English. The bilingual root
-README explains their main decisions; it is not a replacement specification.
+The following specifications remain in English. The bilingual
+[technical guide](technical_guide.md) explains the main decisions but does not replace them.
 
 - [Research contract](research_contract.md): estimand, evidence tiers, independent units.
 - [Architecture](architecture.md): observation, calibration, and evaluation boundaries.

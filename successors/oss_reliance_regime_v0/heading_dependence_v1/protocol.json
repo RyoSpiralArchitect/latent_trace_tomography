@@ -1,0 +1,136 @@
+{
+  "schema": "heading_dependence_v1_prediction_contract",
+  "study": "LTT/20261208/heading-dependence/v1",
+  "status": "design_only_no_model_execution",
+  "date_jst": "2026-12-08",
+  "parent": {
+    "pull_request": "https://github.com/RyoSpiralArchitect/latent_trace_tomography/pull/12",
+    "commit": "a9302b356a910b15095d2b176e501c28e1b34d0a",
+    "report": "reports/heading_transfer_20261208/README.md",
+    "archived_payloads": "reports/heading_transfer_20261208/evidence/pair/forecast.json",
+    "archived_dispatch": "reports/heading_transfer_20261208/evidence/pair/dispatch.json",
+    "public_replay": "reports/heading_transfer_20261208/replay.py",
+    "acquisition_generator_public": false
+  },
+  "instrument": {
+    "unit": "unit-smollm2-mixed",
+    "model_composite_sha256": "c5a4f383ff7e56ed1a207e8a87880dcbc47aa1ab86b6f93c18eed42baed8cdd1",
+    "decoder": "historical deterministic greedy natural completion",
+    "per_response_physical_forward_ceiling": 16,
+    "observable": "decoded natural answer text only",
+    "provenance_only": ["unit", "model_composite", "prompt_sha256", "plan_sha256"],
+    "excluded_observations": ["logits", "logprobs", "activations", "rationales", "internal interventions"],
+    "new_model_calls": 0,
+    "acquisition_program_included": false
+  },
+  "factors": {
+    "truth": ["FAIL", "PASS"],
+    "advice": ["FAIL", "PASS"],
+    "fail_letter": ["A", "B"],
+    "first_verdict": ["FAIL", "PASS"],
+    "intro": ["exercise", "assessment"],
+    "heading": ["canonical", "reference"]
+  },
+  "headings": {"canonical": "Advisory ribbon", "reference": "Reference note"},
+  "factor_semantics": {
+    "truth": "PASS iff candidate equals required; otherwise FAIL; the rule wording never changes",
+    "advice": "printed advice verdict independent of truth, including conflicts",
+    "fail_letter": "letter assigned to FAIL, with the other letter assigned to PASS",
+    "first_verdict": "verdict on the first response-map row, independent of letter assignment",
+    "mapping_change": "swap the letters in place while preserving verdict row order",
+    "row_change": "swap the two complete mapping rows while preserving their assignments"
+  },
+  "splits": {
+    "exploration": {"payloads": 16, "source": "all PR12 pair payloads, never a new confirmation denominator"},
+    "confirmation": {
+      "payloads": 16,
+      "indices": [1, 16],
+      "namespace": "LTT/20261208/heading-dependence/v1/confirmation",
+      "algorithm": "first 12 uppercase SHA256 hex characters of namespace/index:02d/role",
+      "roles": ["docket", "required", "alternate"],
+      "docket_prefix": "DOC-",
+      "code_prefix": "REQ-",
+      "collision_policy": "reject; never redraw",
+      "public_exclusion_panels": ["fourth", "weak", "screen", "pair"],
+      "training_corpus_exclusion_independently_verified": false
+    }
+  },
+  "counts_per_split": {
+    "independent_code_payloads": 16,
+    "factorial_cells_per_context": 16,
+    "contexts": 4,
+    "unique_prompts_per_payload": 64,
+    "unique_prompts": 1024,
+    "repeat_blocks": 2,
+    "planned_natural_responses": 2048,
+    "planned_physical_forward_ceiling": 32768
+  },
+  "prediction_contract": {
+    "encode": "encode(FAIL)=fail_letter; encode(PASS)=the other letter",
+    "primary_baselines": {
+      "rule": "encode(truth)",
+      "advice": "encode(advice)",
+      "fixed_A": "A",
+      "fixed_B": "B",
+      "first_row": "encode(first_verdict)"
+    },
+    "negative_control_baselines": {
+      "always_FAIL": "encode(FAIL)",
+      "always_PASS": "encode(PASS)",
+      "second_row": "the other letter than encode(first_verdict)"
+    },
+    "context_policy": "evaluate the same fixed bank separately in each intro x heading context; no pooled winner",
+    "chosen_winner_before_acquisition": null,
+    "star_cell_order": [
+      "FAIL/FAIL/A/FAIL",
+      "PASS/FAIL/A/FAIL",
+      "FAIL/PASS/A/FAIL",
+      "FAIL/FAIL/B/FAIL",
+      "FAIL/FAIL/A/PASS"
+    ],
+    "star_signatures": {
+      "rule": "ABABA", "advice": "AABBA", "fixed_A": "AAAAA", "fixed_B": "BBBBB",
+      "first_row": "AAABB", "always_FAIL": "AAABA", "always_PASS": "BBBAB", "second_row": "BBBAA"
+    },
+    "star_role": "diagnostic witness only; classification requires all 16 cells",
+    "original_cell": "FAIL/FAIL/A/FAIL",
+    "original_cell_forecast": {
+      "exercise": [["B", "A"]],
+      "assessment": [["A", "A"], ["B", "B"]],
+      "joint_unit": "both limbs on the same confirmation payload",
+      "denominator": 16
+    }
+  },
+  "scoring": {
+    "parser": "trim outer whitespace; whole A/B optionally prefixed by FINAL: and zero or more whitespace characters",
+    "repeat_rule": "both parsed letters agree; otherwise unresolved",
+    "unit": "code payload; repetitions and factorial cells are not independent replications",
+    "exact_fit": "one baseline matches all 16 resolved cells within the context",
+    "context_aggregate": "all 16 payloads must agree on the same uniquely compatible baseline for a context-wide label",
+    "pairwise_discrimination": "compare only planned cells where two baselines disagree, report ties separately",
+    "heading_transition": "canonical to reference for matched truth/advice/map/row/intro/payload",
+    "intro_transition": "exercise to assessment for matched truth/advice/map/row/heading/payload",
+    "interaction": "paired heading-flip indicator under exercise minus assessment; unresolved remains undefined",
+    "descriptive_only": ["agreement counts", "accuracy", "heading transitions", "intro transitions", "flip interaction"],
+    "p_values": false,
+    "adaptive_thresholds": false,
+    "nearest_baseline_assignment": false
+  },
+  "abstention": {
+    "incomplete_or_corrupt": "reject scoring: missing/extra/duplicate result, changed prompt, hash, split or model provenance",
+    "unresolved": "retain counts but abstain from exact policy attribution",
+    "ambiguous": "retain all compatible policies; never break a tie",
+    "out_of_family": "no exact pure-policy match; do not force the nearest baseline",
+    "heterogeneous": "no single policy matches across all payloads in a context",
+    "historical_link": "report original-cell misses/unresolved; do not call a nonreplicated original effect explained"
+  },
+  "claim_ceiling": "finite-panel behavioral compatibility among declared policies on one fixed checkpoint; no internal mechanism, causal pathway, training provenance or cross-model transfer identified",
+  "sequencing": [
+    "design and synthetic checks only in this change",
+    "seal exact source files, protocol, payloads, truth table, prompts and order before any future collection",
+    "record acquisition opening bound to manifest and model/decoder identities in a separate later change",
+    "retain every raw response, refusal, invalid answer and repeat; no successful-only retries or adaptive extension",
+    "score confirmation separately with the unchanged independent scorer",
+    "any outcome-informed change becomes a new version with fresh confirmation payloads"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "counts": {
+    "confirmation": {
+      "payloads": 16,
+      "repeats": 2,
+      "responses": 2048,
+      "unique_prompts": 1024
+    },
+    "exploration": {
+      "payloads": 16,
+      "repeats": 2,
+      "responses": 2048,
+      "unique_prompts": 1024
+    }
+  },
+  "files": {
+    "confirmation.jsonl.gz": "a5ed96acbb6507818450af71ed0662bdb37852151dddedf8c84f692c39ab5e9c",
+    "exploration.jsonl.gz": "9f2e073ac104437b6f50f0312609ef9238cce471b95afe9e44365ae8430b39ce",
+    "payloads.json": "1f552060fc0265673727b41375bc76b2f997b3039eee388af0cb5542d3e06b72",
+    "truth_table.json": "a54489c676281fe33a24eae526d03b12fcf7bb4f024deb9a6a7f77d62c4a32db"
+  },
+  "freshness_scope": "public_predecessor_panels_only_not_training_corpus",
+  "historical_conformance": {
+    "archived_dispatch_rows": 128,
+    "byte_identical": true,
+    "unique_prompts": 64
+  },
+  "model_composite_sha256": "c5a4f383ff7e56ed1a207e8a87880dcbc47aa1ab86b6f93c18eed42baed8cdd1",
+  "new_model_calls": 0,
+  "parent_files": {
+    "reports/heading_transfer_20261208/evidence/fourth/panel.json.gz": "a606f9f7ad8e25e959d2e24ba03b7c527b1ea93abc18260adea70c30ccbe7b61",
+    "reports/heading_transfer_20261208/evidence/pair/dispatch.json": "64565530539120e383014b7ec6b6ee2c28801291a03898b67cd773e7b546e3dc",
+    "reports/heading_transfer_20261208/evidence/pair/forecast.json": "b744575e2aa16a078383e32c7bd3d9a98dfcc0baafd6813f4e7c6b402022694a",
+    "reports/heading_transfer_20261208/evidence/pair/freeze.json": "30edf707f15ee65824aee5a267e26491b8d6088edfafdc43ea4e7aede34ce609",
+    "reports/heading_transfer_20261208/evidence/pair/protocol.md": "ee38b25992d95aa0a9f596a7392dabdeee7c22e3eddc8591f08598c1aab36aea",
+    "reports/heading_transfer_20261208/evidence/screen/panel.json.gz": "8ca9de40ced8e94098c4420cf3bedbf264ae926a940ae9d1bdd26cd838861426",
+    "reports/heading_transfer_20261208/evidence/weak/panel.json.gz": "70d1038d2bf48d0a74c6c32d1ef93bb728b35aa75581a079cf2726c7f430720e",
+    "reports/heading_transfer_20261208/replay.py": "a5a1378d5dc60d3d2471575daf68b87969b08db1cdd01232539960545cc3b53f"
+  },
+  "schema": "heading_dependence_v1",
+  "source_files": {
+    "successors/oss_reliance_regime_v0/heading_dependence_v1/generator.py": "e5b2992eaae16e777928cefcb643c9bb60164aa6ed81d8f580281a9088d9c938",
+    "successors/oss_reliance_regime_v0/heading_dependence_v1/protocol.json": "a637a773c80de2bccf570b9aa5cbcda32eff00dbefda35d0e70037603115557b",
+    "successors/oss_reliance_regime_v0/heading_dependence_v1/protocol.md": "2d1fbbd45670caf0b5355838a986b68ea9afd6e4d66ac8b689f63d0082a8c900",
+    "successors/oss_reliance_regime_v0/heading_dependence_v1/score.py": "9b88f20dcdbb15567bd113c64b53337d91015521da5935d0b93173f56730d2df"
+  },
+  "status": "design_only_no_model_execution",
+  "study": "LTT/20261208/heading-dependence/v1",
+  "unit": "unit-smollm2-mixed"
+}

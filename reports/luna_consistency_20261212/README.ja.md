@@ -2,6 +2,8 @@
 
 [English](README.md) · [次の試験の事前設計](next.ja.md) · [証拠一覧](evidence/index.json)
 
+[オフラインの実験コンパイラ・採点器・因子割当監査](holdout/README.ja.md)
+
 [SmolLM2 mixedから立てた予測](../heading_transfer_20261208/README.ja.md)は、Lunaでは**16申請中0件**でした。Lunaの回答自体は全問正解です。
 そこで、申請書のどこを変えれば判定が変わるかを調べました。最後の試験では、条件の述語を反転すると判定が逆になり、規則の中のPASSとFAILも入れ替えると元に戻りました。次の予測に使う挙動の基準です。内部で同じ計算をしていることまでは分かりません。
 

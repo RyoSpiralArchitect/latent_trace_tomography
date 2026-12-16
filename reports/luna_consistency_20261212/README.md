@@ -2,6 +2,8 @@
 
 [日本語](README.ja.md) · [Next test, fixed before collection](next.md) · [Evidence index](evidence/index.json)
 
+[Offline holdout compiler, scorer and allocation audit](holdout/README.md)
+
 The [SmolLM2 mixed prediction](../heading_transfer_20261208/README.md) had
 **0 hits in 16 Luna dockets**, even though Luna answered every question correctly.
 We then tested competing predictions. On the last panel the verdict

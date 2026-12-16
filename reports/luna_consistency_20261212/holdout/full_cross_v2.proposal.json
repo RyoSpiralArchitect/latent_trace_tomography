@@ -1,0 +1,147 @@
+{
+  "advice_and_first_encoding": "P = PASS, F = FAIL; crossed independently",
+  "axes": {
+    "equivalent": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "negation": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ]
+  },
+  "before_collection": [
+    "Review and freeze this separate version, template, settings and retry policy.",
+    "Compile and seal its own dispatch and predictions before any responses.",
+    "Keep v1 data, planned denominator and interpretation separate."
+  ],
+  "cells": 2048,
+  "collision_exclusions": [
+    "All suffixes in all five published dispatches.",
+    "All 12 suffixes compiled from the unchanged frozen v1 specification.",
+    "All suffixes within this proposed design; stop on any collision, no reseeding."
+  ],
+  "context_product": {
+    "advice": [
+      "P",
+      "F"
+    ],
+    "docket_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "first": [
+      "P",
+      "F"
+    ],
+    "layouts": [
+      "A_first",
+      "A_last",
+      "B_first",
+      "B_last"
+    ],
+    "wordings": [
+      [
+        "exercise",
+        "canonical"
+      ],
+      [
+        "exercise",
+        "reference"
+      ],
+      [
+        "assessment",
+        "canonical"
+      ],
+      [
+        "assessment",
+        "reference"
+      ]
+    ]
+  },
+  "contexts_per_docket": 64,
+  "dispatch": {
+    "blocks": 2,
+    "collision_policy": "Reject duplicate identities or dispatch hashes.",
+    "key": "{study}/{docket}/{intro}/{heading}/{layout}/advice-{advice}/first-{first}/{position}/r{rep}",
+    "order": "ascending SHA-256 of UTF-8 key, separately within each repetition",
+    "prompts_per_block": 2048
+  },
+  "dockets": 4,
+  "hypotheses": {
+    "ignore_not": "PPFFFFPP",
+    "literal_differs": "PPPPFFFF",
+    "not_only": "PFPFFPFP",
+    "rule": "PFFPFPPF"
+  },
+  "identifier_prefixes": {
+    "docket": "DOC-",
+    "foil": "REQ-",
+    "required": "REQ-"
+  },
+  "identifier_recipe": "12 uppercase SHA-256 hex digits of {seed}/{d}/{role}",
+  "limitations": [
+    "Four docket units; repeated cells and overlapping pairs remain dependent.",
+    "Crossing enables matched nuisance comparisons, not internal attribution.",
+    "A successful four-phrase forecast remains consistent with a phrase lookup."
+  ],
+  "model": "gpt-6-luna",
+  "normalization": "P = first verdict, F = second verdict",
+  "pairs_per_contrast": 1024,
+  "parent_spec_sha256": "03ebd47db2e36582249c6b6f6ffa63c2f92047b09abe4818cf43d7435645fc72",
+  "parent_study": "luna-equivariance-holdout-v1",
+  "planned_posts": 4096,
+  "predicates": [
+    "is identical to",
+    "is not identical to",
+    "is distinct from",
+    "is not distinct from"
+  ],
+  "primary": "rule",
+  "relations": [
+    "equal",
+    "different"
+  ],
+  "repeats": 2,
+  "required_complete_blocks": 256,
+  "required_complete_dockets": 4,
+  "roles": [
+    "docket",
+    "required",
+    "foil"
+  ],
+  "seed": "ltt/2026-12-13/luna/equivariance-full-cross/v2-proposal",
+  "status": "proposal_only_not_frozen_not_collected",
+  "study": "luna-equivariance-full-cross-v2-proposal",
+  "unit": "docket"
+}

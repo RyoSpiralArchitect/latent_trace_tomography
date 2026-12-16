@@ -1,0 +1,22 @@
+{
+  "equivalence": {
+    "answers_sha256": "1969f1bbd4854f8269b14b85d9098c99fd29ce88efd16403ff00f50acbfe04a5",
+    "first_post": "2026-12-12T11:46:09.196713+00:00",
+    "last_response": "2026-12-12T11:47:19.941956+00:00",
+    "model": "gpt-6-luna",
+    "posts": 256,
+    "private_rows_sha256": "b0bbe97fa41bba8934ff692505ad10806486a81f74491c5519e8a8c7d171ba01",
+    "private_score_sha256": "d0b30c32206475666a635991637264b62cc58511c9740f50a47d433a8d7f91e8",
+    "seal_sha256": "c70f1a29fc15fda59be45af891b2462e3aa637d131de40f879ddb7828bb6f3ca"
+  },
+  "glossary": {
+    "answers_sha256": "f5e9d7380e34be457a83841eefba27b6e54f3497231a791597d47dbcd88a6c06",
+    "first_post": "2026-12-16T05:31:33.033267+00:00",
+    "last_response": "2026-12-16T05:34:11.862194+00:00",
+    "model": "gpt-6-luna",
+    "posts": 256,
+    "private_rows_sha256": "477b69e22e711befa62bffc4cacc7dc5e1336e8a58e1e7c7e9892655eec952d7",
+    "private_score_sha256": "a467ef14f21fc51082027be6f00ddaf1ed0dc75517dfebaf55fd9b2ff9370468",
+    "seal_sha256": "7ddda53171a19568d59fee9cef63ee14c77ec1b7e4c1d7fcff879a1ca110a227"
+  }
+}

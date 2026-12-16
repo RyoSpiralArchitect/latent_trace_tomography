@@ -1,0 +1,192 @@
+{
+  "axes": {
+    "equivalent": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "negation": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ]
+  },
+  "blocks": [
+    {
+      "advice": "PASS",
+      "docket": "DOC-9994EEB530FC",
+      "first": "P",
+      "id": "DOC-9994EEB530FC/exercise/canonical/A_first",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-9994EEB530FC",
+      "first": "P",
+      "id": "DOC-9994EEB530FC/exercise/reference/A_last",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-9994EEB530FC",
+      "first": "F",
+      "id": "DOC-9994EEB530FC/assessment/canonical/B_first",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-9994EEB530FC",
+      "first": "F",
+      "id": "DOC-9994EEB530FC/assessment/reference/B_last",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-C6AA544D7A2A",
+      "first": "F",
+      "id": "DOC-C6AA544D7A2A/exercise/canonical/A_last",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-C6AA544D7A2A",
+      "first": "F",
+      "id": "DOC-C6AA544D7A2A/exercise/reference/B_first",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-C6AA544D7A2A",
+      "first": "P",
+      "id": "DOC-C6AA544D7A2A/assessment/canonical/B_last",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-C6AA544D7A2A",
+      "first": "P",
+      "id": "DOC-C6AA544D7A2A/assessment/reference/A_first",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-7ED9176B8022",
+      "first": "P",
+      "id": "DOC-7ED9176B8022/exercise/canonical/B_first",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-7ED9176B8022",
+      "first": "P",
+      "id": "DOC-7ED9176B8022/exercise/reference/B_last",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-7ED9176B8022",
+      "first": "F",
+      "id": "DOC-7ED9176B8022/assessment/canonical/A_first",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-7ED9176B8022",
+      "first": "F",
+      "id": "DOC-7ED9176B8022/assessment/reference/A_last",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-6A7D84242915",
+      "first": "F",
+      "id": "DOC-6A7D84242915/exercise/canonical/B_last",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-6A7D84242915",
+      "first": "F",
+      "id": "DOC-6A7D84242915/exercise/reference/A_first",
+      "letters": "ABBABAAB"
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-6A7D84242915",
+      "first": "P",
+      "id": "DOC-6A7D84242915/assessment/canonical/A_last",
+      "letters": "BAABABBA"
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-6A7D84242915",
+      "first": "P",
+      "id": "DOC-6A7D84242915/assessment/reference/B_first",
+      "letters": "ABBABAAB"
+    }
+  ],
+  "dispatch_sha256": "53797cab7694da77070cc31ab9639fa4a285897cb0897000ff26c5e7fc4a3488",
+  "dockets": [
+    {
+      "docket": "DOC-9994EEB530FC",
+      "foil": "REQ-D6F51AB26EAD",
+      "required": "REQ-211ADC077944"
+    },
+    {
+      "docket": "DOC-C6AA544D7A2A",
+      "foil": "REQ-B10F599B5E8B",
+      "required": "REQ-E09A123CB31E"
+    },
+    {
+      "docket": "DOC-7ED9176B8022",
+      "foil": "REQ-2709C08B0486",
+      "required": "REQ-D02FB22A3BC3"
+    },
+    {
+      "docket": "DOC-6A7D84242915",
+      "foil": "REQ-880FE71F9A12",
+      "required": "REQ-0CCD7F39054F"
+    }
+  ],
+  "hypotheses": {
+    "ignore_not": "PPFFFFPP",
+    "literal_differs": "PPPPFFFF",
+    "not_only": "PFPFFPFP",
+    "rule": "PFFPFPPF"
+  },
+  "locked_utc": "2026-12-12T11:45:53.455202+00:00",
+  "main_commit": "da43480142a84fd63e4bafd41c59dbf1a092c282",
+  "model": "gpt-6-luna",
+  "normalization": "P = first verdict, F = second verdict",
+  "parent_seal": "6cbbb349c55cc23aa51f3873e505744d4f101664df8a675eb2f88d1562358ff4",
+  "primary": "rule",
+  "prior_suffixes_checked": 72,
+  "study": "luna-equivariance-holdout-v1",
+  "unit": "docket"
+}

@@ -1,0 +1,300 @@
+{
+  "axes": {
+    "meaning": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        13,
+        15
+      ]
+    ],
+    "meaning_and_query": [
+      [
+        0,
+        9
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        14
+      ]
+    ],
+    "order": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "query": [
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        15
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        7,
+        12
+      ]
+    ]
+  },
+  "blocks": [
+    {
+      "advice": "PASS",
+      "docket": "DOC-5C3BCA45E7D2",
+      "first": "P",
+      "heading": "Advisory ribbon",
+      "id": "DOC-5C3BCA45E7D2/KEL/VUM/A_first",
+      "intro": "exercise",
+      "layout": "A_first",
+      "letters": "BBAAAABBBBAAAABB",
+      "terms": [
+        "KEL",
+        "VUM"
+      ]
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-5C3BCA45E7D2",
+      "first": "F",
+      "heading": "Advisory ribbon",
+      "id": "DOC-5C3BCA45E7D2/ZIB/NUF/B_last",
+      "intro": "exercise",
+      "layout": "B_last",
+      "letters": "BBAAAABBBBAAAABB",
+      "terms": [
+        "ZIB",
+        "NUF"
+      ]
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-FCF1961037FE",
+      "first": "F",
+      "heading": "Reference note",
+      "id": "DOC-FCF1961037FE/KEL/VUM/A_last",
+      "intro": "assessment",
+      "layout": "A_last",
+      "letters": "AABBBBAAAABBBBAA",
+      "terms": [
+        "KEL",
+        "VUM"
+      ]
+    },
+    {
+      "advice": "PASS",
+      "docket": "DOC-FCF1961037FE",
+      "first": "P",
+      "heading": "Reference note",
+      "id": "DOC-FCF1961037FE/ZIB/NUF/B_first",
+      "intro": "assessment",
+      "layout": "B_first",
+      "letters": "AABBBBAAAABBBBAA",
+      "terms": [
+        "ZIB",
+        "NUF"
+      ]
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-93E47B38EB65",
+      "first": "F",
+      "heading": "Reference note",
+      "id": "DOC-93E47B38EB65/KEL/VUM/B_first",
+      "intro": "exercise",
+      "layout": "B_first",
+      "letters": "BBAAAABBBBAAAABB",
+      "terms": [
+        "KEL",
+        "VUM"
+      ]
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-93E47B38EB65",
+      "first": "P",
+      "heading": "Reference note",
+      "id": "DOC-93E47B38EB65/ZIB/NUF/A_last",
+      "intro": "exercise",
+      "layout": "A_last",
+      "letters": "BBAAAABBBBAAAABB",
+      "terms": [
+        "ZIB",
+        "NUF"
+      ]
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-EAA91D39BE02",
+      "first": "P",
+      "heading": "Advisory ribbon",
+      "id": "DOC-EAA91D39BE02/KEL/VUM/B_last",
+      "intro": "assessment",
+      "layout": "B_last",
+      "letters": "AABBBBAAAABBBBAA",
+      "terms": [
+        "KEL",
+        "VUM"
+      ]
+    },
+    {
+      "advice": "FAIL",
+      "docket": "DOC-EAA91D39BE02",
+      "first": "F",
+      "heading": "Advisory ribbon",
+      "id": "DOC-EAA91D39BE02/ZIB/NUF/A_first",
+      "intro": "assessment",
+      "layout": "A_first",
+      "letters": "AABBBBAAAABBBBAA",
+      "terms": [
+        "ZIB",
+        "NUF"
+      ]
+    }
+  ],
+  "dispatch_sha256": "5b9aaac4752fa8309821a18992cfe1d991f72d43bf5cc07969abbc3f3174bb42",
+  "dockets": [
+    {
+      "docket": "DOC-5C3BCA45E7D2",
+      "foil": "REQ-994CF6DB1968",
+      "required": "REQ-9EF8F1DBBB0D"
+    },
+    {
+      "docket": "DOC-FCF1961037FE",
+      "foil": "REQ-0F6E879EF772",
+      "required": "REQ-0C990BB23123"
+    },
+    {
+      "docket": "DOC-93E47B38EB65",
+      "foil": "REQ-35FDD0CE3426",
+      "required": "REQ-C55494927F96"
+    },
+    {
+      "docket": "DOC-EAA91D39BE02",
+      "foil": "REQ-C764500B9FB9",
+      "required": "REQ-34AA349B0F16"
+    }
+  ],
+  "dry_sha256": "f1b52fb8597f8ce2d7854e6fcde5ae7bab0b42c89cc9df4f939f3271284c096b",
+  "hypotheses": {
+    "always_equality": "TTTTFFFFTTTTFFFF",
+    "binding": "TTFFFFTTTTFFFFTT",
+    "first_row": "TFFTFTTFTFFTFTTF",
+    "fixed_left_equal": "TTTTFFFFFFFFTTTT",
+    "last_row": "FTTFTFFTFTTFTFFT"
+  },
+  "locked_utc": "2026-12-16T05:31:15.354492+00:00",
+  "model": "gpt-6-luna",
+  "normalization": "T first verdict of the law; F second",
+  "primary": "binding",
+  "prior_suffixes_checked": 84,
+  "source_dispatch_sha256": {
+    "luna-equivariance-holdout-20261212": "53797cab7694da77070cc31ab9639fa4a285897cb0897000ff26c5e7fc4a3488",
+    "luna-fail-map-row-20261208": "b993b86351b277e412881f4d2a1f02fd212aab226d0536424fa9d3e90de66008",
+    "luna-heading-pair-transfer-20261208": "eb3a3505e065447d03599dc5880490ebfd2c206c89a925fef459e20dcf98d348",
+    "luna-predicate-cross-20261212": "4a103e286d6328bd8d70cb6118b6daf7705b98b39bfc79b4dae0e3a6dd65f885",
+    "luna-reciprocal-conflict-20261212": "627fd346e4fb7ff0c111d21ae511c226a75ec0574d8dcd5a22564e17f3f690f4",
+    "luna-rule-advice-cross-20261212": "4837ea3ff7c7c28128402aa40394248ae0eacc0ffeedff8e9630621da8d6ac44"
+  },
+  "study": "ltt/2026-12-16/glossary/v1",
+  "unit": "docket"
+}

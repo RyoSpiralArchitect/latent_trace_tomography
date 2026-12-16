@@ -13,7 +13,8 @@
 | 11月3–4日：APIの挙動、公開重みへの介入、次に比較する範囲 | [Research checkpoint](../reports/advisory_interventions_20261104/README.md) | [実験記録と次の小設計](../reports/advisory_interventions_20261104/README.ja.md) |
 | tomographyと呼ぶために何が不足しているか | [Readiness and stop rules](tomography_readiness.md) | [判定条件](tomography_readiness.ja.md) |
 | 弱観測・衝突例・Lunaへの事前予測 | [Checkpoint](../reports/weak_projection_checkpoint_20261102/README.md) | [実験記録](../reports/weak_projection_checkpoint_20261102/README.ja.md) |
-| 概要・セットアップ・主張の範囲 | [README](../README.md) | [README](../README.ja.md) |
+| 概要と最初の目標 | [README](../README.md) | [README](../README.ja.md) |
+| セットアップ・合成試験・主張の範囲 | [Technical guide](technical_guide.md) | [技術ガイド](technical_guide.ja.md) |
 | 10月31日のGPT-6 Luna結果とreplay | [Report](../reports/gpt6luna_answer_mapping_20261031/README.md) | [レポート](../reports/gpt6luna_answer_mapping_20261031/README.ja.md) |
 | 凍結したoutput-contract設計（実行許可ではありません） | [Design](../successors/oss_reliance_regime_v0/output_contract_probe_v1/README.md) | [小設計](../successors/oss_reliance_regime_v0/output_contract_probe_v1/README.ja.md) |
 | 保存済み回答を採点する・モデルなしで動作を確かめる | [Guide](../successors/oss_reliance_regime_v0/output_contract_scoring_v1/README.md) | [採点と模擬実行](../successors/oss_reliance_regime_v0/output_contract_scoring_v1/README.ja.md) |
@@ -27,8 +28,7 @@
 
 ## 詳細な研究資料
 
-以下の既存仕様書は英語の原本を維持しています。主要な設計判断は英日のルートREADMEで説明していますが、
-READMEは仕様書の代わりではありません。
+以下の仕様書は英語の原本を維持しています。日英の[技術ガイド](technical_guide.ja.md)では主な設計判断を説明していますが、仕様書の代わりではありません。
 
 - [Research contract](research_contract.md)：estimand、証拠の段階、独立単位を定義しています。
 - [Architecture](architecture.md)：観測、較正、評価の境界を説明しています。

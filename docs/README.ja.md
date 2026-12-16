@@ -2,11 +2,9 @@
 
 [English](README.md) | 日本語
 
-まず[プロジェクトのREADME](../README.ja.md)、次に
-[弱観測の実験記録](../reports/weak_projection_checkpoint_20261102/README.ja.md)をお読みください。
-未観測の回答を予測することと、内部の介入値を推定することを分けて報告しています。以前の棄権も事後診断とは別に残しています。
+初めての方は[プロジェクトの概要](../README.ja.md)から、結果を先に知りたい方は[暫定総括](../reports/README.ja.md)からお読みください。回答の予測、内部への介入、根拠が足りず予測を見送った例を分けて紹介しています。
 
-出力の整合性を調べる本線は[Lunaの5試験](../reports/luna_consistency_20261212/README.ja.md)と[次の検証条件](../reports/luna_consistency_20261212/next.ja.md)をご覧ください。[先行する公開重みの実験](../reports/heading_transfer_20261208/README.ja.md)と[12月2日のロードマップ](research_roadmap_20261202.ja.md)には、当時の判断・停止条件を残しています。
+12月の記録は[公開重みでの試験](../reports/heading_transfer_20261208/README.ja.md)、[Lunaの最初の5試験](../reports/luna_consistency_20261212/README.ja.md)、[続く2試験](../reports/luna_holdout_20261216/README.ja.md)の順に読めます。[12月2日のロードマップ](research_roadmap_20261202.ja.md)には当時の判断・停止条件を残しています。
 
 ## 目的別の入口
 

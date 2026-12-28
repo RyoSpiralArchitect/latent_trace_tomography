@@ -1,0 +1,52 @@
+\pagehead{07\quad RELATED WORK}{What can we learn from equivalent questions?}
+
+\hd{When is a change in wording a fair test?}
+Behavioral tests can reveal failures that a single accuracy figure
+hides~\cite{checklist}. Even changes to prompt formatting can alter
+accuracy~\cite{sclar}. But scoring can also introduce apparent
+sensitivity: a rigid matcher may reject an alternative way of saying
+the right thing~\cite{hua}. Our task requires one of two markers.
+We compare the parsed markers, not the strings around them. All
+responses parsed (Appendix~B).
+
+Negating an instruction can change what answer it calls for~\cite{jang}.
+Our primary comparison instead preserves the answer. SemAntoNeg tests
+whether models recognize paraphrases involving a negated antonym~\cite{semanto}.
+Takayama et al.\ study how substitutions, including antonyms, affect
+answers to yes/no questions~\cite{takayama}. Here the two predicates
+are complements by construction: two strings either match or differ.
+The negation appears in a rule, while the definition it applies to
+appears in a separate glossary. Changing both preserves the branch
+and the order of the verdicts.
+
+\hd{From disagreement to a prediction}
+One can measure sensitivity to rephrasing without knowing which answer
+is correct~\cite{errica}. LGMT tests relations between responses derived
+from logical equivalences~\cite{lgmt}. CRTBench compares accuracy and
+consistency within families of reformulations~\cite{crt}. Similar
+aggregate accuracy can mask changes on individual questions~\cite{faghih},
+and stable answers can be systematically wrong~\cite{krenc}.
+
+Consider the 25 disagreements in Figure~1. That count alone would
+be compatible with either wording making more errors. An independent
+answer key lets us distinguish the 22 from the three. Using development
+cases, we predicted the direction and a minimum difference on new
+filings. We also asked whether the development frequencies predicted
+error risk better than simpler alternatives. These are different tests:
+getting the direction right need not make a probability forecast accurate.
+
+\hd{Agreement as a reason to accept}
+Consistency across repeated samples can inform confidence
+estimates~\cite{lyu,xiao}. PCS uses label frequencies across transformed
+inputs~\cite{pcs}. Our filter uses particular pairs of transformations
+and can only keep or defer the first response. Selective prediction
+distinguishes coverage from error among accepted cases~\cite{selective}.
+
+Kim et al.\ examine correlated errors across language models~\cite{kim}.
+We hold the endpoint fixed and compare two wordings. The distinction
+between a \emph{shared error} and \emph{choosing the same wrong answer
+given that both are wrong} matters. Here the latter is automatic
+whenever both are wrong, because there is only one wrong marker.
+It is the frequency of shared errors that varies across pairs.
+That is why Table~5 reports double faults~\cite{gr,kw} alongside
+the number of answers each check would retain.

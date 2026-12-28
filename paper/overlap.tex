@@ -1,0 +1,61 @@
+\pagehead{06\quad RETROSPECTIVE ANALYSIS}{Which errors can an agreement check miss?}
+On a binary task with a fixed key, two wrong responses must agree.
+For two forms $f,g$, the count of wrong agreements is
+$\sum_i Y_{if}Y_{ig}$. Dividing by the number of filings gives the
+\emph{double-fault} measure from classifier ensembles~\cite{gr,kw}.
+
+\capline{Table 5}{Ask a fixed pair and accept only on agreement.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Forms & Relation & Development & Transfer & Used by filter\\
+\midrule
+\Dpos, \Ipos & D & 51 / 0 / 13 & 49 / 0 / 15 & Yes\\
+\Dneg, \Ineg & D & 44 / 0 / 20 & 40 / 0 / 24 & Yes\\
+\Dpos, \Ineg & S, inequality & 60 / 0 / 4 & 52 / 0 / 12 & Yes\\
+\midrule
+\Dneg, \Ipos & S, equality & 38 / 3 / 23 & 38 / 1 / 25 & No\\
+\Dpos, \Dneg & L & 44 / 4 / 16 & 37 / 7 / 20 & No\\
+\Ipos, \Ineg & L & 55 / 0 / 9 & 59 / 0 / 5 & No\\
+\bottomrule
+\end{tabular*}
+\note{Entries are correct accepts / wrong accepts / deferrals.
+Development pairs use two responses within the same round (32 items
+twice), not the cross-round starts used to design the filter. Transfer
+pairs use the four nonrepeat responses for each of 64 filings.}
+
+\hd{Zero wrong accepts follow from the observed overlap}
+The filter can accept only through one of the first three pairs.
+Conversely, if either member of a jointly wrong D pair is first, D
+accepts an error. If the inequality S pair is jointly wrong and either
+member is first, D either accepts that error or passes it to S, which
+accepts it. Thus zero wrong accepts for \emph{every} choice of first
+forms is equivalent to zero joint errors on those three pairs.
+All three counts are zero here. This property of the recorded responses
+gives no guarantee for a new draw.
+
+Coverage is different. Keeping four starts of each form per template,
+the number accepted ranges from 35 to 57 across all reassignments
+(Appendix~C). In the actual assignment, all five correct answers still
+deferred used \emph{identical} on equal codes. The filter's restriction
+on S matters: consulting S on all 20 D disagreements would have
+accepted one more right answer and one wrong answer (49 / 1 / 14,
+148 calls). The extra error is the one shared by the equality pair.
+
+Two other comparisons illustrate the trade-off. Deferring all 16
+\Dneg{} starts would match the filter's review volume at just 64 calls,
+but would accept five errors. Requiring unanimity across all four forms
+and the repeat would accept 32 correct answers and no errors at 320
+calls without early stopping.
+
+\hd{Choosing the wording first is a different intervention}
+The most accurate single form in development, \Ineg{}, was correct on
+63/64 new filings. Among pairs with no shared development errors,
+\Dpos{} and \Ineg{} had the highest development coverage. They would
+have accepted 52 correct answers on transfer in 128 calls, compared
+with the filter's 48 in 137. Neither selection rule was fixed in advance.
+
+Choosing the best zero-error pair \emph{on transfer} instead gives
+\Ipos{} and \Ineg{} (59 correct accepts). Compared with asking \Ineg{}
+alone, the extra query on every filing would have caught its only error
+but deferred four correct answers. These are comparisons made in hindsight,
+not a new validation set.

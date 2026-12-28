@@ -1,0 +1,27 @@
+\begingroup
+\small\sffamily
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.02}
+\definecolor{inklight}{HTML}{C8D6DE}
+\newcommand{\chip}[1]{\textcolor{#1}{\rule{9pt}{6.6pt}}\hspace{1.6pt}}
+\newcount\tiles
+\newcommand{\chips}[2]{\tiles=#1\relax
+  \loop\ifnum\tiles>0\chip{#2}\advance\tiles by -1\repeat}
+\newcommand{\stripe}[5]{#1 & \chips{#2}{rust}\chips{#3}{ocean}\chips{#4}{ink}\chips{#5}{inklight}%
+ & #2 & #3 & #4 & #5\\}
+\capline{Figure 1}{Which wording was wrong on the same filing?}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Template & 16 filings per row & \chip{rust}\Dneg{} only & \chip{ocean}\Ipos{} only &
+\chip{ink}Both & \chip{inklight}Neither\\
+\midrule
+\stripe{0}{8}{0}{1}{7}
+\stripe{1}{8}{1}{0}{7}
+\stripe{2}{3}{1}{0}{12}
+\stripe{3}{3}{1}{0}{12}
+\midrule
+Total & 64 paired comparisons & \textbf{22} & \textbf{3} & 1 & 38\\
+\bottomrule
+\end{tabular*}
+\note{One block represents one filing. Blocks are grouped by outcome, not by order of presentation.}
+\endgroup

@@ -1,0 +1,46 @@
+{
+  "dev_initial": {
+    "ended_utc": "2026-12-26T19:14:21.165251+00:00",
+    "first_start_utc": "2026-12-26T19:12:50.588336+00:00",
+    "generation_starts": 60,
+    "lock_sha256": "810f77c03ab9754ead2f518537337702d76feea982748122062a314a89cb46a5",
+    "locked_utc": "2026-12-26T19:12:42.251921+00:00",
+    "receipt_sha256": "db216198ca223199619ec6252ece67fcf45b3455ad5593f494a688d55c844ee4",
+    "responses": 59,
+    "state": "incomplete"
+  },
+  "dev_supplement": {
+    "ended_utc": "2026-12-26T19:32:38.902301+00:00",
+    "first_start_utc": "2026-12-26T19:29:13.024914+00:00",
+    "generation_starts": 197,
+    "lock_sha256": "289dbd20641815a1afc25443ad43e7eeba1d81504f1ee595c22ab31af75f3428",
+    "locked_utc": "2026-12-26T19:29:07.232095+00:00",
+    "receipt_sha256": "d3bbad311b20a32fc102e2f72966500caf6ba4c622c7891cbfacfbab4f2677ba",
+    "responses": 197,
+    "state": "closed"
+  },
+  "test_initial": {
+    "ended_utc": "2026-12-26T20:00:46.676643+00:00",
+    "first_start_utc": "2026-12-26T19:54:56.474164+00:00",
+    "generation_starts": 320,
+    "lock_sha256": "350d9c8e2e9f3e074545072b6f8247affae48704f28194efbf1513579b0dfe69",
+    "locked_utc": "2026-12-26T19:54:48.082934+00:00",
+    "receipt_sha256": "8d64972adeed70e1f257f3f90192f2dc03eaade5eec2c1dbdea698a5a021dad6",
+    "responses": 319,
+    "state": "incomplete"
+  },
+  "test_supplement": {
+    "ended_utc": "2026-12-26T20:02:08.093335+00:00",
+    "first_start_utc": "2026-12-26T20:02:02.449917+00:00",
+    "generation_starts": 1,
+    "lock_sha256": "d28566667ad3de9bf87151e664774ce5e4bc8e1d95d5562a37a8b73bac12b2fa",
+    "locked_utc": "2026-12-26T20:01:57.693007+00:00",
+    "receipt_sha256": "808575721d8f9741bc85734d358376831d17ff3d1b2f9f60ecaf841866231264",
+    "responses": 1,
+    "state": "closed"
+  },
+  "transfer_lock_input": {
+    "development_join_sha256": "db5b71638c3adb44e09573c626f3949b074fd65a3e952f931fa9897de4f069ef",
+    "development_summary_sha256": "0c2f78e8159f7ce6c0ea3223091cb9dda1d34293b1c22a9b130761ea3444c353"
+  }
+}

@@ -1,0 +1,59 @@
+\pagehead{C\quad DIAGNOSTICS}{How much depends on the template?}
+These are retrospective checks on the same observations. We report
+variation across the four fixed templates, not a population test.
+Filings share wording and design factors; repeated and matched prompts
+are not independent samples of language use \cite{rauba}.
+
+\capline{Table 7}{Transfer by template. Each row represents 16 filings.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+Template & \Dneg & \Ipos & \Dpos & \Ineg & Gap & Gain & Accepted & Range\\
+\midrule
+0 & 9 & 1 & 4 & 0 & $+8$ & $+0.01144$ & 10 & 7--14\\
+1 & 8 & 1 & 6 & 0 & $+7$ & $-0.00027$ & 9 & 6--11\\
+2 & 3 & 1 & 1 & 0 & $+2$ & $-0.00027$ & 16 & 11--16\\
+3 & 3 & 1 & 0 & 1 & $+2$ & $+0.00143$ & 13 & 11--16\\
+\bottomrule
+\end{tabular*}
+\note{The four form columns count errors. Gap is \Dneg{} minus \Ipos{}.
+Gain is Brier loss for definition alone minus loss for four rates.
+Accepted counts the filter's actual replay. Range varies the assignment
+of first forms, not the responses.}
+
+The four gains, in units of $1/65536$, are $750,-18,-18,94$. Template~0
+contributes $750/808$ of their sum. Omitting one template at a time
+leaves the gain positive, but as small as 0.00030 without template~0.
+The primary gap stays positive under every omission ($11$ to $17$
+net errors on 48 pairs).
+
+By code equality, the primary excess was
+$11/32$ for matches and $8/32$ for mismatches. For \Dpos{} versus
+\Ineg{} it was $10/32$ and $0/32$, respectively. Both sets of names
+showed a positive primary gap ($8/32$ and $11/32$); WIM alone showed
+$-1/8$. These overlapping subsets are not replications.
+
+\hd{C.1\quad Decomposing prediction loss}
+Let $u=+1$ for \emph{distinct}, $w=+1$ for \emph{does not hold}, and
+$-1$ otherwise for each. Then $uw=+1$ means equality. For
+$z\in\{u,w,uw\}$ write $a_z=\operatorname{mean}_{\rm dev}(Yz)$ and
+$b_z=\operatorname{mean}_{\rm test}(Yz)$. The four rates are
+$p=\mu+\sum_z a_z z$, where $\mu=33/256$. Balance makes these contrasts
+orthogonal on both panels, so
+\[
+  \BScore(\mu)-\BScore(p)=
+  \sum_{z\in\{u,w,uw\}} (2a_z b_z-a_z^2).
+\]
+In this order $256a=(15,7,25)$ and $256b=(29,9,15)$.
+The condition contrast was largest in development, the definition
+contrast in transfer. The three gains are $(645,77,125)/65536$.
+Definition alone retains $645/847$ of the gain. Adding polarity without
+the interaction retains $722/847$. These are contributions to loss, not
+causal effects of words.
+
+\hd{C.2\quad Reassigning the first wording}
+For each template we successively assign one of the four observed
+responses to each filing as its first answer. For each vector of form
+counts we keep the smallest and largest accepted totals so far.
+Future choices depend only on the remaining counts. At $(4,4,4,4)$
+this gives exact extrema, which add across templates. This exercise
+ignores order effects and makes no prediction about collecting new answers.

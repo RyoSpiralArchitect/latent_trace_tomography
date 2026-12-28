@@ -1,0 +1,60 @@
+\pagehead{05\quad SELECTIVE PREDICTION}{When to accept the first answer}
+The filter compares markers without reading the codes or the answer key.
+It uses only the first wording's definition and polarity and the model's
+responses. It never replaces an answer.
+
+\textbf{The fixed rule.} Accept the first answer if D agrees. If D
+disagrees, defer unless the first condition tests inequality (\Dpos{}
+or \Ineg{}). Only in those two forms, consult S and accept if S agrees
+with the first answer. Otherwise defer.
+
+\textbf{How we chose it.} In development, D accepted 47 of 64 first
+answers, all correct. Of the 17 it deferred, ten were also correct.
+Eight of those ten tested inequality and agreed with S. This pattern
+motivated the filter; we did not predict zero errors. On transfer, D
+deferred nine correct answers and all 11 errors. Six correct answers
+and three errors qualified for S. It confirmed four of the six correct
+answers and none of the errors.
+
+\capline{Table 4}{Replay of the prespecified checks on 64 assigned first answers.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Policy & Right & Wrong & Deferred & Coverage & Calls\\
+\midrule
+First answer & 53 & 11 & 0 & 100.0\% & 64\\
+Repeat R & 52 & 10 & 2 & 96.9\% & 128\\
+Law L & 45 & 3 & 16 & 75.0\% & 128\\
+Same branch S & 46 & 1 & 17 & 73.4\% & 128\\
+Definition D & 44 & 0 & 20 & 68.8\% & 128\\
+\midrule
+D, release eligible directly & 50 & 3 & 11 & 82.8\% & 128\\
+D, confirm eligible with R & 50 & 3 & 11 & 82.8\% & 137\\
+D, confirm eligible with L & 50 & 1 & 13 & 79.7\% & 137\\
+\textbf{D, confirm eligible with S} & \textbf{48} & \textbf{0} & \textbf{16} & \textbf{75.0\%} & \textbf{137}\\
+\bottomrule
+\end{tabular*}
+\note{Right and wrong count accepted answers. Coverage is their sum
+divided by 64. Each single probe accepts on agreement only. The last
+four policies use the same nine eligible disagreements. Calls count
+only queries a policy would use, not all 320 observed responses.}
+
+Exact repetition confirmed ten errors and 52 correct answers. The
+other two repeats changed in opposite directions. At 137 calls,
+checking with S instead of R excluded three more wrong
+answers and two more correct ones. Checking with L recovered all six
+eligible correct answers but also admitted one error. Compared with
+R alone, the filter reduced wrong accepts from 10/64 to 0/64; among
+accepted answers the corresponding fractions were 10/62 and 0/48.
+
+\hd{Why the filter failed two of five criteria}
+It recovered at least four correct D deferrals, added no wrong accepts
+over D and admitted fewer errors than R. It missed both the required
+half of correct deferrals ($\lceil9/2\rceil=5$) and the minimum of 55
+accepts. The first shortfall concerns the filter. The second concerns
+what any filter could achieve on these first answers.
+
+With $C$ correct first answers, simple counting gives
+$\#\mathrm{accepted}\le C+\#\mathrm{wrong\ accepted}$. Because D accepted
+no errors, matching it capped the attainable count at $C=53$. Even a
+perfect filter would have missed 55. The absolute target was fixed
+before $C$ was known; we retain it and report the failure.

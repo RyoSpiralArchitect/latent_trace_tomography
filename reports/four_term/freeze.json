@@ -1,0 +1,31 @@
+{
+  "study": "four-term-v1",
+  "model_target": "gpt-6-luna",
+  "settings": {
+    "temperature": 0,
+    "max_output_tokens": 32,
+    "reasoning": {
+      "effort": "none"
+    },
+    "store": false,
+    "service_tier": "default"
+  },
+  "screen": [
+    "d0-000100",
+    "d1-100010",
+    "d2-000000",
+    "d3-100011"
+  ],
+  "forecast_sha256": "77c9d4d0b7ad717ef3b46b93f4cd2eb8d9540a1cbec74c6c6181c99cb4a360f2",
+  "dispatch_sha256": {
+    "screen": "ae9c8d5c4edd7319c14249cfddbab403dd6dbdd59f13eecd2c0e7c99111ae1c4",
+    "challenge": "4b75b356187dcef30862ea6ae6402d84462890231a64ab114ea942098efd8cf8"
+  },
+  "sources_sha256": {
+    "design.py": "cc9cedf9cad79935eff5da396d088ec410d6cdf1a7029abd14ad96990b051185",
+    "screen.py": "82e81d8a3f60a8dbca07d6dd75dfaa9e45d62b394a06817b1d2732136a88b2de",
+    "audit.py": "d550a777a0e5b9dedb67b00c25b357ef5aa689265bd3958196919a3b2e92fcb7",
+    "panel.py": "bd722e5cf9175914fb22233aaa3c0b6264a8f32612c68c0540d593e3e3ddccb7",
+    "protocol.md": "477b3ab3a2b3aa5208949ed6a0ca57b8c00f94384337a2417d5fd153166c34cc"
+  }
+}

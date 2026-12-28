@@ -1,0 +1,59 @@
+\pagehead{04\quad RESULTS}{Which wording elicited more errors?}
+\capline{Table 2}{Errors per 64 responses. Each row defines one forecast.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Form & Condition & Development & Transfer & Transfer error rate \\
+\midrule
+\Dneg & Equality & 20 & 23 & 35.9\%\\
+\Ipos & Equality & 9 & 4 & 6.3\%\\
+\Dpos & Inequality & 4 & 11 & 17.2\%\\
+\Ineg & Inequality & 0 & 1 & 1.6\%\\
+\bottomrule
+\end{tabular*}
+\note{Development: 32 items twice. Transfer: 64 new filings once per
+form. The development error count divided by 64 gives the forecast
+for that form on every new filing.}
+
+\hd{The direction replicated; the size of the gap changed}
+On 22 filings only \Dneg{} was wrong. On three only \Ipos{} was wrong.
+Both were wrong once and both were right 38 times. The excess rose from
+$11/64$ in development to $19/64$ in transfer (29.7 percentage points).
+The four template gaps were $8,7,2,2$, so both parts of the primary
+criterion were met. Appendix~C shows the variation across templates.
+
+The other matched pair had 11 errors unique to \Dpos{}, one unique to
+\Ineg{} and 52 cases with neither wrong. Thus the more error-prone form
+used \emph{does not hold} in the equality pair but \emph{holds} in the
+inequality pair. In both pairs it used \emph{distinct}. These comparisons
+do not isolate either definition or polarity.
+
+\hd{Predicting risk without changing the predicted answer}
+We predicted the rule's answer throughout; it matched 217 of 256 responses.
+Separately, we scored the predicted probability $p_{if}$ of a wrong
+response using the binary Brier score~\cite{brier},
+$\BScore(p)=\sum_{i,f}(Y_{if}-p_{if})^2/256$.
+We required a strictly lower score than each of four fixed baselines.
+
+\capline{Table 3}{Brier scores on the same 256 transfer outcomes. Lower is better.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llr@{}}
+\toprule
+Predictor & Development frequencies or recipe & Score\\
+\midrule
+Four forms & Table 2, one rate per wording & \textbf{0.11676}\\
+Condition & Equality 29/128, inequality 4/128 & 0.12778\\
+Polarity & Negative 20/128, positive 13/128 & 0.12851\\
+Correct branch & Else 25/128, if 8/128 & 0.12943\\
+Constant & 33/256 & 0.12968\\
+\midrule
+Definition only$^\ast$ & Distinct 24/128, identical 9/128 & 0.11984\\
+Additive$^\ast$ & Definition and polarity, no interaction & 0.11867\\
+\bottomrule
+\end{tabular*}
+\note{$^\ast$Added after scoring. All rates use development outcomes only.
+Only the branch baseline requires solving which branch applies.}
+
+The four rates beat all four fixed baselines. But we had omitted a
+strong comparator: definition alone captured 76.2\% of the gain over
+the constant, leaving just 0.00308. The lower average loss does not
+show calibration. The rate for \Dpos{} rose from 4/64 to 11/64;
+the zero forecast for \Ineg{} incurred the maximum loss of 1 on one filing.

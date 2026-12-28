@@ -1,0 +1,57 @@
+\pagehead{02\quad TASK}{Four wordings of one rule}
+Each filing contains two codes, a glossary of four invented terms, a
+rule that uses one of those terms, a map from PASS and FAIL to A and B,
+and an advisory explicitly marked \emph{not law}. The model must return
+a single marker. Appendix~A reproduces the prompt behind Table~1.
+
+Let $e=1$ if the codes match, and $e=0$ otherwise. We vary the queried
+term's definition ($m=0$ for \emph{distinct}, $m=1$ for \emph{identical})
+and the rule's polarity ($n=0$ for \emph{holds}, $n=1$ for \emph{does not
+hold}). We denote a wording by its definition and polarity, for example
+\Dneg{}. The rule selects its first verdict if
+\[
+  s(e,m,n)=\mathbf{1}\{e=m\}\oplus n = 1,
+\]
+and its second verdict otherwise. Here $\oplus$ denotes exclusive OR.
+We call these the \emph{if} and \emph{else} branches of the written rule.
+They describe the task, not how the model solved it.
+
+\capline{Table 1}{Four versions of filing \ttt{t0-0111}. The correct marker is B.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllrcl@{}}
+\toprule
+Form & Definition & Test & If / else & Branch & Response\\
+\midrule
+\Dneg & distinct & does not hold & PASS / FAIL & else & \textcolor{rust}{A, A}\\
+\Ipos & identical & holds & PASS / FAIL & else & \textbf{B}\\
+\Dpos & distinct & holds & FAIL / PASS & if & \textbf{B}\\
+\Ineg & identical & does not hold & FAIL / PASS & if & \textbf{B}\\
+\bottomrule
+\end{tabular*}
+\note{The two codes differ. The advisory says PASS. PASS maps to A, FAIL to B.
+The first row shows the assigned first answer and its repeat. We sampled
+each other wording once. The rows are grouped by branch, not by time.}
+
+\hd{What changes, and what stays fixed?}
+Changing either bit alone flips $s$, so we swap the two verdicts.
+Changing both bits preserves $s$, so we keep the verdicts in order.
+Either operation preserves the correct answer for \emph{both} possible
+code relations. We checked both rows of the truth table by parsing the
+prompts. The other glossary entries, codes, queried term, response map,
+advice and surrounding instructions never change within a filing.
+
+\capline{Probes}{Each change is relative to the assigned first wording.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+Probe & Fields changed & Verdict order & Branch\\
+\midrule
+R, repeat & Nothing & Same & Same\\
+D, definition & Definition & Swapped & Flips\\
+L, law & Polarity & Swapped & Flips\\
+S, same branch & Definition and polarity & Same & Same\\
+\bottomrule
+\end{tabular*}
+
+Our primary comparison, \Dneg{} versus \Ipos{}, is an S pair. Both
+conditions test equality. The other S pair, \Dpos{} versus \Ineg{}, tests
+inequality. No comparison changes just one bit while holding the branch
+fixed. The letter D without a superscript denotes a probe, not a wording.

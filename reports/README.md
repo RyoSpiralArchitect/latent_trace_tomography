@@ -1,6 +1,6 @@
 # Interim findings: predicting a decision is not identifying its cause
 
-English | [日本語](README.ja.md) · 16 December 2026 · [Project](../README.md) · [Evidence requirements](../docs/tomography_readiness.md)
+English | [日本語](README.ja.md) · 29 December 2026 · [Project](../README.md) · [Evidence requirements](../docs/tomography_readiness.md)
 
 **A model can get every answer right while our prediction about it fails.**
 On one [SmolLM2 checkpoint](heading_transfer_20261208/README.md), renaming
@@ -90,13 +90,29 @@ This reads saved text only. It does not rerun inference.
 python3 -B -S -m reports.december
 ```
 
+## From a failed screen to a prediction about wording
+
+These are **later** panels, not additions to the seven-panel denominator.
+The first two entries report aggregate observations from local records.
+Their designs and scorers are here, but the paper's replay does not contain
+their responses.
+
+| Test | Result | What changed |
+|---|---|---|
+| [Four-term screen](four_term/README.md) | One of four pairs disagreed. **0/252 forecasts issued**; accuracy undefined. | The supplement filled missing slots, not the forecast. A proposed concentration of errors did not recur: 0/6 vs 14/194 on previously unsent first presentations. |
+| [Row order](row_order/README.md) | With the same filing and the two response-map rows exchanged, else errors were 13/64 at the top vs 10/64 at the bottom. | +3 fell short of the required +8. All 23 errors still occurred on else. |
+| [Branch crossover](branch_crossover/protocol.md) | The four wordings had 4, 20, 9 and 0 errors per 64 replies on 32 filings asked twice. | We chose the D− vs I+ contrast **after** this panel, then fixed its prediction before the next panel. |
+| [Equivalent wordings](equivalent_guard/README.md) | On 64 new filings D− had 23 errors, I+ had 4. Both used the same verdict order and correct branch. | The directional forecast passed. The filter accepted 48/64 with no observed errors, missing its target of 55. |
+
+[Same Rule, Different Errors](../paper/README.md) includes only the last two
+panels. The [later masking analysis](matched_faults/README.md) reuses the same
+data. It is not a third prospective experiment.
+
 ## What would change the conclusion?
 
-1. **Break the tie.** In a proposed four-term glossary, keep the first and last
-   definitions fixed and exchange only the middle two. Ask about a middle term.
-   Separately cross the introductory word with the letter map. A definition-based
-   forecast should change with the relevant definition; an edge-only rule cannot
-   track that change. These are proposals, not observations.
+1. **Predict individual replies.** Can a response to an equivalent prompt beat
+   both the correct-answer baseline and a matched prompt whose code values
+   differ? Commit predictions before sending the target. A tie is not a gain.
 2. **Test transfer on open weights first.** Qualify the intervention reference
    with controls. Hold out a whole group of models sharing learned weights.
    From non-conflicting text alone, estimate its reference profile or abstain.

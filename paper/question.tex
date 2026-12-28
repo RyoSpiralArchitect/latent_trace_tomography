@@ -1,0 +1,32 @@
+{\fontsize{28}{32}\selectfont\sffamily\bfseries Same Rule, Different Errors\par}
+{\Large\sffamily\color{ocean}Predicting model errors across equivalent wordings\\
+of a binary decision rule\par}
+\vspace{2pt}
+{\sffamily\bfseries Ryo Higa}\quad {\small\sffamily SpiralReality\enspace/\enspace Enginee Inc.\par}
+\noindent\textcolor{ocean}{\rule{\linewidth}{0.8pt}}
+\hd{Abstract}
+\input{abstract}
+
+\hd{1\quad A repeatable mistake}
+Consider an application for a permit. The candidate code differs from the
+required code. A glossary defines \textsc{tup} to mean that the codes
+are distinct. The rule says PASS exactly when \textsc{tup} does
+\emph{not} hold. The correct verdict is FAIL.
+
+Both responses to this prompt selected PASS. A second version defined
+\textsc{tup} to mean that the codes were identical and asked whether
+\textsc{tup} held. The response to that version selected FAIL. Both rules grant
+a permit precisely when the codes match. We chose this example after
+scoring; Table~1 shows the other wordings of the same rule.
+
+\hd{Two questions for an auditor}
+\textbf{Before a response arrives,} does the wording help predict the
+risk of error? We fixed the predicted direction and error rates before
+testing new applications, which we call \emph{filings}.
+
+\textbf{After a response arrives,} can agreement with another wording
+help decide whether to accept it? Here the auditor cannot consult the
+answer key or replace the first answer. A filter can reject every
+observed error and still leave too many filings for review.
+
+\input{paired}

@@ -1,0 +1,830 @@
+{
+  "dev": {
+    "contest_by_template": [
+      {
+        "predict_I-": {
+          "D+_wins": 3,
+          "I+_wins": 2,
+          "both_hit": 11,
+          "both_miss": 0
+        }
+      },
+      {
+        "predict_I-": {
+          "D+_wins": 0,
+          "I+_wins": 2,
+          "both_hit": 14,
+          "both_miss": 0
+        }
+      },
+      {
+        "predict_I-": {
+          "D+_wins": 2,
+          "I+_wins": 0,
+          "both_hit": 14,
+          "both_miss": 0
+        }
+      },
+      {
+        "predict_I-": {
+          "D+_wins": 4,
+          "I+_wins": 0,
+          "both_hit": 12,
+          "both_miss": 0
+        }
+      }
+    ],
+    "dneg_by_template": [
+      {
+        "copy_dpos": 8,
+        "copy_ipos": 5,
+        "excess_hits_over_key": 2,
+        "key": 6,
+        "losses": 0,
+        "n": 16,
+        "wins": 2
+      },
+      {
+        "copy_dpos": 12,
+        "copy_ipos": 10,
+        "excess_hits_over_key": 2,
+        "key": 10,
+        "losses": 0,
+        "n": 16,
+        "wins": 2
+      },
+      {
+        "copy_dpos": 12,
+        "copy_ipos": 14,
+        "excess_hits_over_key": 0,
+        "key": 12,
+        "losses": 0,
+        "n": 16,
+        "wins": 0
+      },
+      {
+        "copy_dpos": 16,
+        "copy_ipos": 12,
+        "excess_hits_over_key": 0,
+        "key": 16,
+        "losses": 0,
+        "n": 16,
+        "wins": 0
+      }
+    ],
+    "expected_dpos_dneg_faults_under_shuffle": {
+      "pooled": 1.25,
+      "template": 2.0,
+      "template_and_equality": 3.0
+    },
+    "filings": 32,
+    "keyed": {
+      "joint_faults": {
+        "both": 3,
+        "definition": 0,
+        "law": 4
+      },
+      "shared_offset": 0
+    },
+    "keyed_marginal_shuffle_expectation": {
+      "pooled": 0.6875,
+      "within_template": 1.625
+    },
+    "law_minus_definition_by_template": [
+      2,
+      2,
+      0,
+      0
+    ],
+    "observed": {
+      "disagreements": {
+        "both": 27,
+        "definition": 33,
+        "law": 25
+      },
+      "joint_fault_difference": {
+        "definition-both": -3,
+        "law-both": 1,
+        "law-definition": 4
+      },
+      "pair_checks_per_matching": 128,
+      "squares": 64,
+      "three_one": 19,
+      "two_two": {
+        "both": 3,
+        "definition": 0,
+        "law": 4
+      },
+      "unanimous": 38,
+      "unknown_shared_offset_bounds": [
+        0,
+        95
+      ]
+    },
+    "predict_dneg": {
+      "copy_dpos": 48,
+      "copy_ipos": 41,
+      "excess_hits_over_key": 4,
+      "key": 44,
+      "losses": 0,
+      "n": 64,
+      "wins": 4
+    },
+    "probe_contest": {
+      "predict_I-": {
+        "D+_wins": 9,
+        "I+_wins": 4,
+        "both_hit": 51,
+        "both_miss": 0
+      }
+    }
+  },
+  "form_order": [
+    "D+",
+    "D-",
+    "I+",
+    "I-"
+  ],
+  "marker_prediction": {
+    "by_held_form": {
+      "D+": {
+        "majority": {
+          "brier": 0.1875,
+          "hits": 52,
+          "n": 64
+        },
+        "near_far": {
+          "brier": 0.14762963,
+          "hits": 52,
+          "n": 64
+        },
+        "nearest": {
+          "brier": 0.16483012,
+          "hits": 52,
+          "n": 64
+        },
+        "pooled": {
+          "brier": 0.15234586,
+          "hits": 52,
+          "n": 64
+        },
+        "relative_only": {
+          "brier": 0.14548097,
+          "hits": 52,
+          "n": 64
+        },
+        "single_second": {
+          "brier": 0.17993859,
+          "hits": 49,
+          "n": 64
+        },
+        "single_third": {
+          "brier": 0.21786042,
+          "hits": 44,
+          "n": 64
+        },
+        "target": {
+          "brier": 0.15673783,
+          "hits": 52,
+          "n": 64
+        },
+        "target_relative": {
+          "brier": 0.14670836,
+          "hits": 52,
+          "n": 64
+        },
+        "target_split": {
+          "brier": 0.14774653,
+          "hits": 52,
+          "n": 64
+        },
+        "two_nearest": {
+          "brier": 0.16224477,
+          "hits": 52,
+          "n": 64
+        }
+      },
+      "D-": {
+        "majority": {
+          "brier": 0.359375,
+          "hits": 41,
+          "n": 64
+        },
+        "near_far": {
+          "brier": 0.21710128,
+          "hits": 44,
+          "n": 64
+        },
+        "nearest": {
+          "brier": 0.21786042,
+          "hits": 44,
+          "n": 64
+        },
+        "pooled": {
+          "brier": 0.26026737,
+          "hits": 41,
+          "n": 64
+        },
+        "relative_only": {
+          "brier": 0.24840863,
+          "hits": 41,
+          "n": 64
+        },
+        "single_second": {
+          "brier": 0.23760331,
+          "hits": 40,
+          "n": 64
+        },
+        "single_third": {
+          "brier": 0.2387655,
+          "hits": 39,
+          "n": 64
+        },
+        "target": {
+          "brier": 0.23192149,
+          "hits": 41,
+          "n": 64
+        },
+        "target_relative": {
+          "brier": 0.22575908,
+          "hits": 44,
+          "n": 64
+        },
+        "target_split": {
+          "brier": 0.22566381,
+          "hits": 41,
+          "n": 64
+        },
+        "two_nearest": {
+          "brier": 0.22086368,
+          "hits": 44,
+          "n": 64
+        }
+      },
+      "I+": {
+        "majority": {
+          "brier": 0.171875,
+          "hits": 53,
+          "n": 64
+        },
+        "near_far": {
+          "brier": 0.07936482,
+          "hits": 59,
+          "n": 64
+        },
+        "nearest": {
+          "brier": 0.0774076,
+          "hits": 59,
+          "n": 64
+        },
+        "pooled": {
+          "brier": 0.14253482,
+          "hits": 53,
+          "n": 64
+        },
+        "relative_only": {
+          "brier": 0.12106394,
+          "hits": 53,
+          "n": 64
+        },
+        "single_second": {
+          "brier": 0.17993859,
+          "hits": 49,
+          "n": 64
+        },
+        "single_third": {
+          "brier": 0.2387655,
+          "hits": 39,
+          "n": 64
+        },
+        "target": {
+          "brier": 0.14395374,
+          "hits": 53,
+          "n": 64
+        },
+        "target_relative": {
+          "brier": 0.09617458,
+          "hits": 59,
+          "n": 64
+        },
+        "target_split": {
+          "brier": 0.1375766,
+          "hits": 53,
+          "n": 64
+        },
+        "two_nearest": {
+          "brier": 0.07910055,
+          "hits": 59,
+          "n": 64
+        }
+      },
+      "I-": {
+        "majority": {
+          "brier": 0.140625,
+          "hits": 55,
+          "n": 64
+        },
+        "near_far": {
+          "brier": 0.16339506,
+          "hits": 52,
+          "n": 64
+        },
+        "nearest": {
+          "brier": 0.16483012,
+          "hits": 52,
+          "n": 64
+        },
+        "pooled": {
+          "brier": 0.12291272,
+          "hits": 55,
+          "n": 64
+        },
+        "relative_only": {
+          "brier": 0.07693544,
+          "hits": 55,
+          "n": 64
+        },
+        "single_second": {
+          "brier": 0.0774076,
+          "hits": 59,
+          "n": 64
+        },
+        "single_third": {
+          "brier": 0.23760331,
+          "hits": 40,
+          "n": 64
+        },
+        "target": {
+          "brier": 0.12122647,
+          "hits": 55,
+          "n": 64
+        },
+        "target_relative": {
+          "brier": 0.10219835,
+          "hits": 52,
+          "n": 64
+        },
+        "target_split": {
+          "brier": 0.10701252,
+          "hits": 55,
+          "n": 64
+        },
+        "two_nearest": {
+          "brier": 0.09864127,
+          "hits": 52,
+          "n": 64
+        }
+      }
+    },
+    "by_template": {
+      "t0": {
+        "majority": {
+          "brier": 0.3125,
+          "hits": 44,
+          "n": 64
+        },
+        "near_far": {
+          "brier": 0.20932738,
+          "hits": 46,
+          "n": 64
+        },
+        "nearest": {
+          "brier": 0.21032771,
+          "hits": 46,
+          "n": 64
+        },
+        "pooled": {
+          "brier": 0.23083423,
+          "hits": 44,
+          "n": 64
+        },
+        "relative_only": {
+          "brier": 0.20749514,
+          "hits": 44,
+          "n": 64
+        },
+        "single_second": {
+          "brier": 0.20553547,
+          "hits": 44,
+          "n": 64
+        },
+        "single_third": {
+          "brier": 0.29551194,
+          "hits": 30,
+          "n": 64
+        },
+        "target": {
+          "brier": 0.21672693,
+          "hits": 44,
+          "n": 64
+        },
+        "target_relative": {
+          "brier": 0.19524698,
+          "hits": 46,
+          "n": 64
+        },
+        "target_split": {
+          "brier": 0.20812558,
+          "hits": 45,
+          "n": 64
+        },
+        "two_nearest": {
+          "brier": 0.18630251,
+          "hits": 46,
+          "n": 64
+        }
+      },
+      "t1": {
+        "majority": {
+          "brier": 0.390625,
+          "hits": 39,
+          "n": 64
+        },
+        "near_far": {
+          "brier": 0.20742068,
+          "hits": 47,
+          "n": 64
+        },
+        "nearest": {
+          "brier": 0.22547922,
+          "hits": 47,
+          "n": 64
+        },
+        "pooled": {
+          "brier": 0.27988947,
+          "hits": 39,
+          "n": 64
+        },
+        "relative_only": {
+          "brier": 0.1862186,
+          "hits": 39,
+          "n": 64
+        },
+        "single_second": {
+          "brier": 0.2358385,
+          "hits": 41,
+          "n": 64
+        },
+        "single_third": {
+          "brier": 0.26047406,
+          "hits": 34,
+          "n": 64
+        },
+        "target": {
+          "brier": 0.27354511,
+          "hits": 39,
+          "n": 64
+        },
+        "target_relative": {
+          "brier": 0.1691867,
+          "hits": 47,
+          "n": 64
+        },
+        "target_split": {
+          "brier": 0.21729973,
+          "hits": 42,
+          "n": 64
+        },
+        "two_nearest": {
+          "brier": 0.18587906,
+          "hits": 47,
+          "n": 64
+        }
+      },
+      "t2": {
+        "majority": {
+          "brier": 0.078125,
+          "hits": 59,
+          "n": 64
+        },
+        "near_far": {
+          "brier": 0.09743074,
+          "hits": 57,
+          "n": 64
+        },
+        "nearest": {
+          "brier": 0.09290347,
+          "hits": 57,
+          "n": 64
+        },
+        "pooled": {
+          "brier": 0.08366854,
+          "hits": 59,
+          "n": 64
+        },
+        "relative_only": {
+          "brier": 0.09908762,
+          "hits": 59,
+          "n": 64
+        },
+        "single_second": {
+          "brier": 0.11746729,
+          "hits": 56,
+          "n": 64
+        },
+        "single_third": {
+          "brier": 0.18945133,
+          "hits": 49,
+          "n": 64
+        },
+        "target": {
+          "brier": 0.08178375,
+          "hits": 59,
+          "n": 64
+        },
+        "target_relative": {
+          "brier": 0.10320334,
+          "hits": 57,
+          "n": 64
+        },
+        "target_split": {
+          "brier": 0.09628707,
+          "hits": 57,
+          "n": 64
+        },
+        "two_nearest": {
+          "brier": 0.0903315,
+          "hits": 57,
+          "n": 64
+        }
+      },
+      "t3": {
+        "majority": {
+          "brier": 0.078125,
+          "hits": 59,
+          "n": 64
+        },
+        "near_far": {
+          "brier": 0.093312,
+          "hits": 57,
+          "n": 64
+        },
+        "nearest": {
+          "brier": 0.09621786,
+          "hits": 57,
+          "n": 64
+        },
+        "pooled": {
+          "brier": 0.08366854,
+          "hits": 59,
+          "n": 64
+        },
+        "relative_only": {
+          "brier": 0.09908762,
+          "hits": 59,
+          "n": 64
+        },
+        "single_second": {
+          "brier": 0.11604683,
+          "hits": 56,
+          "n": 64
+        },
+        "single_third": {
+          "brier": 0.18755739,
+          "hits": 49,
+          "n": 64
+        },
+        "target": {
+          "brier": 0.08178375,
+          "hits": 59,
+          "n": 64
+        },
+        "target_relative": {
+          "brier": 0.10320334,
+          "hits": 57,
+          "n": 64
+        },
+        "target_split": {
+          "brier": 0.09628707,
+          "hits": 57,
+          "n": 64
+        },
+        "two_nearest": {
+          "brier": 0.09833722,
+          "hits": 57,
+          "n": 64
+        }
+      }
+    },
+    "pooled": {
+      "majority": {
+        "brier": 0.21484375,
+        "hits": 201,
+        "n": 256
+      },
+      "near_far": {
+        "brier": 0.1518727,
+        "hits": 207,
+        "n": 256
+      },
+      "nearest": {
+        "brier": 0.15623206,
+        "hits": 207,
+        "n": 256
+      },
+      "pooled": {
+        "brier": 0.16951519,
+        "hits": 201,
+        "n": 256
+      },
+      "relative_only": {
+        "brier": 0.14797225,
+        "hits": 201,
+        "n": 256
+      },
+      "single_second": {
+        "brier": 0.16872202,
+        "hits": 197,
+        "n": 256
+      },
+      "single_third": {
+        "brier": 0.23324868,
+        "hits": 162,
+        "n": 256
+      },
+      "target": {
+        "brier": 0.16345988,
+        "hits": 201,
+        "n": 256
+      },
+      "target_relative": {
+        "brier": 0.14271009,
+        "hits": 207,
+        "n": 256
+      },
+      "target_split": {
+        "brier": 0.15449987,
+        "hits": 201,
+        "n": 256
+      },
+      "two_nearest": {
+        "brier": 0.14021257,
+        "hits": 207,
+        "n": 256
+      }
+    }
+  },
+  "neighbors": {
+    "D+": [
+      "I-",
+      "I+",
+      "D-"
+    ],
+    "D-": [
+      "D+",
+      "I-",
+      "I+"
+    ],
+    "I+": [
+      "I-",
+      "D+",
+      "D-"
+    ],
+    "I-": [
+      "D+",
+      "I+",
+      "D-"
+    ]
+  },
+  "status": "post_hoc_replay_not_prospective",
+  "transfer": {
+    "contest_by_template": [
+      {
+        "predict_I-": {
+          "D+_wins": 1,
+          "I+_wins": 4,
+          "both_hit": 11,
+          "both_miss": 0
+        }
+      },
+      {
+        "predict_I-": {
+          "D+_wins": 1,
+          "I+_wins": 6,
+          "both_hit": 9,
+          "both_miss": 0
+        }
+      },
+      {
+        "predict_I-": {
+          "D+_wins": 1,
+          "I+_wins": 1,
+          "both_hit": 14,
+          "both_miss": 0
+        }
+      },
+      {
+        "predict_I-": {
+          "D+_wins": 1,
+          "I+_wins": 0,
+          "both_hit": 14,
+          "both_miss": 1
+        }
+      }
+    ],
+    "dneg_by_template": [
+      {
+        "copy_dpos": 7,
+        "copy_ipos": 8,
+        "excess_hits_over_key": 0,
+        "key": 7,
+        "losses": 2,
+        "n": 16,
+        "wins": 2
+      },
+      {
+        "copy_dpos": 12,
+        "copy_ipos": 7,
+        "excess_hits_over_key": 4,
+        "key": 8,
+        "losses": 1,
+        "n": 16,
+        "wins": 5
+      },
+      {
+        "copy_dpos": 12,
+        "copy_ipos": 12,
+        "excess_hits_over_key": -1,
+        "key": 13,
+        "losses": 1,
+        "n": 16,
+        "wins": 0
+      },
+      {
+        "copy_dpos": 13,
+        "copy_ipos": 12,
+        "excess_hits_over_key": 0,
+        "key": 13,
+        "losses": 0,
+        "n": 16,
+        "wins": 0
+      }
+    ],
+    "expected_dpos_dneg_faults_under_shuffle": {
+      "pooled": 3.953125,
+      "template": 5.4375,
+      "template_and_equality": 5.625
+    },
+    "filings": 64,
+    "keyed": {
+      "joint_faults": {
+        "both": 1,
+        "definition": 0,
+        "law": 7
+      },
+      "shared_offset": 0
+    },
+    "keyed_marginal_shuffle_expectation": {
+      "pooled": 2.96875,
+      "within_template": 4.625
+    },
+    "law_minus_definition_by_template": [
+      2,
+      5,
+      0,
+      0
+    ],
+    "observed": {
+      "disagreements": {
+        "both": 37,
+        "definition": 39,
+        "law": 25
+      },
+      "joint_fault_difference": {
+        "definition-both": -1,
+        "law-both": 6,
+        "law-definition": 7
+      },
+      "pair_checks_per_matching": 128,
+      "squares": 64,
+      "three_one": 23,
+      "two_two": {
+        "both": 1,
+        "definition": 0,
+        "law": 7
+      },
+      "unanimous": 33,
+      "unknown_shared_offset_bounds": [
+        0,
+        89
+      ]
+    },
+    "predict_dneg": {
+      "copy_dpos": 44,
+      "copy_ipos": 39,
+      "excess_hits_over_key": 3,
+      "key": 41,
+      "losses": 4,
+      "n": 64,
+      "wins": 7
+    },
+    "probe_contest": {
+      "predict_I-": {
+        "D+_wins": 4,
+        "I+_wins": 11,
+        "both_hit": 48,
+        "both_miss": 1
+      }
+    }
+  }
+}

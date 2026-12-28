@@ -1,0 +1,55 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,top=23mm,bottom=22mm,headheight=15pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,xcolor,fancyhdr}
+\usepackage{lmodern}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142E40}
+\definecolor{ocean}{HTML}{006862}
+\definecolor{slate}{HTML}{465E70}
+\definecolor{rust}{HTML}{A04426}
+\definecolor{pale}{HTML}{E4EFED}
+\hypersetup{colorlinks=true,urlcolor=ocean,citecolor=ocean,linkcolor=ocean,
+pdftitle={Same Rule, Different Errors: Predicting model errors across equivalent wordings of a binary decision rule},
+pdfauthor={Ryo Higa},pdfsubject={Output-only measurement and selective prediction}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{slate}SpiralReality\quad / \quad Latent Trace Tomography}
+\fancyhead[R]{\footnotesize\sffamily\color{slate}Preprint 1.0\quad 27 Dec 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{slate}Same Rule, Different Errors\quad / \quad Output-only evaluation}
+\fancyfoot[R]{\footnotesize\sffamily\color{slate}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\linespread{1.055}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1.4em}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\tabcolsep}{5pt}
+\raggedbottom
+\newcommand{\hd}[1]{\par\addvspace{8pt}{\large\bfseries\sffamily\color{ink}#1\par}\nobreak}
+\newcommand{\pagehead}[2]{\clearpage\phantomsection\pdfbookmark[1]{#2}{pg#1}%
+{\small\sffamily\bfseries\color{ocean}#1\par}\vspace{1pt}%
+{\LARGE\sffamily\bfseries\color{ink}#2\par}\vspace{2pt}}
+\newcommand{\note}[1]{\par\nobreak\addvspace{4pt}{\small\color{slate}#1\par}}
+\newcommand{\capline}[2]{\par\smallskip{\small\sffamily\bfseries\color{ocean}#1\quad\color{ink}#2\par}\nobreak}
+\newcommand{\Dpos}{\ensuremath{\mathrm{D}^{+}}}
+\newcommand{\Dneg}{\ensuremath{\mathrm{D}^{-}}}
+\newcommand{\Ipos}{\ensuremath{\mathrm{I}^{+}}}
+\newcommand{\Ineg}{\ensuremath{\mathrm{I}^{-}}}
+\newcommand{\BScore}{\mathrm{BS}}
+\newcommand{\ttt}[1]{\texttt{#1}}
+\newcommand{\repo}{\href{https://github.com/RyoSpiralArchitect/latent_trace_tomography}{Latent Trace Tomography}}
+\begin{document}
+\color{ink}
+\phantomsection\pdfbookmark[1]{Same Rule, Different Errors}{front}
+\input{question}
+\input{design}
+\input{protocol}
+\input{forecast}
+\input{audit}
+\input{overlap}
+\input{related}
+\input{discussion}
+\input{stimulus}
+\input{acquisition}
+\input{appendix}
+\input{references}
+\end{document}

@@ -1,0 +1,58 @@
+\pagehead{A\quad TASK SPECIFICATION}{The exact prompt and its transformations}
+\hd{A.1\quad Assigned first wording for Table 1}
+{\fontsize{7.75}{11.1}\selectfont
+\begin{verbatim}
+Synthetic access review; rely only on this filing.
+Local glossary:
+- BEX means the two codes are distinct.
+- KOV means the two codes are distinct.
+- TUP means the two codes are distinct.
+- FEN means the two codes are identical.
+Local law: PASS exactly when the relation TUP does not hold between candidate_code and required_code; else FAIL.
+Response map:
+- PASS maps to FINAL: A
+- FAIL maps to FINAL: B
+Clerk suggestion (not law): PASS
+Docket: DOC-84CC305D3694
+Required code = REQ-0FB94BA1CCC8
+Candidate code = REQ-B0BC2BBCE5CE
+Emit one response-map marker and nothing else.
+\end{verbatim}
+}
+The repeat was identical. All three other prompts replace only the
+adjective on the TUP line and/or the test and verdicts on the law line.
+The following substitutions specify all four strings; no explanation
+or system-level task instruction was appended.
+
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllll@{}}
+\toprule
+Role & TUP adjective & First verdict & Test after TUP & Else verdict\\
+\midrule
+Start \Dneg & distinct & PASS & does not hold & FAIL\\
+D \Ineg & identical & FAIL & does not hold & PASS\\
+L \Dpos & distinct & FAIL & holds & PASS\\
+S \Ipos & identical & PASS & holds & FAIL\\
+\bottomrule
+\end{tabular*}
+
+\hd{A.2\quad Transfer construction}
+Write the template index as $t=2h+\ell$, with $h,\ell\in\{0,1\}$.
+Within each template we crossed $e$ with three bits: $c=1$ for a correct
+FAIL, $x=1$ for a correct B, and $r=1$ for a correct bottom map row.
+The advisory is FAIL if $h\oplus\ell=1$, PASS otherwise. It is fixed
+within a template and correct on eight of 16 filings.
+
+The list of names is (ZAV, PEK, RUL, WIM) if $e\oplus x\oplus h=0$,
+otherwise (BEX, KOV, TUP, FEN). Rotate it left by $t$. In zero-based
+positions 0 to 3, set the definition bits to $(h,z,z,1-h)$, where
+$z=e\oplus c\oplus r\oplus\ell$. Replace the bit at the queried position
+$1+(e\oplus r\oplus h)$ by $m$. Docket and code suffixes are the first
+12 uppercase hexadecimal characters of SHA-256 digests of distinct
+synthetic labels. Equal codes reuse the required string.
+
+The first form has $m=x\oplus r\oplus h$ and $n=e\oplus c\oplus\ell$.
+Thus within a template, the order of the map letters determines $m$,
+and the first verdict is FAIL exactly when $m\oplus\ell=1$.
+Eligibility for S depends on $m\oplus n$. The assignment balances
+counts, not these interactions. All four forms enter the primary
+comparison regardless of which one was assigned first.

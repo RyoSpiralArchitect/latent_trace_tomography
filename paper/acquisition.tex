@@ -1,0 +1,54 @@
+\pagehead{B\quad PROVENANCE}{What was fixed, and when?}
+\hd{B.1\quad Development starts}
+For each of 32 items we used one start per definition. Let $t$ index
+the four templates from zero, $j$ the code draw (0 or 1), and $k=1$ if
+PASS maps to B. The first polarity is $(t+j+e+k+m)\bmod 2$.
+The 64 starts are round-one responses. Their comparisons use the
+corresponding prompts in round two, whose four waves reversed the
+first round's wave order. This assignment was fixed for the original
+comparison of R with L. We explored D and S on those starts later.
+
+\hd{B.2\quad Local chronology}
+We hashed the prompts, forecasts, settings, scoring code and decision
+criteria before each initial acquisition. The development protocol
+specified a branch comparison, not the primary wording contrast reported
+here. After the disconnect we inspected partial results. The completed
+development record informed the choice of contrast, forecasts and filter.
+The transfer lock includes the digest of a development summary that
+references the completed development record. All four forecast baselines
+in the fixed comparison and all five filter criteria precede the first
+transfer call in our local records.
+
+\capline{Table 6}{Acquisition on 26 December 2026 UTC (27 December JST).}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Collection & Locked & First start & End & Starts & Answers\\
+\midrule
+Development & 19:12:42 & 19:12:50 & 19:14:21 & 60 & 59\\
+Supplement & 19:29:07 & 19:29:13 & 19:32:38 & 197 & 197\\
+Transfer & 19:54:48 & 19:54:56 & 20:00:46 & 320 & 319\\
+Supplement & 20:01:57 & 20:02:02 & 20:02:08 & 1 & 1\\
+\bottomrule
+\end{tabular*}
+\note{Times omit fractional seconds. These are local records, not independent
+timestamps or public preregistration. The two missing requests may have
+been processed by the server.}
+
+\hd{B.3\quad Missing responses}
+Both initial runs stopped early. Neither yielded a study decision.
+We decided to supplement each \emph{after} it stopped. Each supplement
+specified the missing slots and reused the original request bodies.
+We replaced no answers. We applied the original criteria to the
+completed records, never to the interrupted runs.
+
+Development resumed after about 15 minutes with the one unanswered
+request, then the 196 unsent prompts. Errors numbered 8/59 before the
+break and 25/197 after it. The two parts cover different waves; similar
+fractions do not establish stationarity. Transfer lacked only the final
+repeat (\ttt{t0-1010/repeat}), reacquired about 76 seconds after timeout.
+Either possible repeat leaves both primary decisions unchanged.
+
+Of 578 generation starts, 576 returned texts. All parsed as A or B
+after trimming and allowing the optional \ttt{FINAL:} prefix. Requests used
+the default service tier, with storage and streaming disabled. No model
+log probabilities entered the forecasts.

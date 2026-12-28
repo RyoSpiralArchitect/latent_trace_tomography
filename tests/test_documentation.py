@@ -26,6 +26,9 @@ PAIRS = (
     "reports/weak_projection_checkpoint_20261102/README.md",
     "reports/luna_holdout_20261216/README.md",
     "reports/README.md",
+    "paper/README.md",
+    "reports/four_term/README.md",
+    "reports/row_order/README.md",
     "docs/technical_guide.md",
     "successors/oss_reliance_regime_v0/output_contract_probe_v1/README.md",
     "successors/oss_reliance_regime_v0/output_contract_scoring_v1/README.md",
@@ -42,6 +45,21 @@ def command_blocks(text):
 
 
 class DocumentationTests(unittest.TestCase):
+    def test_preprint_and_exploration_have_separate_intact_inputs(self):
+        manifests = {
+            "paper/REPLAY-SHA256SUMS": "7d4299c8ef13b282d8fcce70f6b49e1e364c84a4a757e5a85e519287d8cf1cc9",
+            "reports/matched_faults/SHA256SUMS": "f6e23fae1107a7b6dccedbe87988a54edcd9644d124a4883633679a92aa2a78f",
+        }
+        for name, digest in manifests.items():
+            path = ROOT / name
+            self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), digest)
+            for entry in path.read_text().splitlines():
+                expected, target = entry.split("  ", 1)
+                item = (path.parent / target).resolve()
+                with self.subTest(source=name, target=target):
+                    self.assertTrue(item.is_relative_to(ROOT))
+                    self.assertEqual(hashlib.sha256(item.read_bytes()).hexdigest(), expected)
+
     def test_tomography_ledger_is_documentation_not_a_run_permit(self):
         ledger = json.loads((ROOT / "docs/tomography_readiness.json").read_text())
         self.assertFalse(ledger["execution_authorized"])
@@ -107,14 +125,16 @@ class DocumentationTests(unittest.TestCase):
                 )
 
     def test_local_documentation_links_resolve(self):
-        for name in PAIRS:
-            for path in (ROOT / name, japanese(ROOT / name)):
-                for target in re.findall(r"\]\(([^)]+)\)", path.read_text()):
-                    parsed = urlsplit(target)
-                    if parsed.scheme or not parsed.path:
-                        continue
-                    with self.subTest(path=path.relative_to(ROOT), target=target):
-                        self.assertTrue((path.parent / unquote(parsed.path)).exists())
+        paths = [path for name in PAIRS for path in (ROOT / name, japanese(ROOT / name))]
+        for folder in ("paper", "reports/matched_faults", "reports/equivalent_guard"):
+            paths.extend((ROOT / folder).glob("*.md"))
+        for path in sorted(set(paths)):
+            for target in re.findall(r"\]\(([^)]+)\)", path.read_text()):
+                parsed = urlsplit(target)
+                if parsed.scheme or not parsed.path:
+                    continue
+                with self.subTest(path=path.relative_to(ROOT), target=target):
+                    self.assertTrue((path.parent / unquote(parsed.path)).exists())
 
     def test_report_counts_match_both_languages_and_saved_analysis(self):
         report = ROOT / "reports/output_only_bridge_20261023/README.md"

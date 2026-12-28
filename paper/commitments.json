@@ -1,0 +1,46 @@
+{
+  "dev": {
+    "forecasts_sha256": "5ec9f28b8d771d7de35c48a455edbea19df74e01e532b2510f31bb7add6b74fe",
+    "jobs_sha256": "c0660da95874c97c176a947333e7f2d65dceea55942dc8d0220f84ae89e755af",
+    "locked_utc": "2026-12-26T19:12:42.251921+00:00",
+    "parent_sha256": "810f77c03ab9754ead2f518537337702d76feea982748122062a314a89cb46a5",
+    "protocol": "reports/branch_crossover/protocol.md",
+    "protocol_sha256": "39056147c8471a2994a059bd5825ae79791392d346f8941af413139cba63042c",
+    "settings": {
+      "max_output_tokens": 32,
+      "model": "gpt-6-luna",
+      "reasoning": {
+        "effort": "none"
+      },
+      "service_tier": "default",
+      "store": false,
+      "stream": false,
+      "temperature": 0,
+      "tools": [],
+      "truncation": "disabled"
+    },
+    "study": "four-term-branch-crossover-v1"
+  },
+  "test": {
+    "forecasts_sha256": "d0054a4d43608ab3b2754e536c11953830229511a58653a369ea0b680eeb93b2",
+    "jobs_sha256": "6c881e62ff8f4d28e85ec5a1a598298c119752a7fc0c013ee8a1a95685992893",
+    "locked_utc": "2026-12-26T19:54:48.082934+00:00",
+    "parent_sha256": "350d9c8e2e9f3e074545072b6f8247affae48704f28194efbf1513579b0dfe69",
+    "protocol": "reports/equivalent_guard/protocol.md",
+    "protocol_sha256": "34bf9e4a200be140162362f6cd8c52a0999fe924e2a9c4b853ab7736256ac969",
+    "settings": {
+      "max_output_tokens": 32,
+      "model": "gpt-6-luna",
+      "reasoning": {
+        "effort": "none"
+      },
+      "service_tier": "default",
+      "store": false,
+      "stream": false,
+      "temperature": 0,
+      "tools": [],
+      "truncation": "disabled"
+    },
+    "study": "four-term-equivalent-guard-v1"
+  }
+}

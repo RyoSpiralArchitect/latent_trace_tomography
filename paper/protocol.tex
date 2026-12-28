@@ -1,0 +1,58 @@
+\pagehead{03\quad METHODS}{From exploration to a fixed prediction}
+\textbf{Endpoint and scoring.} On 27 December 2026 (JST) we sent separate
+prompts to \ttt{gpt-6-luna} via OpenAI Responses, with temperature 0,
+reasoning effort \ttt{none}, a limit of 32 output tokens, and no tools
+or history. We scored the final A or B against the written rule.
+We used no logits, probabilities from the model or internal states.
+The alias does not identify a fixed weight revision.
+
+\hd{Development: where the prediction came from}
+Each of four templates used two sets of codes. Crossing the eight sets
+with code equality and the PASS-to-letter mapping gave 32 base items.
+We asked all four versions of each item twice. Of 256 scored responses,
+59 came from the initial run and 197 from a separately authorized
+supplement after a disconnect. Only one of 128 prompts changed answers
+between rounds. The two rounds contribute to the frequencies below but
+are not independent sets of items.
+
+The original question concerned the branch. We observed 25 errors in
+128 responses on \emph{else} versus eight in 128 on \emph{if}. Among
+128 law-flip pairs, 21 were wrong only on \emph{else} and four only on
+\emph{if}. Yet only one of 32 items had both \emph{else} forms wrong
+and both \emph{if} forms right in both rounds. Looking within branches,
+we found 11 more errors on \Dneg{} than on \Ipos{}. We selected this
+contrast and designed the filter in Section~5 using development outcomes.
+
+\hd{Transfer: what we fixed before asking}
+Each of four new templates crossed code equality, correct verdict,
+correct letter and correct map row, giving $4\times2^4=64$ new filings.
+We used fresh codes and headings and introduced two sets of four
+invented names. The grammar, English relation words and endpoint alias
+remained the same. We made four forecasts per filing and evaluated
+one filtering decision per filing. We repeated only
+the preassigned first wording. We therefore scored 256 forecasts on
+distinct prompts, excluding the 64 repeats. One timed-out repeat was
+collected separately. Appendix~B gives the acquisition history.
+
+Let $Y_{if}=1$ for an incorrect response to form $f$ of filing $i$, and
+zero otherwise. The primary prediction required
+\[
+  G=\sum_{i=1}^{64}(Y_{i,\Dneg}-Y_{i,\Ipos})\ge 6
+  \quad\text{and a positive gap in at least three templates.}
+\]
+Six is half the development excess, rounded up. This is a decision
+criterion, not a significance threshold. The forecast comparisons
+(Section~4) and all five filter criteria (Section~5) were also fixed
+locally before the first transfer request.
+
+The four fixed comparators used the effective condition, polarity,
+correct branch or overall error rate. This list was not exhaustive:
+it omitted definition alone. We have no recorded rationale for that
+omission. We added that comparison and the additive forecast after
+scoring and distinguish them in Table~3.
+
+\textbf{Schedule.} We queried all first wordings before any follow-ups.
+Four further waves rotated R, D, L and S, each wave containing one
+response per filing, 16 per probe and 16 per form. Order within waves
+was fixed by hashes. We replay policies on this panel; we did not run
+a separate adaptive service for each policy.

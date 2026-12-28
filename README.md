@@ -12,6 +12,13 @@ and comparing the final answers. For an API, we use only the prompt and
 returned text, without token probabilities or access to the model's internals.
 We can audit patterns in answers. We cannot read hidden reasoning.
 
+**[Same Rule, Different Errors](https://doi.org/10.5281/zenodo.25676620) · English preprint v1.0.**
+On 64 new filings, two equivalent wordings led to 23 errors versus 4 on one
+endpoint. We predicted which wording would cause more errors, not which
+filings the model would get wrong. The answer filter accepted 48 of 64,
+short of its target of 55. [Replay the study](paper/README.md) or see the
+[separate exploratory forecast](reports/matched_faults/README.md).
+
 ## How it works: one permit application
 
 In a fictional review, two codes match. Grant the permit if the codes satisfy a relation called
@@ -50,10 +57,12 @@ A good score on the permit questions does not meet those criteria.
 Run this from the repository root with Python 3.10+. No packages, GPU or API key required.
 
 ```sh
+python3 -I -B -S paper/replay.py
 python3 -B -S -m reports.december
 ```
 
-This rechecks saved answers from seven December tests, without calling a model.
+The first command checks the paper's 576 decisions. The second rechecks
+seven **earlier** December tests. Neither calls a model.
 Look for `law_correct` (768) and `exact_repeats` (739). Each question was asked
 twice. Both replies gave the correct decision, but 29 pairs differed by the
 `FINAL:` prefix. The 768 questions include repeated prompts: there are
@@ -77,7 +86,9 @@ the cases where we abstained and the next proposed test.
 [GNU Affero General Public License, version 3 only](LICENSE)
 (`AGPL-3.0-only`), not “version 3 or any later version.”
 
-This license applies to the project code and documentation at this revision.
+This license applies to the project code and documentation unless otherwise
+specified. The preprint, tables, and accompanying study texts in the
+[Zenodo deposit](paper/RIGHTS.md) use CC BY 4.0; the code remains AGPL-3.0-only.
 Historical commits retain their recorded license notices. Third-party models,
 datasets, and referenced works retain their own licenses; a recorded upstream
 license identifier is not changed by this repository's license.

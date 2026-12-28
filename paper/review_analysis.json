@@ -1,0 +1,232 @@
+{
+  "acquisition": {
+    "dev_changed_of_128": 1,
+    "dev_errors_initial_59": 8,
+    "dev_errors_supplement_197": 25,
+    "dev_first_missing_slot": "d0c0-11-10/r0",
+    "dev_form_errors_by_round": [
+      [
+        2,
+        10,
+        4,
+        0
+      ],
+      [
+        2,
+        10,
+        5,
+        0
+      ]
+    ],
+    "transfer_start_repeat_bits": {
+      "00": 52,
+      "01": 1,
+      "10": 1,
+      "11": 10
+    }
+  },
+  "balanced_extrema": [
+    36,
+    64,
+    35,
+    57
+  ],
+  "brier_x65536": {
+    "additive": 7777,
+    "constant": 8499,
+    "definition": 7854,
+    "four": 7652
+  },
+  "by_template": [
+    {
+      "assigned": {
+        "calls": 35,
+        "hold": 6,
+        "right": 10,
+        "wrong": 0
+      },
+      "errors": [
+        4,
+        9,
+        1,
+        0
+      ],
+      "gain_vs_definition_x65536": 750,
+      "initial_right_then_accepted_ranges": [
+        7,
+        16,
+        7,
+        14
+      ],
+      "primary": {
+        "both": 1,
+        "gap": 8,
+        "left": 8,
+        "neither": 7,
+        "right": 0
+      }
+    },
+    {
+      "assigned": {
+        "calls": 34,
+        "hold": 7,
+        "right": 9,
+        "wrong": 0
+      },
+      "errors": [
+        6,
+        8,
+        1,
+        0
+      ],
+      "gain_vs_definition_x65536": -18,
+      "initial_right_then_accepted_ranges": [
+        7,
+        16,
+        6,
+        11
+      ],
+      "primary": {
+        "both": 0,
+        "gap": 7,
+        "left": 8,
+        "neither": 7,
+        "right": 1
+      }
+    },
+    {
+      "assigned": {
+        "calls": 33,
+        "hold": 0,
+        "right": 16,
+        "wrong": 0
+      },
+      "errors": [
+        1,
+        3,
+        1,
+        0
+      ],
+      "gain_vs_definition_x65536": -18,
+      "initial_right_then_accepted_ranges": [
+        11,
+        16,
+        11,
+        16
+      ],
+      "primary": {
+        "both": 0,
+        "gap": 2,
+        "left": 3,
+        "neither": 12,
+        "right": 1
+      }
+    },
+    {
+      "assigned": {
+        "calls": 35,
+        "hold": 3,
+        "right": 13,
+        "wrong": 0
+      },
+      "errors": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "gain_vs_definition_x65536": 94,
+      "initial_right_then_accepted_ranges": [
+        11,
+        16,
+        11,
+        16
+      ],
+      "primary": {
+        "both": 0,
+        "gap": 2,
+        "left": 3,
+        "neither": 12,
+        "right": 1
+      }
+    }
+  ],
+  "confirmation": {
+    "all_five": {
+      "calls": 320,
+      "defer": 32,
+      "right": 32,
+      "wrong": 0
+    },
+    "all_four": {
+      "calls": 256,
+      "defer": 31,
+      "right": 33,
+      "wrong": 0
+    },
+    "unrestricted_s": {
+      "calls": 148,
+      "defer": 14,
+      "right": 49,
+      "wrong": 1
+    }
+  },
+  "dev_within_round": {
+    "joint_errors": [
+      0,
+      0,
+      0
+    ],
+    "masks": {
+      "0000": 38,
+      "0010": 6,
+      "0100": 13,
+      "0110": 3,
+      "1100": 4
+    }
+  },
+  "form_order": [
+    "dpos",
+    "dneg",
+    "ipos",
+    "ineg"
+  ],
+  "reassignment_xor": [
+    {
+      "accepted": 48,
+      "calls": 137,
+      "initial_right": 53
+    },
+    {
+      "accepted": 49,
+      "calls": 138,
+      "initial_right": 53
+    },
+    {
+      "accepted": 50,
+      "calls": 139,
+      "initial_right": 55
+    },
+    {
+      "accepted": 51,
+      "calls": 137,
+      "initial_right": 56
+    }
+  ],
+  "test": {
+    "joint_errors": [
+      0,
+      0,
+      0
+    ],
+    "masks": {
+      "0000": 33,
+      "0001": 1,
+      "0010": 3,
+      "0100": 15,
+      "0110": 1,
+      "1000": 4,
+      "1100": 7
+    }
+  }
+}

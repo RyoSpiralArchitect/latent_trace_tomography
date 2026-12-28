@@ -1,0 +1,56 @@
+\pagehead{08\quad DISCUSSION}{What did the forecast predict?}
+The clearest result is a directional prediction about a pair of
+wordings. The gap favored \Ipos{} over \Dneg{} in all four templates.
+But the four-rate forecast improved on the retrospective definition-only
+forecast in just two templates. It assigned every filing with the same
+wording the same risk. It did not identify \emph{which} filings the
+model would get wrong.
+
+\hd{Limits of this evidence}
+We observed one endpoint in one collection window, using four related
+English templates. Statistical audits can test response changes under
+specified interventions~\cite{rauba}. Here we report variation across a
+finite set of templates (Appendix~C). We do not treat 256 prompts as
+independent draws from a population of language use.
+
+The primary pair changes both definition and polarity, as well as how
+the definition relates to the other entries in the glossary. The design
+also cannot distinguish missing the \emph{else} branch from preferring
+the first verdict. We did not vary decoding settings or establish why
+some exact repeats differed.
+
+Internal interventions may help predict behavior~\cite{huang}. The
+reverse implication does not follow: a successful behavioral prediction
+does not identify an internal computation~\cite{ident}. We did not
+measure an internal variable here.
+
+\hd{Implications for an audit}
+For these permits, use the rule itself to make decisions. Its value
+here is as an independent scoring key. Applying the same audit elsewhere
+would require checking that the rewrites preserve the decision,
+identifying a trustworthy key and specifying what a deferral costs.
+
+An absolute coverage target asks whether a service requirement is met.
+The fraction of correct first answers retained asks how much the filter
+itself lost. Here it kept 48 of 53 correct first answers, but accepted
+only 48 of 64 filings. Choosing the first wording might help more than
+checking it later. The comparisons in Section~6 suggest testing that
+possibility on new cases; they do not validate a replacement policy.
+
+\hd{Data and code}
+The companion archive contains normalized error indicators, local
+digests and an acquisition timeline. From \ttt{paper/}, run
+\ttt{python3 -I -B -S reconstruct.py} to regenerate all prompts and
+forecasts, then use the same command with \ttt{replay.py} and
+\ttt{review\_analysis.py} to check the original and additional results.
+The key and each error bit determine the normalized A/B response.
+The checks need no provider access and cannot authenticate the service,
+original responses or dates. Private request records are not included.
+
+\hd{Disclosure and reuse}
+All filings were synthetic. AI tools assisted with code, analysis,
+writing and manuscript critique. This preprint has not undergone formal
+peer review. The paper and tables are licensed under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0};
+the companion code is licensed under
+\href{https://www.gnu.org/licenses/agpl-3.0.html}{AGPL-3.0-only}.

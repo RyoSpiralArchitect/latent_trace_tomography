@@ -1,0 +1,15 @@
+Can we predict which of two equivalent instructions will elicit more
+errors on new cases? We tested one served language model
+(\ttt{gpt-6-luna}, temperature 0, reasoning effort \ttt{none}, 32-token
+output limit) on a synthetic permit task. Both instructions test whether
+two codes match. From development cases, we predicted more errors when
+negating \emph{distinct} (\Dneg{}) than when affirming \emph{identical}
+(\Ipos{}). Definition and polarity change together; the verdict order
+and correct answer stay fixed. On 64 new cases the model made 23 errors
+versus four, a gap of 29.7 percentage points. All four templates showed
+the predicted direction. Forecasts based on four wording-specific error
+rates beat four prespecified baselines on Brier score. A definition-only forecast added
+after scoring captured 76\% of the gain over a constant, leaving a margin
+of 0.00308. A separate filter accepted 48 first answers, all correct.
+It could not reach its target of 55 without accepting errors: only 53
+first answers were right.

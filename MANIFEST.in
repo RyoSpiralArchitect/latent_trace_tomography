@@ -19,5 +19,37 @@ graft examples
 graft tests
 graft reports
 
+# Public replay only; never graft a working manuscript directory.
+include paper/README.md paper/README.ja.md paper/next.ja.md
+include paper/REPLAY-SHA256SUMS
+include paper/REPRODUCE.md
+include paper/RIGHTS.md
+include paper/abstract.tex
+include paper/acquisition.tex
+include paper/appendix.tex
+include paper/audit.tex
+include paper/commitments.json
+include paper/decision.py
+include paper/design.tex
+include paper/discussion.tex
+include paper/forecast.tex
+include paper/observations.csv
+include paper/overlap.tex
+include paper/paired.tex
+include paper/protocol.tex
+include paper/question.tex
+include paper/reconstruct.py
+include paper/references.tex
+include paper/related.tex
+include paper/replay.py
+include paper/review_analysis.json
+include paper/review_analysis.py
+include paper/stimulus.tex
+include paper/summary.json
+include paper/test_paper.py
+include paper/test_review.py
+include paper/timeline.json
+include paper/wording.tex
+
 global-exclude .DS_Store
 global-exclude *.py[cod]

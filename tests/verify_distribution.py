@@ -22,6 +22,10 @@ REQUIRED_FILES = (
     "MANIFEST.in",
     "Makefile",
     "scripts/export_research_checkpoint.py",
+    "paper/README.md",
+    "paper/README.ja.md",
+    "paper/next.ja.md",
+    "paper/REPLAY-SHA256SUMS",
 )
 REQUIRED_TREES = (
     "docs",
@@ -51,6 +55,10 @@ def _is_repository_payload(path: Path) -> bool:
 
 def _expected_sdist_paths(repository_root: Path) -> set[str]:
     expected = set(REQUIRED_FILES)
+    for row in (repository_root / "paper/REPLAY-SHA256SUMS").read_text().splitlines():
+        _, name = row.split("  ", 1)
+        path = (repository_root / "paper" / name).resolve()
+        expected.add(path.relative_to(repository_root.resolve()).as_posix())
     for relative_tree in REQUIRED_TREES:
         tree = repository_root / relative_tree
         if not tree.is_dir():
@@ -89,6 +97,9 @@ def verify_dist_dir(dist_dir: Path, repository_root: Path) -> tuple[Path, Path]:
     expected = _expected_sdist_paths(repository_root)
     actual = _sdist_payload_paths(sdists[0])
     missing = sorted(expected - actual)
+    extras = sorted(p for p in actual - expected if p.startswith("paper/"))
+    if extras:
+        raise AssertionError(f"Unexpected paper files in sdist: {extras}")
     if missing:
         formatted = "\n".join(f"  - {path}" for path in missing)
         raise AssertionError(f"sdist is missing required paths:\n{formatted}")
